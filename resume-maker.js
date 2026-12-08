@@ -715,6 +715,51 @@ document.addEventListener('DOMContentLoaded', () => {
         resetConfirmBanner.classList.remove('visible');
     });
 
+    // Viral WhatsApp Share & Copy Link Loop
+    const shareBox = document.getElementById('rm-viral-share-box');
+    const shareHeading = document.getElementById('rm-share-heading');
+    const waShareLinks = [
+        document.getElementById('btn-rm-whatsapp-share'),
+        document.getElementById('btn-rm-whatsapp-share-mobile'),
+        document.getElementById('btn-rm-whatsapp-share-card')
+    ].filter(Boolean);
+    const copyLinkBtn = document.getElementById('btn-rm-copy-link');
+
+    function getResumeShareUrl() {
+        return window.location.href.split('#')[0];
+    }
+
+    function updateResumeShareLinks() {
+        const pageUrl = getResumeShareUrl();
+        const msg = `📄 मैंने अभी अपना प्रोफेशनल A4 Resume बिल्कुल फ्री और 2 मिनट में बनाया! बिना लॉगिन और 100% प्राइवेट — आप भी अपना Resume यहाँ बनाएं:\n${pageUrl}`;
+        const waHref = `https://api.whatsapp.com/send?text=${encodeURIComponent(msg)}`;
+        waShareLinks.forEach(a => a.setAttribute('href', waHref));
+    }
+
+    updateResumeShareLinks();
+
+    copyLinkBtn?.addEventListener('click', async () => {
+        const pageUrl = getResumeShareUrl();
+        const originalHTML = copyLinkBtn.innerHTML;
+        try {
+            if (navigator.clipboard) {
+                await navigator.clipboard.writeText(pageUrl);
+            } else {
+                const temp = document.createElement('input');
+                temp.value = pageUrl;
+                document.body.appendChild(temp);
+                temp.select();
+                document.execCommand('copy');
+                temp.remove();
+            }
+            copyLinkBtn.innerHTML = '<i class="fas fa-check"></i> कॉपी हो गया!';
+            setTimeout(() => { copyLinkBtn.innerHTML = originalHTML; }, 2200);
+        } catch (err) {
+            copyLinkBtn.innerHTML = '<i class="fas fa-check"></i> लिंक तैयार';
+            setTimeout(() => { copyLinkBtn.innerHTML = originalHTML; }, 2200);
+        }
+    });
+
     // Print / Save as PDF Handler
     function triggerPrint() {
         const originalTitle = document.title;
@@ -725,6 +770,13 @@ document.addEventListener('DOMContentLoaded', () => {
         window.print();
         setTimeout(() => {
             document.title = originalTitle;
+            if (shareHeading) {
+                shareHeading.textContent = '🎉 Resume तैयार! अब दोस्तों की मदद करें';
+            }
+            if (shareBox) {
+                shareBox.classList.add('highlight-pulse');
+                setTimeout(() => shareBox.classList.remove('highlight-pulse'), 4000);
+            }
         }, 500);
     }
 

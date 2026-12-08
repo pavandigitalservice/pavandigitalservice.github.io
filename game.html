@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Games Arcade - Play Ludo Online, Trivia & Runner | Pavan Digital Service</title>
+    <title>Games Arcade - Play Ludo Online, Trivia &amp; Runner | Pavan Digital Service</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
     
     <!-- SEO Meta Tags -->
     <meta name="description" content="Play exciting online HTML5 mini-games: Ludo Online (लूडो), Quiz Rush Trivia, and Neon Cyber Runner. Developed by Pavan Shilpi - Pavan Digital Service.">
@@ -11,9 +14,9 @@
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Games Arcade - Ludo Online & Mini Games">
+    <meta property="og:title" content="Games Arcade - Ludo Online &amp; Mini Games">
     <meta property="og:description" content="Play free online browser games: Ludo Online, Quiz Rush, and Cyber Runner!">
-    <meta property="og:image" content="/public/assets/aistudio/app_icon_c642a752.jpeg">
+    <meta property="og:image" content="arrow-maze-icon.jpeg">
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -507,6 +510,66 @@
         .btn-green-action:hover {
             box-shadow: 0 8px 20px rgba(5, 150, 105, 0.4);
         }
+        .btn-whatsapp-share {
+            background: linear-gradient(135deg, #25d366 0%, #16a34a 100%);
+            color: #ffffff !important;
+            padding: 11px 22px;
+            border-radius: 12px;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.94rem;
+            box-shadow: 0 6px 16px rgba(22, 163, 74, 0.32);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .btn-whatsapp-share:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 22px rgba(22, 163, 74, 0.45);
+        }
+        .arcade-share-strip {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 6px;
+        }
+        .btn-arcade-copy {
+            background: var(--bg-card);
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+            padding: 10px 16px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-family: inherit;
+            transition: border-color 0.2s ease, transform 0.2s ease;
+        }
+        .btn-arcade-copy:hover {
+            border-color: #2563eb;
+            transform: translateY(-1px);
+        }
+        .game-inline-share {
+            margin-top: 14px;
+            padding-top: 14px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
 
         /* App Promo Showcase */
         .apps-promo-section {
@@ -558,6 +621,7 @@
             <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Map</a>
             <a href="game.html" style="color: #2563eb; font-weight: 700;"><i class="fas fa-gamepad"></i> Games Arcade</a>
             <a href="resume-maker.html">Resume Maker</a>
+            <a href="exam-tools.html">Exam Tools</a>
             <a href="index.html#contact-me">Contact</a>
         </div>
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
@@ -592,32 +656,17 @@
                 <i class="fas fa-running"></i> 3. Neon Dash: Cyber Runner
             </button>
         </div>
-    </header>
 
-    <!-- Ad Unit (Leaderboard) -->
-    <div class="ad-section">
-        <span class="ad-label">Advertisement</span>
-        <div class="ad-unit-responsive">
-            <ins class="adsbygoogle"
-                 style="display:block"
-                 data-ad-client="ca-pub-9947170873414654"
-                 data-ad-slot="1234567890"
-                 data-ad-format="auto"
-                 data-full-width-responsive="true"></ins>
-            <script>
-                 if (window.safelyPushAd) {
-                     window.safelyPushAd(document.currentScript.previousElementSibling);
-                 } else {
-                     try {
-                         var el = document.currentScript.previousElementSibling;
-                         if (el && el.offsetWidth > 0) {
-                             (adsbygoogle = window.adsbygoogle || []).push({});
-                         }
-                     } catch(e) {}
-                 }
-            </script>
+        <!-- Viral WhatsApp Share Strip -->
+        <div class="arcade-share-strip">
+            <a href="https://api.whatsapp.com/send?text=Play%20Ludo%20Online" id="btn-arcade-share-wa" class="btn-whatsapp-share" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-whatsapp"></i> WhatsApp पर दोस्तों के साथ शेयर करें
+            </a>
+            <button type="button" id="btn-arcade-copy-link" class="btn-arcade-copy">
+                <i class="fas fa-link"></i> गेम लिंक कॉपी करें
+            </button>
         </div>
-    </div>
+    </header>
 
     <!-- Main Arcade Container -->
     <main class="arcade-container">
@@ -688,6 +737,12 @@
                     <p class="ludo-instruction-tip" id="ludo-tip">
                         👉 पासा फेंकने के लिए <strong>पासे या लाल बटन</strong> पर क्लिक करें। <strong>6</strong> आने पर गोटी बाहर निकलेगी!
                     </p>
+
+                    <div class="game-inline-share">
+                        <a href="https://api.whatsapp.com/send?text=Play%20Ludo%20Online" id="btn-ludo-share-inline" class="btn-whatsapp-share" style="padding: 8px 16px; font-size: 0.86rem;" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i> WhatsApp पर दोस्तों को लूडो में बुलाएं
+                        </a>
+                    </div>
                 </div>
 
                 <!-- Win Celebration Overlay -->
@@ -698,14 +753,14 @@
                         शानदार खेल! आपने सभी गोटियों को घर पहुंचाकर लूडो मैच जीत लिया है!
                     </p>
                     <div style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;">
+                        <a href="https://api.whatsapp.com/send?text=I%20won%20Ludo%20Online" id="btn-ludo-win-share" class="btn-whatsapp-share" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i> WhatsApp पर जीत शेयर करें
+                        </a>
                         <button id="btn-ludo-play-again" class="btn-primary-action" style="background: linear-gradient(135deg, #ef4444, #dc2626);">
                             <i class="fas fa-redo"></i> फिर से खेलें (Play Again)
                         </button>
                         <a href="https://play.google.com/store/apps/details?id=com.pavandigitalservice.game.arrow_puzzle&pcampaignid=web_share" class="btn-primary-action btn-green-action" target="_blank" rel="noopener noreferrer">
                             <i class="fab fa-google-play"></i> Arrow Maze डाउनलोड करें
-                        </a>
-                        <a href="index.html#my-apps" class="btn-primary-action" style="background: rgba(255,255,255,0.15);">
-                            <i class="fas fa-th-large"></i> अन्य ऐप्स देखें
                         </a>
                     </div>
                 </div>
@@ -755,6 +810,9 @@
                         आपका स्कोर: <strong style="color: #10b981;">80 / 100</strong>
                     </p>
                     <div style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;">
+                        <a href="https://api.whatsapp.com/send?text=Quiz%20Rush%20Challenge" id="btn-quiz-win-share" class="btn-whatsapp-share" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i> WhatsApp पर स्कोर चैलेंज करें
+                        </a>
                         <button id="btn-quiz-restart" class="btn-primary-action">
                             <i class="fas fa-redo"></i> दोबारा खेलें (Play Again)
                         </button>
@@ -803,6 +861,9 @@
                         आपने कुल <strong style="color: #38bdf8;">140 m</strong> दूरी तय की!
                     </p>
                     <div style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;">
+                        <a href="https://api.whatsapp.com/send?text=Neon%20Dash%20Challenge" id="btn-runner-win-share" class="btn-whatsapp-share" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i> WhatsApp पर स्कोर शेयर करें
+                        </a>
                         <button id="btn-runner-play-again" class="btn-primary-action" style="background: linear-gradient(135deg, #7c3aed, #6d28d9);">
                             <i class="fas fa-redo"></i> फिर से खेलें (Try Again)
                         </button>
@@ -816,31 +877,6 @@
 
     </main>
 
-    <!-- Ad Unit 2 -->
-    <div class="ad-section">
-        <span class="ad-label">Advertisement</span>
-        <div class="ad-unit-responsive">
-            <ins class="adsbygoogle"
-                 style="display:block"
-                 data-ad-client="ca-pub-9947170873414654"
-                 data-ad-slot="1234567890"
-                 data-ad-format="auto"
-                 data-full-width-responsive="true"></ins>
-            <script>
-                 if (window.safelyPushAd) {
-                     window.safelyPushAd(document.currentScript.previousElementSibling);
-                 } else {
-                     try {
-                         var el = document.currentScript.previousElementSibling;
-                         if (el && el.offsetWidth > 0) {
-                             (adsbygoogle = window.adsbygoogle || []).push({});
-                         }
-                     } catch(e) {}
-                 }
-            </script>
-        </div>
-    </div>
-
     <!-- Featured Native Android Apps Showcase -->
     <section class="apps-promo-section">
         <h2 class="section-title" style="margin-bottom: 10px;">हमारे मुख्य एंड्रॉइड गेम्स और ऐप्स (Official Apps)</h2>
@@ -851,7 +887,7 @@
         <div class="apps-grid">
             <!-- App 1: Arrow Maze -->
             <div class="app-promo-card">
-                <img src="/public/assets/aistudio/app_icon_c642a752.jpeg" alt="Arrow Maze Puzzle Game" class="app-promo-img" style="box-shadow: 0 4px 15px rgba(34, 197, 94, 0.35); border: 2px solid rgba(34, 197, 94, 0.5);">
+                <img src="arrow-maze-icon.jpeg" alt="Arrow Maze Puzzle Game" class="app-promo-img" loading="lazy" decoding="async" style="box-shadow: 0 4px 15px rgba(34, 197, 94, 0.35); border: 2px solid rgba(34, 197, 94, 0.5);">
                 <h3 style="margin-bottom: 6px;">Arrow Maze Puzzle Game</h3>
                 <span style="display: inline-block; background: rgba(16, 185, 129, 0.15); color: #10b981; font-size: 0.75rem; font-weight: 700; padding: 2px 10px; border-radius: 9999px; margin-bottom: 12px;">NEW RELEASE</span>
                 <p style="color: var(--text-light); font-size: 0.92rem; margin-bottom: 20px;">
@@ -864,7 +900,7 @@
 
             <!-- App 2: Quiz Master -->
             <div class="app-promo-card">
-                <img src="logo.png" alt="Quiz Master App" class="app-promo-img" style="box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3); border: 2px solid rgba(37, 99, 235, 0.4);">
+                <img src="logo.png" alt="Quiz Master App" class="app-promo-img" loading="lazy" decoding="async" style="box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3); border: 2px solid rgba(37, 99, 235, 0.4);">
                 <h3 style="margin-bottom: 6px;">Quiz Master App</h3>
                 <span style="display: inline-block; background: rgba(37, 99, 235, 0.15); color: #2563eb; font-size: 0.75rem; font-weight: 700; padding: 2px 10px; border-radius: 9999px; margin-bottom: 12px;">TOP RATED GK APP</span>
                 <p style="color: var(--text-light); font-size: 0.92rem; margin-bottom: 20px;">
@@ -889,15 +925,17 @@
         </div>
         
         <div class="social-links">
-            <a href="https://play.google.com/store/apps/details?id=com.pavandigitalservice.game.arrow_puzzle&pcampaignid=web_share" target="_blank" title="Arrow Maze on Google Play"><i class="fab fa-google-play"></i></a>
-            <a href="#" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-            <a href="#" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://play.google.com/store/apps/details?id=com.pavandigitalservice.game.arrow_puzzle&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" title="Arrow Maze on Google Play"><i class="fab fa-google-play"></i></a>
+            <a href="https://play.google.com/store/apps/details?id=com.pavan.quizmaster" target="_blank" rel="noopener noreferrer" title="Quiz Master App"><i class="fas fa-graduation-cap"></i></a>
+            <a href="mailto:psingh718371@gmail.com" title="Email Pavan Digital Service"><i class="fas fa-envelope"></i></a>
         </div>
         <hr>
         
         <div class="footer-links">
             <a href="privacy-policy.html">Privacy Policy</a>
             <a href="terms-of-service.html">Terms of Service</a>
+            <a href="disclaimer.html">Disclaimer</a>
+            <a href="resume-maker.html">Resume Maker</a>
             <a href="index.html#my-apps">Apps</a>
             <a href="index.html#contact-me">Contact</a>
         </div>
@@ -912,28 +950,90 @@
     document.addEventListener('DOMContentLoaded', () => {
 
         // ----------------------------------------------------
-        // TAB SWITCHER
+        // VIRAL WHATSAPP SHARE HELPERS & TAB SWITCHER
         // ----------------------------------------------------
         const tabBtns = document.querySelectorAll('.tab-btn');
         const panels = document.querySelectorAll('.game-panel');
+        const arcadeShareWa = document.getElementById('btn-arcade-share-wa');
+        const arcadeCopyBtn = document.getElementById('btn-arcade-copy-link');
+        const ludoShareInline = document.getElementById('btn-ludo-share-inline');
+
+        function buildWhatsAppUrl(message) {
+            return `https://api.whatsapp.com/send?text=${encodeURIComponent(message)}`;
+        }
+
+        function getGameShareUrl(hashTag) {
+            const baseUrl = window.location.href.split('#')[0];
+            return hashTag ? `${baseUrl}#${hashTag}` : baseUrl;
+        }
+
+        function getActiveGameHash() {
+            const activeTab = document.querySelector('.tab-btn.active');
+            const target = activeTab ? activeTab.getAttribute('data-target') : 'panel-ludo';
+            if (target === 'panel-quiz') return 'quiz';
+            if (target === 'panel-runner') return 'runner';
+            return 'ludo';
+        }
+
+        function updateArcadeHeaderShare() {
+            const hash = getActiveGameHash();
+            const shareUrl = getGameShareUrl(hash);
+            let msg = `🎲 आओ साथ में फ्री ऑनलाइन लूडो (Ludo Online) खेलें! बिना ऐप डाउनलोड किए सीधे मोबाइल ब्राउज़र में चलता है:\n${shareUrl}`;
+            if (hash === 'quiz') {
+                msg = `🧠 क्या आप इस हिंदी GK Quiz Rush चैलेंज में 100 अंक ला सकते हैं? अभी बिना डाउनलोड किए सीधे ब्राउज़र में खेलें:\n${shareUrl}`;
+            } else if (hash === 'runner') {
+                msg = `⚡ तेज़ रफ्तार Neon Dash (Cyber Runner) गेम सीधे ब्राउज़र में खेलें और मेरा हाई स्कोर तोड़ें:\n${shareUrl}`;
+            }
+            if (arcadeShareWa) arcadeShareWa.setAttribute('href', buildWhatsAppUrl(msg));
+            if (ludoShareInline) {
+                const ludoMsg = `🎲 आओ साथ में फ्री ऑनलाइन लूडो (Ludo Online) खेलें! बिना ऐप डाउनलोड किए सीधे ब्राउज़र में 1v1 या Computer के साथ:\n${getGameShareUrl('ludo')}`;
+                ludoShareInline.setAttribute('href', buildWhatsAppUrl(ludoMsg));
+            }
+        }
+
+        function activateGameTab(targetId) {
+            tabBtns.forEach(b => b.classList.toggle('active', b.getAttribute('data-target') === targetId));
+            panels.forEach(p => p.classList.toggle('active', p.id === targetId));
+            if (targetId === 'panel-runner' && typeof startRunnerLoop === 'function') {
+                startRunnerLoop();
+            }
+            updateArcadeHeaderShare();
+        }
 
         tabBtns.forEach(btn => {
             btn.addEventListener('click', () => {
-                tabBtns.forEach(b => b.classList.remove('active'));
-                panels.forEach(p => p.classList.remove('active'));
-
-                btn.classList.add('active');
                 const targetId = btn.getAttribute('data-target');
-                const targetPanel = document.getElementById(targetId);
-                if (targetPanel) {
-                    targetPanel.classList.add('active');
-                    // Resize/Trigger canvases when tab switches
-                    if (targetId === 'panel-runner' && typeof startRunnerLoop === 'function') {
-                        startRunnerLoop();
-                    }
-                }
+                if (targetId) activateGameTab(targetId);
             });
         });
+
+        arcadeCopyBtn?.addEventListener('click', async () => {
+            const shareUrl = getGameShareUrl(getActiveGameHash());
+            const oldHtml = arcadeCopyBtn.innerHTML;
+            try {
+                if (navigator.clipboard) {
+                    await navigator.clipboard.writeText(shareUrl);
+                } else {
+                    const tmp = document.createElement('input');
+                    tmp.value = shareUrl;
+                    document.body.appendChild(tmp);
+                    tmp.select();
+                    document.execCommand('copy');
+                    tmp.remove();
+                }
+                arcadeCopyBtn.innerHTML = '<i class="fas fa-check"></i> लिंक कॉपी हो गया!';
+                setTimeout(() => { arcadeCopyBtn.innerHTML = oldHtml; }, 2200);
+            } catch (e) {
+                arcadeCopyBtn.innerHTML = '<i class="fas fa-check"></i> कॉपी किया गया!';
+                setTimeout(() => { arcadeCopyBtn.innerHTML = oldHtml; }, 2200);
+            }
+        });
+
+        // Support direct hash links from WhatsApp shares (#ludo, #quiz, #runner)
+        const initialHash = window.location.hash.replace('#', '').toLowerCase();
+        if (initialHash === 'quiz') activateGameTab('panel-quiz');
+        else if (initialHash === 'runner') activateGameTab('panel-runner');
+        else updateArcadeHeaderShare();
 
         // ====================================================
         // GAME 1: LUDO ONLINE (लूडो ऑनलाइन) GAME ENGINE
@@ -1739,6 +1839,18 @@
                     });
                 }
 
+                const ludoWinShare = document.getElementById('btn-ludo-win-share');
+                if (ludoWinShare) {
+                    const ludoUrl = getGameShareUrl('ludo');
+                    let shareText = `🎲 मैं ऑनलाइन Ludo खेल रहा हूँ! बिना ऐप डाउनलोड किए सीधे ब्राउज़र में खेलें और मुझे चैलेंज करें:\n${ludoUrl}`;
+                    if (vsComputer && isRed) {
+                        shareText = `🏆 मैंने अभी Ludo Online में कंप्यूटर को हराकर मैच जीत लिया! क्या आप भी जीत सकते हैं? बिना डाउनलोड किए फ्री खेलें:\n${ludoUrl}`;
+                    } else if (!vsComputer) {
+                        shareText = `🏆 अभी दोस्तों के साथ शानदार Ludo Online मैच खेला और ${isRed ? 'लाल (Player 1)' : 'हरा (Player 2)'} विजेता बना! आप भी फ्री खेलें:\n${ludoUrl}`;
+                    }
+                    ludoWinShare.setAttribute('href', buildWhatsAppUrl(shareText));
+                }
+
                 winOverlay.style.display = 'flex';
                 drawBoard();
             }
@@ -1982,6 +2094,12 @@
                 clearInterval(timerInterval);
                 overOverlay.style.display = 'flex';
                 finalStats.innerHTML = `आपका कुल स्कोर: <strong style="color: #10b981; font-size: 1.4rem;">${score}</strong> अंक! (${bestScore > score ? `सर्वश्रेष्ठ स्कोर: ${bestScore}` : '🎉 नया व्यक्तिगत रिकॉर्ड!'})`;
+                const quizWinShare = document.getElementById('btn-quiz-win-share');
+                if (quizWinShare) {
+                    const quizUrl = getGameShareUrl('quiz');
+                    const shareText = `🧠 मैंने Quiz Rush (GK Challenge) में ${score} अंक स्कोर किए! क्या आप मेरा रिकॉर्ड तोड़ सकते हैं? सीधे ब्राउज़र में फ्री खेलें:\n${quizUrl}`;
+                    quizWinShare.setAttribute('href', buildWhatsAppUrl(shareText));
+                }
             }
 
             function resetQuiz() {
@@ -2337,7 +2455,14 @@
                 isRunning = false;
                 cancelAnimationFrame(animId);
                 overlay.style.display = 'flex';
-                finalMsg.innerHTML = `आपने कुल <strong style="color: #38bdf8;">${Math.floor(scoreDistance)} m</strong> दूरी तय की और <strong style="color: #facc15;">${coinsCollected}</strong> सिक्के एकत्र किए!`;
+                const finalDist = Math.floor(scoreDistance);
+                finalMsg.innerHTML = `आपने कुल <strong style="color: #38bdf8;">${finalDist} m</strong> दूरी तय की और <strong style="color: #facc15;">${coinsCollected}</strong> सिक्के एकत्र किए!`;
+                const runnerWinShare = document.getElementById('btn-runner-win-share');
+                if (runnerWinShare) {
+                    const runnerUrl = getGameShareUrl('runner');
+                    const shareText = `⚡ मैंने Neon Dash (Cyber Runner) में ${finalDist}m दौड़कर ${coinsCollected} सिक्के जीते! क्या आप मुझसे आगे जा सकते हैं? फ्री खेलें:\n${runnerUrl}`;
+                    runnerWinShare.setAttribute('href', buildWhatsAppUrl(shareText));
+                }
             }
 
             window.startRunnerLoop = function () {

@@ -39,7 +39,35 @@ const BLOG_POSTS_DATA = [
         title: 'विकसित भारत',
         excerpt: 'कर्ज के जाल और आर्थिक चुनौतियों से निकलकर कैसे बनेगा वास्तव में विकसित और आत्मनिर्भर भारत।',
         image: 'src/assets/images/viksit_bharat_1794570312771.jpg',
-        date: 'Last updated: November 13, 2026'
+        date: 'Last updated: November 13, 2026',
+        category: 'vision'
+    },
+    {
+        id: 'blog-post-4',
+        url: 'blog-4.html',
+        title: 'सरकारी फॉर्म के लिए फोटो 50KB और सिग्नेचर 20KB में कैसे बनाएं?',
+        excerpt: 'SSC, MPPSC, Vyapam और Railway फॉर्म के लिए मोबाइल से फोटो 20KB-50KB और सिग्नेचर 10KB-20KB रिसाइज़ करने की आसान गाइड।',
+        image: 'src/assets/images/photo_resizer_guide_1796709215751.jpg',
+        date: 'Last updated: December 07, 2026',
+        category: 'guide'
+    },
+    {
+        id: 'blog-post-5',
+        url: 'blog-5.html',
+        title: 'Fresher के लिए सही और प्रोफेशनल Resume कैसे बनाएं?',
+        excerpt: 'पहली नौकरी के लिए असरदार A4 Resume बनाने का सही फॉर्मेट, Career Objective, Skills और फ्री PDF टूल।',
+        image: 'src/assets/images/fresher_resume_guide_1796709216589.jpg',
+        date: 'Last updated: December 07, 2026',
+        category: 'guide'
+    },
+    {
+        id: 'blog-post-6',
+        url: 'blog-6.html',
+        title: 'MP Online और CSC डिजिटल सेवा केंद्र की मुख्य सेवाएं व डॉक्यूमेंट लिस्ट',
+        excerpt: 'समग्र e-KYC, आयुष्मान कार्ड, आय-जाति-निवास प्रमाण पत्र और ऑनलाइन परीक्षा फॉर्म के ज़रूरी डॉक्यूमेंट्स की पूरी जानकारी।',
+        image: 'src/assets/images/mponline_csc_guide_1796709217018.jpg',
+        date: 'Last updated: December 07, 2026',
+        category: 'guide'
     }
 ];
 
@@ -55,6 +83,9 @@ function initBlogEnhancements() {
         const path = window.location.pathname;
         if (path.includes('blog-2')) currentPostId = 'blog-post-2';
         else if (path.includes('blog-3')) currentPostId = 'blog-post-3';
+        else if (path.includes('blog-4')) currentPostId = 'blog-post-4';
+        else if (path.includes('blog-5')) currentPostId = 'blog-post-5';
+        else if (path.includes('blog-6')) currentPostId = 'blog-post-6';
         else currentPostId = 'blog-post-1';
     }
 
@@ -179,7 +210,12 @@ function showShareToast(message) {
 
 // 3. Related Posts
 function insertRelatedPosts(container, currentPostId) {
-    const related = BLOG_POSTS_DATA.filter(p => p.id !== currentPostId);
+    const currentPost = BLOG_POSTS_DATA.find(p => p.id === currentPostId);
+    const currentCategory = currentPost?.category || 'vision';
+    const others = BLOG_POSTS_DATA.filter(p => p.id !== currentPostId);
+    const sameCategory = others.filter(p => (p.category || 'vision') === currentCategory);
+    const diffCategory = others.filter(p => (p.category || 'vision') !== currentCategory);
+    const related = [...sameCategory, ...diffCategory].slice(0, 3);
     if (related.length === 0) return;
 
     const relatedHTML = `

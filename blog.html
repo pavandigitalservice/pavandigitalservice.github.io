@@ -3,8 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog - Pavan Digital Service</title>
-    <meta name="description" content="राजनीतिक सुधार, भारत की शिक्षा व्यवस्था में बदलाव और विकसित भारत पर पवन शिल्पी के नवीनतम विचार और ब्लॉग पढ़ें।">
+    <title>Blog & How-To Guides - Pavan Digital Service</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+    <meta name="description" content="सरकारी फॉर्म फोटो 50KB रिसाइज़ गाइड, Fresher Resume टिप्स, MP Online / CSC सेवाओं की जानकारी और विकसित भारत पर उपयोगी हिंदी ब्लॉग पढ़ें।">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
@@ -22,18 +25,24 @@
     <!-- Particles.js container -->
     <div id="tsparticles"></div>
     <nav>
-        <div class="logo"><a href="index.htm" style="text-decoration: none; color: #2563eb;">pavan digital service</a></div>
+        <div class="logo"><a href="index.html" style="text-decoration: none; color: #2563eb;">pavan digital service</a></div>
         <div class="nav-links">
-            <a href="index.htm#my-apps">Apps</a>
-            <a href="index.htm#about-me">About</a>
+            <a href="index.html#my-apps">Apps</a>
+            <a href="index.html#about-me">About</a>
             <a href="blog.html">Blog</a>
             <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Map</a>
             <a href="game.html">Game</a>
             <a href="resume-maker.html">Resume Maker</a>
-            <a href="index.htm#contact-me">Contact</a>
+            <a href="exam-tools.html">Exam Tools</a>
+            <a href="index.html#contact-me">Contact</a>
         </div>
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
             <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
         </button>
     </nav>
 
@@ -57,14 +66,44 @@
                 </button>
             </div>
             <div class="blog-search-meta">
-                <span id="blog-search-stats" class="blog-search-stats">3 ब्लॉग उपलब्ध हैं (3 blogs available)</span>
+                <span id="blog-search-stats" class="blog-search-stats">6 ब्लॉग उपलब्ध हैं (6 blogs available)</span>
             </div>
         </div>
 
         <div class="blog-grid" id="blog-grid">
+            <!-- Blog Post 4 (SEO How-To Guide) -->
+            <div class="blog-card" data-title="सरकारी फॉर्म के लिए फोटो 50KB और सिग्नेचर 20KB में कैसे बनाएं?" data-keywords="photo 50kb signature 20kb resize ssc mppsc vyapam esb railway sarkari form dop फोटो रिसाइज़ सिग्नेचर सरकारी फॉर्म">
+                <img src="src/assets/images/photo_resizer_guide_1796709215751.jpg" alt="सरकारी फॉर्म के लिए फोटो 50KB और सिग्नेचर 20KB रिसाइज़ गाइड" class="blog-card-img" loading="lazy" decoding="async">
+                <div class="blog-card-content">
+                    <span class="blog-card-date">Last updated: December 07, 2026</span>
+                    <h3 class="blog-card-title">सरकारी फॉर्म के लिए फोटो 50KB और सिग्नेचर 20KB में कैसे बनाएं?</h3>
+                    <p class="blog-card-excerpt">SSC, MPPSC, Vyapam (MP ESB) और Railway के ऑनलाइन फॉर्म में फोटो रिजेक्ट होने से बचाएं। जानें सही KB साइज, Name &amp; DOP नियम और मोबाइल से 1 क्लिक में फ्री फोटो रिसाइज़ करने का तरीका।</p>
+                    <a href="blog-4.html" class="blog-card-link">Read More →</a>
+                </div>
+            </div>
+            <!-- Blog Post 5 (SEO How-To Guide) -->
+            <div class="blog-card" data-title="Fresher के लिए सही और प्रोफेशनल Resume कैसे बनाएं?" data-keywords="fresher resume cv biodata job interview format pdf 10th 12th graduate फ्रेशर रिज़्यूमे नौकरी बायोडाटा">
+                <img src="src/assets/images/fresher_resume_guide_1796709216589.jpg" alt="Fresher के लिए प्रोफेशनल A4 Resume बनाने की गाइड" class="blog-card-img" loading="lazy" decoding="async">
+                <div class="blog-card-content">
+                    <span class="blog-card-date">Last updated: December 07, 2026</span>
+                    <h3 class="blog-card-title">Fresher के लिए सही और प्रोफेशनल Resume कैसे बनाएं?</h3>
+                    <p class="blog-card-excerpt">10th, 12th या Graduation के बाद पहली नौकरी के लिए साफ-सुथरा A4 Resume कैसे तैयार करें? जानें सही फॉर्मेट, Career Objective के उदाहरण, आम गलतियाँ और फ्री ऑनलाइन Resume Maker टूल।</p>
+                    <a href="blog-5.html" class="blog-card-link">Read More →</a>
+                </div>
+            </div>
+            <!-- Blog Post 6 (SEO How-To Guide) -->
+            <div class="blog-card" data-title="MP Online और CSC डिजिटल सेवा केंद्र की मुख्य सेवाएं व डॉक्यूमेंट लिस्ट" data-keywords="mp online csc digital seva samagra ekyc ayushman card income domicile certificate badi raisen एमपी ऑनलाइन सीएससी समग्र आयुष्मान प्रमाण पत्र">
+                <img src="src/assets/images/mponline_csc_guide_1796709217018.jpg" alt="MP Online और CSC डिजिटल सेवा केंद्र की प्रमुख सेवाएं" class="blog-card-img" loading="lazy" decoding="async">
+                <div class="blog-card-content">
+                    <span class="blog-card-date">Last updated: December 07, 2026</span>
+                    <h3 class="blog-card-title">MP Online और CSC डिजिटल सेवा केंद्र की मुख्य सेवाएं व डॉक्यूमेंट लिस्ट</h3>
+                    <p class="blog-card-excerpt">समग्र e-KYC, आयुष्मान कार्ड, आय-जाति-निवास प्रमाण पत्र और सरकारी परीक्षा फॉर्म भरने से पहले कौन-से डॉक्यूमेंट साथ ले जाने चाहिए? जानें पूरी सेवा सूची और समय बचाने वाले टिप्स।</p>
+                    <a href="blog-6.html" class="blog-card-link">Read More →</a>
+                </div>
+            </div>
             <!-- Blog Post 1 -->
             <div class="blog-card" data-title="भारतीय राजनीती में सुधार" data-keywords="राजनीति चुनाव पार्टियां सुधार democracy election politics reform bharat">
-                <img src="src/assets/images/politics_reform_1794570266533.jpg" alt="भारतीय राजनीति में सुधार - चुनावी और लोकतांत्रिक बदलाव" class="blog-card-img">
+                <img src="src/assets/images/politics_reform_1794570266533.jpg" alt="भारतीय राजनीति में सुधार - चुनावी और लोकतांत्रिक बदलाव" class="blog-card-img" loading="lazy" decoding="async">
                 <div class="blog-card-content">
                     <span class="blog-card-date">Last updated: November 13, 2026</span>
                     <h3 class="blog-card-title">भारतीय राजनीती में सुधार</h3>
@@ -74,7 +113,7 @@
             </div>
             <!-- Blog Post 2 -->
             <div class="blog-card" data-title="भारत की शिक्षा व्यावस्था और उसमे सुधार" data-keywords="शिक्षा स्कूल कॉलेज डिग्री हुनर skill education jobs रोजगार solution">
-                <img src="src/assets/images/skill_education_1794570268151.jpg" alt="भारत की शिक्षा व्यवस्था और स्किल आधारित सुधार" class="blog-card-img">
+                <img src="src/assets/images/skill_education_1794570268151.jpg" alt="भारत की शिक्षा व्यवस्था और स्किल आधारित सुधार" class="blog-card-img" loading="lazy" decoding="async">
                 <div class="blog-card-content">
                     <span class="blog-card-date">Last updated: November 13, 2026</span>
                     <h3 class="blog-card-title">भारत की शिक्षा व्यावस्था और उसमे सुधार</h3>
@@ -84,7 +123,7 @@
             </div>
             <!-- Blog Post 3 -->
             <div class="blog-card" data-title="विकसित भारत" data-keywords="विकसित भारत कर्ज अर्थव्यवस्था आर्थिक विकास viksit bharat economic growth loan debt">
-                <img src="src/assets/images/viksit_bharat_1794570312771.jpg" alt="विकसित भारत और आर्थिक आत्मनिर्भरता" class="blog-card-img">
+                <img src="src/assets/images/viksit_bharat_1794570312771.jpg" alt="विकसित भारत और आर्थिक आत्मनिर्भरता" class="blog-card-img" loading="lazy" decoding="async">
                 <div class="blog-card-content">
                     <span class="blog-card-date">Last updated: November 13, 2026</span>
                     <h3 class="blog-card-title">विकसित भारत</h3>
@@ -93,31 +132,6 @@
                 </div>
             </div>
             <!-- Add more blog cards as needed -->
-        </div>
-
-        <!-- Google AdSense Ad Unit -->
-        <div class="ad-section">
-            <span class="ad-label">Advertisement</span>
-            <div class="ad-unit-responsive">
-                <ins class="adsbygoogle"
-                     style="display:block"
-                     data-ad-client="ca-pub-9947170873414654"
-                     data-ad-slot="1234567890"
-                     data-ad-format="auto"
-                     data-full-width-responsive="true"></ins>
-                <script>
-                     if (window.safelyPushAd) {
-                         window.safelyPushAd(document.currentScript.previousElementSibling);
-                     } else {
-                         try {
-                             var el = document.currentScript.previousElementSibling;
-                             if (el && el.offsetWidth > 0) {
-                                 (adsbygoogle = window.adsbygoogle || []).push({});
-                             }
-                         } catch(e) {}
-                     }
-                </script>
-            </div>
         </div>
 
         <!-- No Results Fallback Message -->
@@ -133,14 +147,17 @@
 
     <footer>
         <div class="social-links">
-            <a href="#" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-            <a href="#" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://play.google.com/store/apps/details?id=com.pavandigitalservice.game.arrow_puzzle&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" title="Arrow Maze on Google Play"><i class="fab fa-google-play"></i></a>
+            <a href="https://play.google.com/store/apps/details?id=com.pavan.quizmaster" target="_blank" rel="noopener noreferrer" title="Quiz Master App"><i class="fas fa-graduation-cap"></i></a>
+            <a href="mailto:psingh718371@gmail.com" title="Email Pavan Digital Service"><i class="fas fa-envelope"></i></a>
         </div>
         <hr>
         <div class="footer-links">
             <a href="privacy-policy.html">Privacy Policy</a>
             <a href="terms-of-service.html">Terms of Service</a>
-            <a href="index.htm#contact-me">Contact Us</a>
+            <a href="disclaimer.html">Disclaimer</a>
+            <a href="resume-maker.html">Resume Maker</a>
+            <a href="index.html#contact-me">Contact Us</a>
         </div>
         <p class="copyright">&copy; 2026 Pavan Digital Service. All rights reserved.</p>
     </footer>

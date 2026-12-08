@@ -1,0 +1,10 @@
+# Robots.txt for Pavan Digital Service
+User-agent: *
+Allow: /
+
+# Explicitly allow Google AdSense crawler
+User-agent: Mediapartners-Google
+Allow: /
+
+# XML Sitemap (Replace domain with your exact GitHub Pages or Custom Domain URL)
+Sitemap: https://pavandigitalservice.github.io/sitemap.xml

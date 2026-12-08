@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>विकसित भारत- Pavan Digital Service</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
     <meta name="description" content="भारत का कुल सार्वजनिक कर्ज (Public Debt) वर्तमान आंकड़ों के अनुसार लगभग 170 से 185 लाख करोड़ रुपये के आसपास पहुंच चुका है, जो देश की कुल जीडीपी (GDP) का लगभग 80% से अधिक है। यदि इसमें निजी कॉर्पोरेट और अन्य बाहरी देनदारियों को भी जोड़ दिया जाए, तो यह आंकड़ा आपके द्वारा बताए गए 205 लाख करोड़ रुपये के अनुमान के बेहद करीब पहुंच जाता है।">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -23,17 +26,24 @@
     <div id="tsparticles"></div>
 
     <nav>
-        <div class="logo"><a href="index.htm" style="text-decoration: none; color: #2563eb;">pavan digital service</a></div>
+        <div class="logo"><a href="index.html" style="text-decoration: none; color: #2563eb;">pavan digital service</a></div>
         <div class="nav-links">
-            <a href="index.htm#my-apps">Apps</a>
-            <a href="index.htm#about-me">About</a>
+            <a href="index.html#my-apps">Apps</a>
+            <a href="index.html#about-me">About</a>
             <a href="blog.html">Blog</a>
             <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Map</a>
             <a href="game.html">Game</a>
-            <a href="index.htm#contact-me">Contact</a>
+            <a href="resume-maker.html">Resume Maker</a>
+            <a href="exam-tools.html">Exam Tools</a>
+            <a href="index.html#contact-me">Contact</a>
         </div>
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
             <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
         </button>
     </nav>
 
@@ -42,7 +52,7 @@
             <h1>विकसित भारत</h1>
             <span class="blog-card-date">Last updated: November 13, 2026 by Pavan Shilpi</span>
             <div class="blog-post-header">
-                <img src="src/assets/images/viksit_bharat_1794570312771.jpg" alt="विकसित भारत और आर्थिक आत्मनिर्भरता">
+                <img src="src/assets/images/viksit_bharat_1794570312771.jpg" alt="विकसित भारत और आर्थिक आत्मनिर्भरता" decoding="async" fetchpriority="high">
             </div>
             <div class="blog-post-content">
                 <p>भारत का कुल सार्वजनिक कर्ज (Public Debt) वर्तमान आंकड़ों के अनुसार लगभग 170 से 185 लाख करोड़ रुपये के आसपास पहुंच चुका है, जो देश की कुल जीडीपी (GDP) का लगभग 80% से अधिक है। यदि इसमें निजी कॉर्पोरेट और अन्य बाहरी देनदारियों को भी जोड़ दिया जाए, तो यह आंकड़ा आपके द्वारा बताए गए 205 लाख करोड़ रुपये के अनुमान के बेहद करीब पहुंच जाता है।
@@ -78,29 +88,6 @@
 
 यह इस आर्टिकल का पहला भाग (कर्ज और इम्पोर्ट की समस्या व समाधान) है।</p>
 
-                <!-- In-Article Google AdSense Ad Unit -->
-                <div class="ad-unit-article">
-                    <span class="ad-label">Advertisement</span>
-                    <ins class="adsbygoogle"
-                         style="display:block; text-align:center;"
-                         data-ad-layout="in-article"
-                         data-ad-format="fluid"
-                         data-ad-client="ca-pub-9947170873414654"
-                         data-ad-slot="1234567890"></ins>
-                    <script>
-                         if (window.safelyPushAd) {
-                             window.safelyPushAd(document.currentScript.previousElementSibling);
-                         } else {
-                             try {
-                                 var el = document.currentScript.previousElementSibling;
-                                 if (el && el.offsetWidth > 0) {
-                                     (adsbygoogle = window.adsbygoogle || []).push({});
-                                 }
-                             } catch(e) {}
-                         }
-                    </script>
-                </div>
-
                 <h3>विकेंद्रीकृत रिफाइनरी मॉडल—दलालों का अंत, रोज़गार की बाढ़ और ट्रांसपोर्ट के खर्चे की बचत</h3>
                 <p>कृषि व्यवस्था को पूरी तरह से आत्मनिर्भर बनाने के लिए हमें फसल बेचने और प्रोसेसिंग के पुराने और थकाऊ तरीके को बदलना होगा। अभी तक किसान मंडी और बिचौलियों (दलालों) के चक्कर में पिसा जाता है और फिर वही कच्चा माल सैकड़ों किलोमीटर दूर फैक्ट्रियों में भेजा जाता है, जिससे केवल ट्रांसपोर्ट का खर्च और महंगाई बढ़ती है।
 
@@ -134,17 +121,9 @@
 
 इस मॉडल से किसान को सही दाम, युवाओं को अपने ही जिले में काम, और देश की जनता को महंगाई से परमानेंट आराम मिलेगा।</p>
 
-                <h3>3.ब्रांड वैल्यू और भरोसा</h3>
-                <p>एक पेशेवर और एकसमान डिज़ाइन (Consistency) ब्रांड की छवि को सुधारता है और उपयोगकर्ताओं के बीच विश्वास पैदा करता है।</p>
-
-                <h3>4. लागत और समय की बचत</h3>
-                <p>ऐप डेवलपमेंट की शुरुआत में ही UI/UX पर ध्यान देने से भविष्य में बड़े बदलावों, बग्स और रखरखाव (Maintenance) की ज़रूरत कम हो जाती है।</p>
-
-                <h3>5. प्रतिस्पर्धात्मक लाभ (Competitive Edge)</h3>
-                <p>भीड़ भरे ऐप मार्केट में, एक बेहतर अनुभव देने वाला ऐप अपने प्रतिस्पर्धियों से आगे निकल जाता है।</p>
-
-                    <h3>6.प्रभावी इंटरैक्शन</h3>
-                <p>मोबाइल ऐप में जेस्चर (जैसे स्वाइप, पिंच, टैप) का सही इस्तेमाल उपयोगकर्ता के अनुभव को स्वाभाविक और सुखद बनाता है।  UI ऐप के "लुक और फील" पर केंद्रित होता है, जबकि UX इस पर कि ऐप इस्तेमाल करने में "कैसा" है। </p>
+                <h3>निष्कर्ष: आत्मनिर्भर और कर्ज-मुक्त विकसित भारत की ओर</h3>
+                <p>एक वास्तविक विकसित भारत केवल बड़ी घोषणाओं से नहीं, बल्कि ठोस आर्थिक और संरचनात्मक सुधारों से बनेगा। जब हम अनावश्यक आयात (Import) पर रोक लगाकर घरेलू उत्पादन, कृषि-आधारित स्थानीय उद्योगों और कौशल-आधारित रोज़गार को प्राथमिकता देंगे, तभी देश का पैसा देश में रुकेगा और भारतीय रुपया वैश्विक स्तर पर मज़बूत होगा।</p>
+                <p>यदि हर जिले में स्थानीय संसाधनों पर आधारित प्रोसेसिंग यूनिट्स और लघु उद्योग विकसित हों, तो किसानों की आय बढ़ेगी, युवाओं को अपने ही क्षेत्र में रोज़गार मिलेगा और महंगाई से आम नागरिक को स्थायी राहत मिलेगी। यही एक सशक्त, स्वावलंबी और कर्ज-मुक्त विकसित भारत का व्यावहारिक रास्ता है।</p>
             </div>
 
             <!-- Comments Section -->
@@ -154,14 +133,17 @@
 
     <footer>
         <div class="social-links">
-            <a href="#" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-            <a href="#" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://play.google.com/store/apps/details?id=com.pavandigitalservice.game.arrow_puzzle&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" title="Arrow Maze on Google Play"><i class="fab fa-google-play"></i></a>
+            <a href="https://play.google.com/store/apps/details?id=com.pavan.quizmaster" target="_blank" rel="noopener noreferrer" title="Quiz Master App"><i class="fas fa-graduation-cap"></i></a>
+            <a href="mailto:psingh718371@gmail.com" title="Email Pavan Digital Service"><i class="fas fa-envelope"></i></a>
         </div>
         <hr>
         <div class="footer-links">
             <a href="privacy-policy.html">Privacy Policy</a>
             <a href="terms-of-service.html">Terms of Service</a>
-            <a href="index.htm#contact-me">Contact Us</a>
+            <a href="disclaimer.html">Disclaimer</a>
+            <a href="resume-maker.html">Resume Maker</a>
+            <a href="index.html#contact-me">Contact Us</a>
         </div>
         <p class="copyright">&copy; 2026 Pavan Digital Service. All rights reserved.</p>
     </footer>

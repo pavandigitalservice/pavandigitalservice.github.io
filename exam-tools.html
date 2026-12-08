@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Exam &amp; Form Tools - Photo Resizer (20KB/50KB), Age Calculator &amp; Image to PDF | Pavan Digital Service</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="SSC, MPPSC, Vyapam/ESB aur MP Online forms ke liye free online tools: Photo &amp; Signature KB Resizer (20KB/50KB), Exam Age Calculator aur Image to PDF Converter — 100% browser-based aur safe.">
+    <meta name="keywords" content="Photo Resizer 50KB, Signature Resizer 20KB, SSC Photo Resizer, MP Online Photo Tool, Exam Age Calculator India, Image to PDF Converter Free, Pavan Digital Service">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Pavan Digital Service">
+    <meta property="og:title" content="Free Exam &amp; Form Tools - Photo Resizer, Age Calculator &amp; Image to PDF">
+    <meta property="og:description" content="Resize exam photo &amp; signature to 20KB/50KB, calculate exact age on cutoff date, and convert marksheet photos to PDF directly in your browser.">
+    <meta property="og:image" content="logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Free Exam &amp; Form Tools - Photo Resizer, Age Calculator &amp; Image to PDF">
+    <meta name="twitter:description" content="Resize exam photo &amp; signature to 20KB/50KB, calculate exact age on cutoff date, and convert marksheet photos to PDF directly in your browser.">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Pavan Digital Service Exam & Form Tools Hub",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": "Free browser-based Photo & Signature KB Resizer (20KB/50KB), Exam Age Calculator, and Image to PDF Converter for Indian government exam and MP Online forms.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      }
+    }
+    </script>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google AdSense Safe Manager & Script -->
+    <script src="ads-manager.js"></script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9947170873414654" crossorigin="anonymous"></script>
+
+    <style>
+        :root {
+            --et-bg: #f4f7f9;
+            --et-surface: #ffffff;
+            --et-surface-subtle: #f8fafc;
+            --et-border: #e2e8f0;
+            --et-border-strong: #cbd5e1;
+            --et-text: #0f172a;
+            --et-text-muted: #475569;
+            --et-accent: #1d4ed8;
+            --et-accent-hover: #1e40af;
+            --et-accent-soft: #eff6ff;
+            --et-success: #15803d;
+            --et-success-soft: #f0fdf4;
+            --et-warning: #b45309;
+            --et-warning-soft: #fffbeb;
+            --et-danger: #b91c1c;
+            --et-danger-soft: #fef2f2;
+        }
+
+        body.dark-mode {
+            --et-bg: #0f172a;
+            --et-surface: #1e293b;
+            --et-surface-subtle: #0b1220;
+            --et-border: #334155;
+            --et-border-strong: #475569;
+            --et-text: #f1f5f9;
+            --et-text-muted: #94a3b8;
+            --et-accent: #3b82f6;
+            --et-accent-hover: #2563eb;
+            --et-accent-soft: rgba(59, 130, 246, 0.14);
+            --et-success: #4ade80;
+            --et-success-soft: rgba(34, 197, 94, 0.12);
+            --et-warning: #fbbf24;
+            --et-warning-soft: rgba(245, 158, 11, 0.12);
+            --et-danger: #f87171;
+            --et-danger-soft: rgba(239, 68, 68, 0.14);
+        }
+
+        body.et-body {
+            font-family: 'DM Sans', 'Poppins', sans-serif;
+            background: var(--et-bg);
+            color: var(--et-text);
+            margin: 0;
+        }
+
+        nav .nav-links a {
+            white-space: nowrap;
+        }
+
+        .et-mono {
+            font-family: 'JetBrains Mono', monospace;
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Header Banner */
+        .et-header {
+            background: var(--et-surface);
+            border-bottom: 1px solid var(--et-border);
+            padding: 32px 5% 24px;
+        }
+
+        .et-header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .et-header-top {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .et-kicker {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--et-accent);
+            margin-bottom: 6px;
+        }
+
+        .et-header h1 {
+            font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+            font-size: clamp(1.65rem, 3vw, 2.35rem);
+            font-weight: 800;
+            color: var(--et-text);
+            line-height: 1.2;
+            margin: 0 0 8px;
+            text-wrap: balance;
+        }
+
+        .et-header-desc {
+            color: var(--et-text-muted);
+            font-size: 0.96rem;
+            max-width: 68ch;
+            margin: 0;
+        }
+
+        .et-header-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        /* Segmented Tool Switcher */
+        .et-tabs {
+            display: inline-flex;
+            gap: 6px;
+            padding: 5px;
+            background: var(--et-surface-subtle);
+            border: 1px solid var(--et-border);
+            border-radius: 12px;
+            flex-wrap: wrap;
+            width: fit-content;
+            max-width: 100%;
+        }
+
+        .et-tab-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 18px;
+            min-height: 44px;
+            border: none;
+            border-radius: 8px;
+            background: transparent;
+            color: var(--et-text-muted);
+            font-family: inherit;
+            font-size: 0.92rem;
+            font-weight: 600;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+        }
+
+        .et-tab-btn:hover {
+            color: var(--et-text);
+        }
+
+        .et-tab-btn.active {
+            background: var(--et-accent);
+            color: #ffffff;
+            box-shadow: 0 2px 8px rgba(29, 78, 216, 0.22);
+        }
+
+        .et-tab-btn:focus-visible,
+        .et-btn:focus-visible,
+        .et-preset-btn:focus-visible,
+        .et-input:focus-visible,
+        .et-select:focus-visible {
+            outline: 2px solid var(--et-accent);
+            outline-offset: 2px;
+        }
+
+        /* Main Container */
+        .et-main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 28px 5% 64px;
+        }
+
+        .et-panel {
+            display: none;
+        }
+
+        .et-panel.active {
+            display: block;
+        }
+
+        /* Workspace Split Grid */
+        .et-workspace {
+            display: grid;
+            grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+            gap: 24px;
+            align-items: start;
+        }
+
+        .et-card {
+            background: var(--et-surface);
+            border: 1px solid var(--et-border);
+            border-radius: 14px;
+            padding: 24px;
+        }
+
+        .et-card-head {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 18px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--et-border);
+        }
+
+        .et-card-head h2 {
+            font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--et-text);
+            margin: 0 0 4px;
+        }
+
+        .et-card-head p {
+            color: var(--et-text-muted);
+            font-size: 0.88rem;
+            margin: 0;
+        }
+
+        /* Buttons */
+        .et-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 10px 18px;
+            min-height: 44px;
+            border-radius: 9px;
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            white-space: nowrap;
+            border: 1px solid transparent;
+            transition: transform 0.15s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+        }
+
+        .et-btn:active {
+            transform: scale(0.98);
+        }
+
+        .et-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .et-btn-primary {
+            background: var(--et-accent);
+            color: #ffffff;
+        }
+
+        .et-btn-primary:hover:not(:disabled) {
+            background: var(--et-accent-hover);
+        }
+
+        .et-btn-success {
+            background: #15803d;
+            color: #ffffff;
+        }
+
+        .et-btn-success:hover:not(:disabled) {
+            background: #166534;
+        }
+
+        .et-btn-whatsapp {
+            background: #16a34a;
+            color: #ffffff;
+        }
+
+        .et-btn-whatsapp:hover:not(:disabled) {
+            background: #15803d;
+        }
+
+        .et-btn-secondary {
+            background: var(--et-surface-subtle);
+            color: var(--et-text);
+            border-color: var(--et-border-strong);
+        }
+
+        .et-btn-secondary:hover:not(:disabled) {
+            border-color: var(--et-accent);
+            color: var(--et-accent);
+        }
+
+        .et-btn-sm {
+            padding: 7px 12px;
+            min-height: 36px;
+            font-size: 0.82rem;
+        }
+
+        /* Dropzone */
+        .et-dropzone {
+            border: 2px dashed var(--et-border-strong);
+            border-radius: 12px;
+            background: var(--et-surface-subtle);
+            padding: 28px 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: border-color 0.18s ease, background-color 0.18s ease;
+        }
+
+        .et-dropzone:hover,
+        .et-dropzone.dragover {
+            border-color: var(--et-accent);
+            background: var(--et-accent-soft);
+        }
+
+        .et-dropzone-icon {
+            font-size: 2rem;
+            color: var(--et-accent);
+            margin-bottom: 10px;
+        }
+
+        .et-dropzone-title {
+            font-weight: 700;
+            font-size: 1rem;
+            color: var(--et-text);
+            margin-bottom: 4px;
+        }
+
+        .et-dropzone-sub {
+            font-size: 0.84rem;
+            color: var(--et-text-muted);
+        }
+
+        /* Preset Selector Bar */
+        .et-section-label {
+            display: block;
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: var(--et-text);
+            margin: 18px 0 8px;
+        }
+
+        .et-presets-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 8px;
+        }
+
+        .et-preset-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 2px;
+            padding: 10px 12px;
+            min-height: 44px;
+            border-radius: 9px;
+            border: 1px solid var(--et-border);
+            background: var(--et-surface-subtle);
+            color: var(--et-text);
+            font-family: inherit;
+            text-align: left;
+            cursor: pointer;
+            transition: border-color 0.18s ease, background-color 0.18s ease;
+        }
+
+        .et-preset-btn strong {
+            font-size: 0.86rem;
+            font-weight: 700;
+        }
+
+        .et-preset-btn span {
+            font-size: 0.76rem;
+            color: var(--et-text-muted);
+        }
+
+        .et-preset-btn:hover {
+            border-color: var(--et-accent);
+        }
+
+        .et-preset-btn.active {
+            border-color: var(--et-accent);
+            background: var(--et-accent-soft);
+        }
+
+        .et-preset-btn.active strong {
+            color: var(--et-accent);
+        }
+
+        /* Form Inputs */
+        .et-form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-top: 14px;
+        }
+
+        .et-form-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+            margin-top: 14px;
+        }
+
+        .et-field {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .et-field label {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--et-text-muted);
+        }
+
+        .et-input,
+        .et-select {
+            width: 100%;
+            min-height: 42px;
+            padding: 9px 12px;
+            border-radius: 8px;
+            border: 1px solid var(--et-border-strong);
+            background: var(--et-surface);
+            color: var(--et-text);
+            font-family: inherit;
+            font-size: 0.92rem;
+        }
+
+        .et-check-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 14px;
+            font-size: 0.88rem;
+            color: var(--et-text);
+            cursor: pointer;
+        }
+
+        .et-check-row input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--et-accent);
+            cursor: pointer;
+        }
+
+        .et-name-strip-fields {
+            display: none;
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid var(--et-border);
+        }
+
+        .et-name-strip-fields.show {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        /* Preview & Metrics */
+        .et-preview-stage {
+            min-height: 240px;
+            border: 1px solid var(--et-border);
+            border-radius: 12px;
+            background: var(--et-surface-subtle);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .et-preview-stage img {
+            max-width: 100%;
+            max-height: 310px;
+            border-radius: 6px;
+            border: 1px solid var(--et-border-strong);
+            background: #ffffff;
+            object-fit: contain;
+        }
+
+        .et-empty-note {
+            color: var(--et-text-muted);
+            font-size: 0.9rem;
+            max-width: 34ch;
+        }
+
+        .et-stats-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 16px;
+            font-size: 0.88rem;
+        }
+
+        .et-stats-table th,
+        .et-stats-table td {
+            padding: 10px 8px;
+            border-bottom: 1px solid var(--et-border);
+            text-align: left;
+        }
+
+        .et-stats-table th {
+            color: var(--et-text-muted);
+            font-weight: 600;
+            font-size: 0.8rem;
+        }
+
+        .et-stats-table td:last-child,
+        .et-stats-table th:last-child {
+            text-align: right;
+        }
+
+        .et-status-bar {
+            margin-top: 14px;
+            padding: 10px 14px;
+            border-radius: 9px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            display: none;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .et-status-bar.show {
+            display: flex;
+        }
+
+        .et-status-bar.ok {
+            background: var(--et-success-soft);
+            color: var(--et-success);
+            border: 1px solid var(--et-border);
+        }
+
+        .et-status-bar.warn {
+            background: var(--et-warning-soft);
+            color: var(--et-warning);
+            border: 1px solid var(--et-border);
+        }
+
+        .et-status-bar.err {
+            background: var(--et-danger-soft);
+            color: var(--et-danger);
+            border: 1px solid var(--et-border);
+        }
+
+        .et-action-row {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 18px;
+        }
+
+        /* Age Calculator Results */
+        .et-age-hero {
+            padding: 20px;
+            border-radius: 12px;
+            background: var(--et-accent-soft);
+            border: 1px solid var(--et-border);
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .et-age-main {
+            font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+            font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+            font-weight: 800;
+            color: var(--et-accent);
+            font-variant-numeric: tabular-nums;
+            line-height: 1.3;
+        }
+
+        .et-age-sub {
+            margin-top: 6px;
+            font-size: 0.86rem;
+            color: var(--et-text-muted);
+        }
+
+        .et-kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .et-kpi-item {
+            padding: 12px 14px;
+            border-radius: 10px;
+            border: 1px solid var(--et-border);
+            background: var(--et-surface-subtle);
+        }
+
+        .et-kpi-label {
+            font-size: 0.78rem;
+            color: var(--et-text-muted);
+            margin-bottom: 4px;
+        }
+
+        .et-kpi-val {
+            font-family: 'JetBrains Mono', monospace;
+            font-variant-numeric: tabular-nums;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--et-text);
+        }
+
+        .et-cutoff-chips {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+
+        /* Image to PDF Queue */
+        .et-pdf-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .et-pdf-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 12px;
+            border-radius: 10px;
+            border: 1px solid var(--et-border);
+            background: var(--et-surface-subtle);
+        }
+
+        .et-pdf-thumb {
+            width: 52px;
+            height: 64px;
+            border-radius: 6px;
+            object-fit: cover;
+            border: 1px solid var(--et-border-strong);
+            background: #ffffff;
+            flex-shrink: 0;
+        }
+
+        .et-pdf-meta {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .et-pdf-name {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--et-text);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .et-pdf-info {
+            font-size: 0.78rem;
+            color: var(--et-text-muted);
+            margin-top: 2px;
+        }
+
+        .et-pdf-controls {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-shrink: 0;
+        }
+
+        .et-icon-btn {
+            width: 34px;
+            height: 34px;
+            border-radius: 7px;
+            border: 1px solid var(--et-border-strong);
+            background: var(--et-surface);
+            color: var(--et-text);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: border-color 0.15s ease, color 0.15s ease;
+        }
+
+        .et-icon-btn:hover:not(:disabled) {
+            border-color: var(--et-accent);
+            color: var(--et-accent);
+        }
+
+        .et-icon-btn.danger:hover:not(:disabled) {
+            border-color: var(--et-danger);
+            color: var(--et-danger);
+        }
+
+        /* Editorial Guide / SEO Section */
+        .et-guide {
+            margin-top: 44px;
+            padding-top: 32px;
+            border-top: 1px solid var(--et-border);
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 24px;
+        }
+
+        .et-guide-col h3 {
+            font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--et-text);
+            margin: 0 0 8px;
+        }
+
+        .et-guide-col p {
+            font-size: 0.9rem;
+            color: var(--et-text-muted);
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .et-cross-bar {
+            margin-top: 32px;
+            padding: 20px 24px;
+            border-radius: 12px;
+            border: 1px solid var(--et-border);
+            background: var(--et-surface);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .et-cross-bar h3 {
+            font-size: 1.05rem;
+            margin: 0 0 4px;
+            color: var(--et-text);
+        }
+
+        .et-cross-bar p {
+            margin: 0;
+            font-size: 0.88rem;
+            color: var(--et-text-muted);
+        }
+
+        @media (max-width: 920px) {
+            .et-workspace {
+                grid-template-columns: 1fr;
+            }
+            .et-guide {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .et-header {
+                padding: 22px 4% 18px;
+            }
+            .et-main {
+                padding: 20px 4% 48px;
+            }
+            .et-card {
+                padding: 18px;
+            }
+            .et-presets-grid,
+            .et-form-grid,
+            .et-form-grid-3,
+            .et-name-strip-fields.show {
+                grid-template-columns: 1fr;
+            }
+            .et-tabs {
+                width: 100%;
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+            .et-tab-btn {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body class="et-body">
+    <!-- Loading Spinner -->
+    <div id="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+
+    <nav>
+        <div class="logo"><a href="index.html">pavan digital service</a></div>
+        <div class="nav-links">
+            <a href="index.html#my-apps">Apps</a>
+            <a href="blog.html">Blog</a>
+            <a href="game.html">Game</a>
+            <a href="resume-maker.html">Resume Maker</a>
+            <a href="exam-tools.html" style="color: #2563eb; font-weight: 600;">Exam Tools</a>
+            <a href="index.html#contact-me">Contact</a>
+        </div>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+        </button>
+    </nav>
+
+    <!-- Workspace Header -->
+    <header class="et-header">
+        <div class="et-header-inner">
+            <div class="et-header-top">
+                <div>
+                    <div class="et-kicker">Free Browser Utilities &middot; 100% Private (No Server Upload) &middot; SSC / MPPSC / MP Online</div>
+                    <h1>Exam &amp; Online Form Tools Hub</h1>
+                    <p class="et-header-desc">
+                        सरकारी नौकरी और ऑनलाइन फॉर्म (SSC, MPPSC, Vyapam/ESB, Railway, MP Online) के लिए फोटो/सिग्नेचर को 20KB–50KB में रिसाइज़ करें, सटीक उम्र निकालें और मार्कशीट फोटो से तुरंत PDF बनाएं।
+                    </p>
+                </div>
+                <div class="et-header-actions">
+                    <button type="button" id="et-share-wa" class="et-btn et-btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> दोस्तों को शेयर करें
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tool Switcher Tabs -->
+            <div class="et-tabs" role="tablist" aria-label="Exam Form Tools">
+                <button type="button" class="et-tab-btn active" role="tab" aria-selected="true" data-tab="resizer">
+                    <i class="fas fa-compress-arrows-alt"></i> Photo &amp; Signature Resizer (KB)
+                </button>
+                <button type="button" class="et-tab-btn" role="tab" aria-selected="false" data-tab="age">
+                    <i class="fas fa-calendar-check"></i> Exam Age Calculator
+                </button>
+                <button type="button" class="et-tab-btn" role="tab" aria-selected="false" data-tab="pdf">
+                    <i class="fas fa-file-pdf"></i> Image to PDF Converter
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="et-main">
+
+        <!-- ========================================================= -->
+        <!-- TOOL 1: PHOTO & SIGNATURE KB RESIZER                      -->
+        <!-- ========================================================= -->
+        <section id="panel-resizer" class="et-panel active" role="tabpanel">
+            <div class="et-workspace">
+                <!-- Controls Column -->
+                <div class="et-card">
+                    <div class="et-card-head">
+                        <div>
+                            <h2>Photo &amp; Signature Resizer (20KB / 50KB)</h2>
+                            <p>फोटो या हस्ताक्षर अपलोड करें, एग्जाम प्रीसेट चुनें और सटीक KB साइज़ में डाउनलोड करें।</p>
+                        </div>
+                    </div>
+
+                    <div id="rz-dropzone" class="et-dropzone" tabindex="0" role="button" aria-label="Upload photo or signature">
+                        <div class="et-dropzone-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                        <div class="et-dropzone-title">फोटो या सिग्नेचर यहाँ अपलोड करें (Click or Drop)</div>
+                        <div class="et-dropzone-sub">JPG, PNG या WebP सपोर्टेड &middot; आपका डेटा केवल आपके ब्राउज़र में प्रोसेस होता है</div>
+                        <input type="file" id="rz-file-input" accept="image/*" hidden>
+                    </div>
+
+                    <span class="et-section-label">1. Exam Preset चुनें (Quick Presets)</span>
+                    <div class="et-presets-grid" id="rz-presets">
+                        <button type="button" class="et-preset-btn active" data-preset="ssc-photo">
+                            <strong>SSC / MPPSC Photo</strong>
+                            <span>350 &times; 450 px &middot; Max 45 KB</span>
+                        </button>
+                        <button type="button" class="et-preset-btn" data-preset="ssc-sign">
+                            <strong>Exam Signature</strong>
+                            <span>300 &times; 120 px &middot; Max 18 KB</span>
+                        </button>
+                        <button type="button" class="et-preset-btn" data-preset="mponline-photo">
+                            <strong>MP Online / ESB Photo</strong>
+                            <span>400 &times; 500 px &middot; Max 48 KB</span>
+                        </button>
+                        <button type="button" class="et-preset-btn" data-preset="doc-100kb">
+                            <strong>Document / Marksheet</strong>
+                            <span>1000 &times; 1400 px &middot; Max 95 KB</span>
+                        </button>
+                    </div>
+
+                    <span class="et-section-label">2. Custom Settings (आवश्यकता अनुसार बदलें)</span>
+                    <div class="et-form-grid-3">
+                        <div class="et-field">
+                            <label for="rz-width">Width (px)</label>
+                            <input type="number" id="rz-width" class="et-input et-mono" value="350" min="50" max="3000">
+                        </div>
+                        <div class="et-field">
+                            <label for="rz-height">Height (px)</label>
+                            <input type="number" id="rz-height" class="et-input et-mono" value="450" min="50" max="3000">
+                        </div>
+                        <div class="et-field">
+                            <label for="rz-target-kb">Max Size (KB)</label>
+                            <input type="number" id="rz-target-kb" class="et-input et-mono" value="45" min="5" max="2000">
+                        </div>
+                    </div>
+
+                    <div class="et-form-grid">
+                        <div class="et-field">
+                            <label for="rz-fit">Fit Mode</label>
+                            <select id="rz-fit" class="et-select">
+                                <option value="cover">Fill Exact Frame (Auto Center Crop)</option>
+                                <option value="contain">Keep Full Image (White Background)</option>
+                                <option value="stretch">Exact Width &times; Height</option>
+                            </select>
+                        </div>
+                        <div class="et-field">
+                            <label for="rz-format">Output Format</label>
+                            <select id="rz-format" class="et-select">
+                                <option value="image/jpeg">JPG / JPEG (Best for Forms)</option>
+                                <option value="image/webp">WebP (Smallest Size)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Optional Name + Date Strip for Passport Photo -->
+                    <label class="et-check-row">
+                        <input type="checkbox" id="rz-add-strip">
+                        <span>फोटो के नीचे नाम और तारीख (Name &amp; Date of Photo) जोड़ें</span>
+                    </label>
+
+                    <div id="rz-strip-fields" class="et-name-strip-fields">
+                        <div class="et-field">
+                            <label for="rz-strip-name">Candidate Name</label>
+                            <input type="text" id="rz-strip-name" class="et-input" placeholder="e.g. RAHUL KUMAR">
+                        </div>
+                        <div class="et-field">
+                            <label for="rz-strip-date">Date of Photo (DOP)</label>
+                            <input type="text" id="rz-strip-date" class="et-input et-mono" placeholder="DD-MM-YYYY">
+                        </div>
+                    </div>
+
+                    <div class="et-action-row">
+                        <button type="button" id="rz-process-btn" class="et-btn et-btn-primary" disabled>
+                            <i class="fas fa-magic"></i> Resize &amp; Compress
+                        </button>
+                        <button type="button" id="rz-reset-btn" class="et-btn et-btn-secondary">
+                            <i class="fas fa-rotate-left"></i> Reset
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Live Preview Column -->
+                <div class="et-card">
+                    <div class="et-card-head">
+                        <div>
+                            <h2>Live Output Preview</h2>
+                            <p>डाउनलोड करने से पहले रिसाइज़ की गई फोटो और उसका वास्तविक KB साइज़ जांचें।</p>
+                        </div>
+                    </div>
+
+                    <div id="rz-preview-stage" class="et-preview-stage">
+                        <div class="et-empty-note" id="rz-empty-note">
+                            <i class="fas fa-image" style="font-size: 2rem; margin-bottom: 10px; display: block; opacity: 0.45;"></i>
+                            बाईं ओर से कोई फोटो या सिग्नेचर चुनें — आउटपुट प्रिव्यू और KB तुलना यहाँ तुरंत दिखेगी।
+                        </div>
+                        <img id="rz-preview-img" src="" alt="Resized output preview" style="display: none;">
+                    </div>
+
+                    <div id="rz-status" class="et-status-bar"></div>
+
+                    <table class="et-stats-table">
+                        <thead>
+                            <tr>
+                                <th>Metric</th>
+                                <th>Original</th>
+                                <th>Output</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>File Size</td>
+                                <td class="et-mono" id="rz-orig-size">--</td>
+                                <td class="et-mono" id="rz-out-size" style="font-weight: 700;">--</td>
+                            </tr>
+                            <tr>
+                                <td>Dimensions</td>
+                                <td class="et-mono" id="rz-orig-dim">--</td>
+                                <td class="et-mono" id="rz-out-dim">--</td>
+                            </tr>
+                            <tr>
+                                <td>JPEG Quality</td>
+                                <td class="et-mono">100%</td>
+                                <td class="et-mono" id="rz-out-quality">--</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="et-action-row">
+                        <a id="rz-download-btn" class="et-btn et-btn-success" style="flex: 1; pointer-events: none; opacity: 0.5;" download="exam-photo-resized.jpg">
+                            <i class="fas fa-download"></i> Download Resized Image
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TOOL 2: EXAM AGE CALCULATOR                               -->
+        <!-- ========================================================= -->
+        <section id="panel-age" class="et-panel" role="tabpanel">
+            <div class="et-workspace">
+                <!-- Inputs Column -->
+                <div class="et-card">
+                    <div class="et-card-head">
+                        <div>
+                            <h2>Exam Age Calculator (आयु गणना)</h2>
+                            <p>अपनी जन्म तिथि और फॉर्म की कट-ऑफ तारीख डालकर सटीक उम्र और पात्रता जांचें।</p>
+                        </div>
+                    </div>
+
+                    <div class="et-form-grid">
+                        <div class="et-field">
+                            <label for="age-dob">जन्म तिथि (Date of Birth)</label>
+                            <input type="date" id="age-dob" class="et-input et-mono" value="2002-07-15">
+                        </div>
+                        <div class="et-field">
+                            <label for="age-cutoff">कट-ऑफ तारीख (Age As On)</label>
+                            <input type="date" id="age-cutoff" class="et-input et-mono">
+                        </div>
+                    </div>
+
+                    <span class="et-section-label">प्रमुख परीक्षा कट-ऑफ तारीखें (Quick Cutoff Dates)</span>
+                    <div class="et-cutoff-chips">
+                        <button type="button" class="et-btn et-btn-secondary et-btn-sm" data-cutoff="today">आज की तारीख (Today)</button>
+                        <button type="button" class="et-btn et-btn-secondary et-btn-sm" data-cutoff="2026-08-01">01 Aug 2026 (SSC)</button>
+                        <button type="button" class="et-btn et-btn-secondary et-btn-sm" data-cutoff="2027-01-01">01 Jan 2027 (MPPSC / ESB)</button>
+                        <button type="button" class="et-btn et-btn-secondary et-btn-sm" data-cutoff="2027-07-01">01 Jul 2027 (Railway)</button>
+                    </div>
+
+                    <span class="et-section-label">Exam Age Limit Check (वैकल्पिक — पात्रता जांचें)</span>
+                    <div class="et-form-grid">
+                        <div class="et-field">
+                            <label for="age-min">Minimum Age (Years)</label>
+                            <input type="number" id="age-min" class="et-input et-mono" placeholder="e.g. 18" min="0" max="100" value="18">
+                        </div>
+                        <div class="et-field">
+                            <label for="age-max">Maximum Age (Years)</label>
+                            <input type="number" id="age-max" class="et-input et-mono" placeholder="e.g. 33 / 40" min="1" max="100" value="33">
+                        </div>
+                    </div>
+
+                    <div class="et-action-row">
+                        <button type="button" id="age-calc-btn" class="et-btn et-btn-primary">
+                            <i class="fas fa-calculator"></i> Calculate Exact Age
+                        </button>
+                        <button type="button" id="age-copy-btn" class="et-btn et-btn-secondary">
+                            <i class="fas fa-copy"></i> Copy Result
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Output Column -->
+                <div class="et-card">
+                    <div class="et-card-head">
+                        <div>
+                            <h2>Exact Age Summary</h2>
+                            <p>फॉर्म में भरने के लिए वर्ष, माह और दिन की सटीक गणना।</p>
+                        </div>
+                    </div>
+
+                    <div class="et-age-hero">
+                        <div class="et-age-main" id="age-main-result">-- Years, -- Months, -- Days</div>
+                        <div class="et-age-sub" id="age-sub-result">जन्म तिथि और कट-ऑफ तारीख चुनें</div>
+                    </div>
+
+                    <div id="age-eligibility-bar" class="et-status-bar"></div>
+
+                    <div class="et-kpi-grid" style="margin-top: 16px;">
+                        <div class="et-kpi-item">
+                            <div class="et-kpi-label">Total Months</div>
+                            <div class="et-kpi-val" id="age-total-months">--</div>
+                        </div>
+                        <div class="et-kpi-item">
+                            <div class="et-kpi-label">Total Weeks</div>
+                            <div class="et-kpi-val" id="age-total-weeks">--</div>
+                        </div>
+                        <div class="et-kpi-item">
+                            <div class="et-kpi-label">Total Days</div>
+                            <div class="et-kpi-val" id="age-total-days">--</div>
+                        </div>
+                        <div class="et-kpi-item">
+                            <div class="et-kpi-label">Next Birthday</div>
+                            <div class="et-kpi-val" id="age-next-bday">--</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TOOL 3: IMAGE TO PDF CONVERTER                            -->
+        <!-- ========================================================= -->
+        <section id="panel-pdf" class="et-panel" role="tabpanel">
+            <div class="et-workspace">
+                <!-- Upload & Order Column -->
+                <div class="et-card">
+                    <div class="et-card-head">
+                        <div>
+                            <h2>Image to PDF Converter (डॉक्यूमेंट PDF बनाएं)</h2>
+                            <p>10वीं/12वीं मार्कशीट, आधार, जाति/निवास प्रमाण पत्र की फोटो चुनें और एक साफ PDF बनाएं।</p>
+                        </div>
+                    </div>
+
+                    <div id="pdf-dropzone" class="et-dropzone" tabindex="0" role="button" aria-label="Upload images for PDF">
+                        <div class="et-dropzone-icon"><i class="fas fa-images"></i></div>
+                        <div class="et-dropzone-title">एक या अधिक फोटो चुनें (Select Multiple Images)</div>
+                        <div class="et-dropzone-sub">JPG, PNG, WebP &middot; पेज का क्रम ऊपर-नीचे बदलें या घुमाएं (Rotate)</div>
+                        <input type="file" id="pdf-file-input" accept="image/*" multiple hidden>
+                    </div>
+
+                    <div id="pdf-list" class="et-pdf-list"></div>
+                    <div id="pdf-empty-msg" class="et-empty-note" style="margin: 18px auto 4px; text-align: center;">
+                        अभी कोई इमेज नहीं जोड़ी गई है। ऊपर क्लिक करके अपनी मार्कशीट या डॉक्यूमेंट फोटो चुनें।
+                    </div>
+                </div>
+
+                <!-- Settings & Download Column -->
+                <div class="et-card">
+                    <div class="et-card-head">
+                        <div>
+                            <h2>PDF Settings &amp; Export</h2>
+                            <p>ऑनलाइन फॉर्म अपलोड के लिए कम साइज़ (Compressed) या हाई-क्वालिटी PDF चुनें।</p>
+                        </div>
+                    </div>
+
+                    <div class="et-form-grid">
+                        <div class="et-field">
+                            <label for="pdf-page-size">Page Size</label>
+                            <select id="pdf-page-size" class="et-select">
+                                <option value="a4-portrait">A4 Portrait (Standard Document)</option>
+                                <option value="a4-landscape">A4 Landscape</option>
+                                <option value="fit">Fit to Original Image</option>
+                            </select>
+                        </div>
+                        <div class="et-field">
+                            <label for="pdf-margin">Page Margin</label>
+                            <select id="pdf-margin" class="et-select">
+                                <option value="24">Normal Margin</option>
+                                <option value="10">Small Margin</option>
+                                <option value="0">No Margin (Full Bleed)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="et-form-grid">
+                        <div class="et-field">
+                            <label for="pdf-quality">PDF Compression</label>
+                            <select id="pdf-quality" class="et-select">
+                                <option value="0.72">Balanced (Recommended for Forms)</option>
+                                <option value="0.52">Small Size (Under 200KB–300KB)</option>
+                                <option value="0.90">High Quality (Print Ready)</option>
+                            </select>
+                        </div>
+                        <div class="et-field">
+                            <label for="pdf-filename">PDF File Name</label>
+                            <input type="text" id="pdf-filename" class="et-input" value="documents-pavan-digital">
+                        </div>
+                    </div>
+
+                    <table class="et-stats-table">
+                        <tbody>
+                            <tr>
+                                <td>Total Pages Added</td>
+                                <td class="et-mono" id="pdf-page-count" style="font-weight: 700;">0</td>
+                            </tr>
+                            <tr>
+                                <td>Last Generated PDF Size</td>
+                                <td class="et-mono" id="pdf-last-size">--</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div id="pdf-status" class="et-status-bar"></div>
+
+                    <div class="et-action-row">
+                        <button type="button" id="pdf-generate-btn" class="et-btn et-btn-success" style="flex: 1;" disabled>
+                            <i class="fas fa-file-arrow-down"></i> Create &amp; Download PDF
+                        </button>
+                        <button type="button" id="pdf-clear-btn" class="et-btn et-btn-secondary" disabled>
+                            <i class="fas fa-trash-alt"></i> Clear
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cross Link to Resume Maker -->
+        <div class="et-cross-bar">
+            <div>
+                <h3>क्या आपको जॉब के लिए प्रोफेशनल Resume / CV भी बनाना है?</h3>
+                <p>हमारे फ्री A4 Resume Maker से फोटो के साथ 2 मिनट में बायोडाटा/रिज़्यूमे बनाकर PDF डाउनलोड करें।</p>
+            </div>
+            <a href="resume-maker.html" class="et-btn et-btn-primary">
+                <i class="fas fa-file-lines"></i> Open Resume / CV Maker &rarr;
+            </a>
+        </div>
+
+        <!-- Helpful Hindi/English SEO Guide -->
+        <section class="et-guide" aria-label="Exam Tools Guide">
+            <div class="et-guide-col">
+                <h3>1. SSC व MP Online के लिए फोटो 20KB–50KB कैसे करें?</h3>
+                <p>SSC, MPPSC, MP ESB (Vyapam) और Railway के फॉर्म में पासपोर्ट फोटो 20KB से 50KB और सिग्नेचर 10KB से 20KB के बीच मांगे जाते हैं। ऊपर दिए गए Photo Resizer में अपनी फोटो चुनें, सही Exam Preset दबाएं और चाहें तो नीचे Name व Date of Photo जोड़कर सीधे डाउनलोड कर लें।</p>
+            </div>
+            <div class="et-guide-col">
+                <h3>2. Exam Age Calculator से कट-ऑफ उम्र कैसे जांचें?</h3>
+                <p>हर सरकारी भर्ती में एक तय तारीख (जैसे 01 जनवरी या 01 अगस्त) के अनुसार आयु सीमा गिनी जाती है। Age Calculator टैब में अपनी जन्म तिथि और विज्ञापन की कट-ऑफ तारीख डालकर आप तुरंत वर्ष, माह, दिन और न्यूनतम/अधिकतम आयु पात्रता देख सकते हैं।</p>
+            </div>
+            <div class="et-guide-col">
+                <h3>3. 100% सुरक्षित — कोई फाइल सर्वर पर नहीं जाती</h3>
+                <p>आपके सभी डॉक्यूमेंट्स, पासपोर्ट फोटो, सिग्नेचर और मार्कशीट केवल आपके मोबाइल या कंप्यूटर के ब्राउज़र में ही प्रोसेस होते हैं। कुछ भी हमारे सर्वर पर अपलोड या सेव नहीं होता, इसलिए यह पूरी तरह तेज़ और सुरक्षित है।</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h2>Our Service Your Future</h2>
+            <p>Pavan Digital Service - Free Exam Tools, Resume Maker &amp; Android Apps</p>
+        </div>
+        <div class="social-links">
+            <a href="https://play.google.com/store/apps/details?id=com.pavandigitalservice.game.arrow_puzzle&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" title="Arrow Maze on Google Play"><i class="fab fa-google-play"></i></a>
+            <a href="https://play.google.com/store/apps/details?id=com.pavan.quizmaster" target="_blank" rel="noopener noreferrer" title="Quiz Master App"><i class="fas fa-graduation-cap"></i></a>
+            <a href="mailto:psingh718371@gmail.com" title="Email Pavan Digital Service"><i class="fas fa-envelope"></i></a>
+        </div>
+        <hr>
+        <div class="footer-links">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-of-service.html">Terms of Service</a>
+            <a href="disclaimer.html">Disclaimer</a>
+            <a href="resume-maker.html">Resume Maker</a>
+            <a href="exam-tools.html">Exam Tools</a>
+            <a href="game.html">Games Arcade</a>
+            <a href="index.html#contact-me">Contact Us</a>
+        </div>
+        <p class="copyright">&copy; 2026 Pavan Digital Service. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+    <script src="exam-tools.js"></script>
+    <script src="whatsapp-widget.js"></script>
+</body>
+</html>

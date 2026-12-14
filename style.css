@@ -89,6 +89,7 @@ nav {
     gap: 10px;
     line-height: 1.15;
     letter-spacing: -0.01em;
+    white-space: nowrap;
 }
 
 body.dark-mode .logo a {
@@ -137,7 +138,7 @@ body.dark-mode .logo a {
 
 .nav-links {
     display: flex;
-    gap: 24px;
+    gap: clamp(14px, 2vw, 24px);
     margin-left: auto;
     align-items: center;
 }

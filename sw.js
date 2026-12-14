@@ -3,16 +3,16 @@
    Supports GitHub Pages & Local Express | Offline Tools + Font Caching
    ============================================================================ */
 
-const CACHE_VERSION = 'pds-pwa-v11';
-const RUNTIME_CACHE = 'pds-runtime-v11';
+const CACHE_VERSION = 'pds-pwa-v12';
+const RUNTIME_CACHE = 'pds-runtime-v12';
 const FONT_CACHE = 'pds-fonts-v1';
 
 const PRECACHE_URLS = [
     './',
     './index.html',
     './offline.html',
-    './style.css',
-    './main.js',
+    './style.css?v=12',
+    './main.js?v=12',
     './ads-manager.js',
     './whatsapp-widget.js',
     './manifest.webmanifest',
@@ -124,7 +124,28 @@ self.addEventListener('fetch', (event) => {
         return;
     }
 
-    // Stale-While-Revalidate for same-origin JS, CSS, images, and manifest
+    // Network-First with Cache Fallback for CSS & JS so deployments never mix new HTML with stale CSS
+    if (
+        request.destination === 'style' ||
+        request.destination === 'script' ||
+        url.pathname.endsWith('.css') ||
+        url.pathname.endsWith('.js')
+    ) {
+        event.respondWith(
+            fetch(request)
+                .then((response) => {
+                    if (response && response.status === 200) {
+                        const copy = response.clone();
+                        caches.open(RUNTIME_CACHE).then((cache) => cache.put(request, copy));
+                    }
+                    return response;
+                })
+                .catch(() => caches.match(request))
+        );
+        return;
+    }
+
+    // Stale-While-Revalidate for same-origin images and manifest
     event.respondWith(
         caches.match(request).then((cached) => {
             const networkFetch = fetch(request)

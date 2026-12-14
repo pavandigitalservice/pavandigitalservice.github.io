@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Pavan Digital Service &amp; Pavan Shilpi</title>
+    <link rel="icon" type="image/png" href="pds-logo.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <!-- PWA Support & Mobile Home Screen Meta Tags -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#1d4ed8">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Pavan Tools">
+    <meta name="description" content="Pavan Digital Service और इसके संस्थापक पवन शिल्पी (Android & Web Developer) के बारे में जानें — हमारे फ्री Exam Tools, A4 Resume Maker, Android Apps और बरेली/बाड़ी (रायसेन, म.प्र.) डिजिटल सेवा केंद्र का उद्देश्य।">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Pavan Digital Service">
+    <meta property="og:title" content="About Us - Pavan Digital Service">
+    <meta property="og:description" content="छात्रों, नौकरी की तैयारी कर रहे युवाओं और नागरिकों के लिए फ्री ऑनलाइन टूल्स, हिंदी गाइड्स और एंड्रॉइड ऐप्स बनाने वाला भरोसेमंद डिजिटल प्लेटफॉर्म।">
+    <meta property="og:image" content="https://pavandigitalservice.github.io/my%20photo.jpeg">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google AdSense Safe Manager & Script -->
+    <script src="ads-manager.js"></script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9947170873414654" crossorigin="anonymous"></script>
+
+    <!-- Structured Data (AboutPage + Person + LocalBusiness) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "name": "About Pavan Digital Service",
+      "description": "Pavan Digital Service Center (Badi, Dist. Raisen, M.P.) और पवन शिल्पी द्वारा विकसित फ्री Exam Tools, Resume Maker, हिंदी गाइड्स और Android ऐप्स की जानकारी।",
+      "mainEntity": {
+        "@type": "Organization",
+        "name": "Pavan Digital Service",
+        "founder": {
+          "@type": "Person",
+          "name": "Pavan Shilpi",
+          "jobTitle": "Android & Web Developer"
+        },
+        "email": "psingh718371@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Near Bus Stand, Ward No. 09",
+          "addressLocality": "Badi",
+          "addressRegion": "Madhya Pradesh",
+          "addressCountry": "IN"
+        }
+      }
+    }
+    </script>
+
+    <style>
+        .page-hero {
+            padding: 112px 6% 48px;
+            background: linear-gradient(180deg, rgba(37, 99, 235, 0.08) 0%, transparent 100%);
+            border-bottom: 1px solid var(--border-color);
+            text-align: center;
+        }
+        .page-hero-inner {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+        .page-kicker {
+            font-size: 0.82rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #2563eb;
+            margin-bottom: 10px;
+        }
+        .page-hero h1 {
+            font-size: clamp(2rem, 4vw, 2.75rem);
+            line-height: 1.25;
+            margin-bottom: 14px;
+            color: var(--heading-color);
+        }
+        .page-hero p {
+            font-size: 1.05rem;
+            line-height: 1.75;
+            color: var(--text-light);
+            margin: 0 auto;
+        }
+
+        .about-wrap {
+            max-width: 1080px;
+            margin: 0 auto;
+            padding: 48px 6% 72px;
+        }
+
+        .founder-card {
+            display: grid;
+            grid-template-columns: 240px 1fr;
+            gap: 32px;
+            align-items: center;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 42px;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+        }
+        .founder-photo {
+            width: 220px;
+            height: 220px;
+            border-radius: 16px;
+            object-fit: cover;
+            border: 3px solid #2563eb;
+            display: block;
+            margin: 0 auto;
+        }
+        .founder-body h2 {
+            font-size: 1.65rem;
+            margin-bottom: 6px;
+            color: var(--heading-color);
+        }
+        .founder-role {
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: #2563eb;
+            margin-bottom: 14px;
+        }
+        .founder-body p {
+            color: var(--text-main);
+            line-height: 1.8;
+            margin-bottom: 12px;
+            font-size: 0.97rem;
+        }
+
+        .pillar-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 22px;
+            margin: 26px 0 44px;
+        }
+        .pillar-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 24px;
+        }
+        .pillar-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 10px;
+            background: rgba(37, 99, 235, 0.12);
+            color: #2563eb;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            margin-bottom: 14px;
+        }
+        .pillar-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: var(--heading-color);
+        }
+        .pillar-card p {
+            font-size: 0.92rem;
+            line-height: 1.72;
+            color: var(--text-light);
+            margin-bottom: 12px;
+        }
+        .pillar-link {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: #2563eb;
+            text-decoration: none;
+        }
+        .pillar-link:hover {
+            text-decoration: underline;
+        }
+
+        .editorial-block {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 32px;
+        }
+        .editorial-block h2 {
+            font-size: 1.45rem;
+            margin-bottom: 14px;
+            color: var(--heading-color);
+        }
+        .editorial-block p {
+            line-height: 1.85;
+            color: var(--text-main);
+            margin-bottom: 14px;
+            font-size: 0.97rem;
+        }
+        .trust-list {
+            list-style: none;
+            padding: 0;
+            margin: 16px 0 0;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+        .trust-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.94rem;
+            line-height: 1.6;
+            color: var(--text-main);
+        }
+        .trust-list i {
+            color: #10b981;
+            margin-top: 4px;
+            flex-shrink: 0;
+        }
+
+        .center-info-box {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.08), rgba(16, 185, 129, 0.08));
+            border: 1px solid var(--border-color);
+            border-radius: 18px;
+            padding: 28px 32px;
+        }
+        .center-info-box h2 {
+            font-size: 1.35rem;
+            margin-bottom: 8px;
+            color: var(--heading-color);
+        }
+        .center-info-box p {
+            margin: 4px 0;
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+        .center-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 860px) {
+            .founder-card {
+                grid-template-columns: 1fr;
+                text-align: center;
+                padding: 24px;
+            }
+            .pillar-grid,
+            .trust-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <link rel="canonical" href="https://pavandigitalservice.github.io/about.html">
+    <meta property="og:url" content="https://pavandigitalservice.github.io/about.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About Us - Pavan Digital Service &amp; Pavan Shilpi">
+    <meta name="twitter:description" content="Pavan Digital Service और इसके संस्थापक पवन शिल्पी (Android & Web Developer) के बारे में जानें — हमारे फ्री Exam Tools, A4 Resume Maker, Android Apps और बरेली/बाड़ी (रायसेन, म.प्र.) डिजिटल सेवा केंद्र का उद्देश्य।">
+    <meta name="twitter:image" content="https://pavandigitalservice.github.io/my photo.jpeg">
+</head>
+<body>
+    <div id="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+
+    <nav>
+        <div class="logo"><a href="index.html"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="nav-brand-logo" width="36" height="36"><span>Pavan Digital Service</span></a></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <div class="nav-dropdown">
+                <button type="button" class="nav-drop-btn" aria-expanded="false">Tools <i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+                <div class="nav-dropdown-menu">
+                    <a href="exam-tools.html"><i class="fas fa-image"></i> Exam Photo / Age / PDF</a>
+                    <a href="pdf-tools.html"><i class="fas fa-file-zipper"></i> PDF Merge &amp; Compress (200KB)</a>
+                    <a href="passport-sheet.html"><i class="fas fa-id-badge"></i> Passport Photo Sheet (A4 / 4&times;6)</a>
+                    <a href="application-maker.html"><i class="fas fa-file-signature"></i> Application &amp; Affidavit Maker</a>
+                    <a href="exam-calendar.html"><i class="fas fa-calendar-days"></i> Exam &amp; Scholarship Calendar</a>
+                    <a href="typing-calculator.html"><i class="fas fa-keyboard"></i> Typing Speed &amp; CGPA</a>
+                    <a href="document-checklist.html"><i class="fas fa-clipboard-check"></i> Form Document Checklist</a>
+                    <a href="resume-maker.html"><i class="fas fa-file-lines"></i> A4 Resume / CV Maker</a>
+                    <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Visitor Map</a>
+                </div>
+            </div>
+            <a href="blog.html">Blog</a>
+            <a href="game.html">Games</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+        </button>
+    </nav>
+
+    <header class="page-hero">
+        <div class="page-hero-inner">
+            <div class="page-kicker">About Pavan Digital Service</div>
+            <h1>हमारे बारे में — सरल, तेज़ और भरोसेमंद डिजिटल सेवाएं</h1>
+            <p>
+                <strong>Pavan Digital Service</strong> एक स्वतंत्र भारतीय डिजिटल प्लेटफॉर्म और स्थानीय सेवा केंद्र है, जिसे छात्रों, प्रतियोगी परीक्षाओं की तैयारी कर रहे युवाओं और आम नागरिकों के रोज़मर्रा के ऑनलाइन कामों को आसान बनाने के उद्देश्य से शुरू किया गया है।
+            </p>
+        </div>
+    </header>
+
+    <main class="about-wrap">
+        <!-- Founder Profile -->
+        <section class="founder-card" aria-label="Founder Information">
+            <img src="my photo.jpeg" alt="Pavan Shilpi - Founder of Pavan Digital Service" class="founder-photo" decoding="async" fetchpriority="high">
+            <div class="founder-body">
+                <h2>पवन शिल्पी (Pavan Shilpi)</h2>
+                <div class="founder-role">Founder, Android App Developer &amp; Digital Service Operator</div>
+                <p>
+                    नमस्ते! मैं पवन शिल्पी, मध्य प्रदेश के रायसेन जिले (बाड़ी) से एक जुनूनी Android डेवलपर, वेब टूल क्रिएटर और डिजिटल सेवा संचालक हूँ। अपने डिजिटल सेवा केंद्र पर रोज़ाना सैकड़ों छात्रों और नागरिकों की मदद करते समय मैंने देखा कि ऑनलाइन फॉर्म भरते वक्त फोटो को 20KB–50KB में बदलना, सही उम्र की गणना करना, डॉक्यूमेंट्स का PDF बनाना या पहली नौकरी के लिए साफ-सुथरा Resume तैयार करना आम लोगों के लिए कितना समय लेने वाला और उलझन भरा होता है।
+                </p>
+                <p>
+                    इसी समस्या को जड़ से हल करने के लिए मैंने <strong>Pavan Digital Service</strong> वेबसाइट और इसके फ्री ऑनलाइन टूल्स बनाए — ताकि कोई भी छात्र या नागरिक अपने मोबाइल से ही बिना किसी ऐप डाउनलोड, बिना साइन-अप और पूरी प्राइवेसी के साथ अपना काम मिनटों में पूरा कर सके।
+                </p>
+            </div>
+        </section>
+
+        <!-- What We Offer -->
+        <section aria-label="Our Core Offerings">
+            <h2 class="section-title" style="margin-bottom: 8px;">इस वेबसाइट पर आपको क्या मिलता है?</h2>
+            <p style="text-align: center; color: var(--text-light); max-width: 720px; margin: 0 auto 24px;">
+                हमारा हर टूल और गाइड असली ज़मीनी अनुभव के आधार पर तैयार किया गया है ताकि आपको सही, सटीक और तुरंत काम आने वाली जानकारी मिले।
+            </p>
+            <div class="pillar-grid">
+                <article class="pillar-card">
+                    <div class="pillar-icon"><i class="fas fa-crop-simple"></i></div>
+                    <h3>फ्री Exam &amp; Form Tools</h3>
+                    <p>SSC, MPPSC, MP ESB (Vyapam), Railway और MP Online फॉर्म के लिए 20KB–50KB फोटो/सिग्नेचर रिसाइज़र (Name &amp; DOP सहित), कट-ऑफ उम्र कैलकुलेटर और इमेज-टू-PDF कन्वर्टर।</p>
+                    <a href="exam-tools.html" class="pillar-link">Exam Tools खोलें &rarr;</a>
+                </article>
+                <article class="pillar-card">
+                    <div class="pillar-icon"><i class="fas fa-file-lines"></i></div>
+                    <h3>ऑनलाइन A4 Resume Maker</h3>
+                    <p>10th, 12th, फ्रेशर और अनुभवी उम्मीदवारों के लिए लाइव प्रीव्यू वाला फ्री बायोडाटा व CV बिल्डर। अपनी फोटो लगाएं, रंग चुनें और बिना किसी वॉटरमार्क के A4 PDF डाउनलोड करें।</p>
+                    <a href="resume-maker.html" class="pillar-link">Resume बनाएं &rarr;</a>
+                </article>
+                <article class="pillar-card">
+                    <div class="pillar-icon"><i class="fas fa-mobile-screen-button"></i></div>
+                    <h3>Android Apps व Browser Games</h3>
+                    <p>Google Play Store पर उपलब्ध हमारे आधिकारिक ऐप्स (Quiz Master और Arrow Maze Puzzle) के साथ-साथ बिना इंस्टॉल किए ब्राउज़र में चलने वाले Ludo Online, Quiz Rush और Neon Dash गेम्स।</p>
+                    <a href="game.html" class="pillar-link">Games Arcade देखें &rarr;</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Editorial Standards & Privacy Commitment -->
+        <section class="editorial-block">
+            <h2>हमारी संपादकीय नीति और डेटा सुरक्षा का वादा</h2>
+            <p>
+                इंटरनेट पर बहुत से ऑनलाइन टूल्स आपकी व्यक्तिगत फोटो, सिग्नेचर या रिज़्यूमे की जानकारी अपने सर्वर पर अपलोड कर लेते हैं। <strong>Pavan Digital Service</strong> पर हम प्राइवेसी को सबसे ऊपर रखते हैं। हमारे Exam Tools और Resume Maker में प्रोसेस होने वाली हर फाइल केवल आपके अपने ब्राउज़र (Client-Side JavaScript) में ही प्रोसेस होती है और हमारे किसी भी सर्वर पर सेव नहीं की जाती।
+            </p>
+            <p>
+                इसके अलावा, हमारे ब्लॉग सेक्शन में प्रकाशित सभी हिंदी How-To गाइड्स (जैसे सरकारी फॉर्म फोटो नियम, फ्रेशर रिज़्यूमे फॉर्मेट और MP Online / CSC डॉक्यूमेंट लिस्ट) पूरी तरह मौलिक (Original) और व्यावहारिक अनुभव पर आधारित हैं, जिन्हें समय-समय पर नवीनतम नियमों के अनुसार अपडेट किया जाता है।
+            </p>
+            <ul class="trust-list">
+                <li><i class="fas fa-check-circle"></i> <span><strong>100% फ्री उपयोग:</strong> सभी मुख्य टूल्स बिना किसी छिपे शुल्क या वॉटरमार्क के उपलब्ध हैं।</span></li>
+                <li><i class="fas fa-check-circle"></i> <span><strong>कोई सर्वर अपलोड नहीं:</strong> आपकी फोटो, सिग्नेचर और बायोडाटा आपके डिवाइस पर ही सुरक्षित रहते हैं।</span></li>
+                <li><i class="fas fa-check-circle"></i> <span><strong>सरल हिंदी और इंग्लिश गाइड:</strong> ग्रामीण व शहरी दोनों क्षेत्रों के छात्रों के लिए आसान भाषा।</span></li>
+                <li><i class="fas fa-check-circle"></i> <span><strong>पारदर्शी पहचान व सहायता:</strong> असली लोकेशन, ईमेल और डायरेक्ट कॉन्टैक्ट सपोर्ट उपलब्ध।</span></li>
+            </ul>
+        </section>
+
+        <!-- Physical Center & Direct Contact CTA -->
+        <section class="center-info-box">
+            <div>
+                <h2><i class="fas fa-store" style="color: #2563eb; margin-right: 8px;"></i>हमारा डिजिटल सेवा केंद्र (Office Address)</h2>
+                <p><strong>केंद्र का नाम:</strong> Pavan Digital Service Center</p>
+                <p><strong>पता:</strong> Near Bus Stand, Ward No. 09, Badi, Dist. Raisen (Madhya Pradesh), India</p>
+                <p><strong>ईमेल:</strong> <a href="mailto:psingh718371@gmail.com" style="color: #2563eb;">psingh718371@gmail.com</a></p>
+            </div>
+            <div class="center-actions">
+                <a href="contact.html" class="btn-download" style="text-decoration: none;"><i class="fas fa-envelope"></i> हमसे संपर्क करें</a>
+                <a href="blog.html" class="btn-download" style="background: #1e293b; text-decoration: none;"><i class="fas fa-book-open"></i> हिंदी गाइड्स पढ़ें</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand-lockup"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="footer-brand-logo" width="44" height="44" loading="lazy" decoding="async"><h2 style="margin:0;">Our Service Your Future</h2></div>
+            <p>Pavan Digital Service - Free Exam Tools, Resume Maker, Hindi Guides &amp; Android Apps</p>
+        </div>
+        <div class="social-links">
+            <a href="https://play.google.com/store/apps/details?id=com.pavandigitalservice.game.arrow_puzzle&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" title="Arrow Maze on Google Play"><i class="fab fa-google-play"></i></a>
+            <a href="https://play.google.com/store/apps/details?id=com.pavan.quizmaster" target="_blank" rel="noopener noreferrer" title="Quiz Master App"><i class="fas fa-graduation-cap"></i></a>
+            <a href="mailto:psingh718371@gmail.com" title="Email Pavan Digital Service"><i class="fas fa-envelope"></i></a>
+        </div>
+        <hr>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-of-service.html">Terms of Service</a>
+            <a href="disclaimer.html">Disclaimer</a>
+        </div>
+        <p class="copyright">&copy; 2026 Pavan Digital Service. All rights reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="whatsapp-widget.js"></script>
+</body>
+</html>

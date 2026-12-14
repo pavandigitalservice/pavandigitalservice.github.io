@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Merge &amp; Compress Tool (Under 200KB / 300KB Free) | Pavan Digital Service</title>
+    <link rel="icon" type="image/png" href="pds-logo.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <!-- PWA Support & Mobile Home Screen Meta Tags -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#1d4ed8">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Pavan Tools">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="ऑनलाइन फॉर्म के लिए कई PDF फाइलों को 1 क्लिक में जोड़ें (Merge PDF) और बड़ी मार्कशीट/डॉक्यूमेंट PDF को 150KB, 200KB या 300KB से कम साइज में कंप्रेस (Compress PDF) करें — 100% फ्री व प्राइवेट।">
+    <meta name="keywords" content="Compress PDF under 200KB, Merge PDF Online Free India, PDF Size Reducer 200KB 300KB, MP Online PDF Compressor, MPTAAS Scholarship PDF 200KB, SSC Document PDF Merge, Pavan Digital Service">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Pavan Digital Service">
+    <meta property="og:title" content="Free PDF Merge &amp; Compress Tool (Under 200KB / 300KB)">
+    <meta property="og:description" content="बिना सर्वर अपलोड के सीधे ब्राउज़र में कई PDF जोड़ें और बड़ी PDF को 200KB–300KB से छोटा बनाएं।">
+    <meta property="og:image" content="https://pavandigitalservice.github.io/pds-logo.png">
+
+    <!-- Structured Data (WebApplication + FAQPage) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "PDF Merge & Compress Tool (Under 200KB)",
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "Any (Web Browser)",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "Pavan Digital Service"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "बड़ी PDF फाइल को 200KB से कम कैसे करें?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Compress PDF टैब में अपनी PDF फाइल अपलोड करें, 'Under 200 KB' प्रीसेट चुनें और 'Compress PDF' बटन दबाएं। हमारा स्मार्ट ऑप्टिमाइज़र क्वालिटी और रिज़ॉल्यूशन को संतुलित करके फाइल को 200KB से नीचे ले आता है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या मेरी मार्कशीट या आधार PDF किसी सर्वर पर अपलोड होती है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "बिल्कुल नहीं। Merge PDF और Compress PDF दोनों प्रक्रियाएं 100% आपके मोबाइल या कंप्यूटर के ब्राउज़र में होती हैं, जिससे आपके निजी दस्तावेज़ पूरी तरह सुरक्षित रहते हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या हम एक साथ कई PDF फाइलों को अपनी मर्ज़ी के क्रम में जोड़ सकते हैं?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ, Merge PDF टैब में आप 2 या अधिक PDF फाइलें जोड़ सकते हैं और ऊपर/नीचे (Up/Down) बटन से उनका क्रम बदलकर एक सिंगल PDF बना सकते हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "यदि कई पेजों वाली PDF 200KB से नीचे न जा रही हो तो क्या करें?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "टेक्स्ट या स्कैन की गई मार्कशीट के लिए 'Grayscale (Black & White)' विकल्प पर टिक करें। इससे फाइल साइज 30–45% अतिरिक्त कम हो जाता है और अक्षर भी साफ पढ़ने योग्य रहते हैं।"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Client-Side PDF Processing Libraries (100% Browser Based) -->
+    <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+
+    <!-- Google AdSense Safe Manager & Script -->
+    <script src="ads-manager.js"></script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9947170873414654" crossorigin="anonymous"></script>
+
+    <style>
+        :root {
+            --pt-bg: #f8fafc;
+            --pt-surface: #ffffff;
+            --pt-surface-muted: #f1f5f9;
+            --pt-border: #e2e8f0;
+            --pt-border-strong: #cbd5e1;
+            --pt-text: #0f172a;
+            --pt-text-muted: #475569;
+            --pt-accent: #1d4ed8;
+            --pt-accent-hover: #1e40af;
+            --pt-accent-soft: #eff6ff;
+            --pt-success: #15803d;
+            --pt-success-soft: #f0fdf4;
+            --pt-danger: #dc2626;
+            --pt-warn: #b45309;
+        }
+
+        body.dark-mode {
+            --pt-bg: #0b1120;
+            --pt-surface: #131c31;
+            --pt-surface-muted: #0f172a;
+            --pt-border: #1e293b;
+            --pt-border-strong: #334155;
+            --pt-text: #f1f5f9;
+            --pt-text-muted: #94a3b8;
+            --pt-accent: #3b82f6;
+            --pt-accent-hover: #2563eb;
+            --pt-accent-soft: rgba(59, 130, 246, 0.14);
+            --pt-success: #22c55e;
+            --pt-success-soft: rgba(34, 197, 94, 0.12);
+            --pt-danger: #f87171;
+            --pt-warn: #fbbf24;
+        }
+
+        .pt-body {
+            font-family: 'DM Sans', 'Poppins', sans-serif;
+            background: var(--pt-bg);
+            color: var(--pt-text);
+        }
+
+        nav .nav-links a {
+            white-space: nowrap;
+        }
+
+        .pt-mono {
+            font-family: 'JetBrains Mono', monospace;
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Header */
+        .pt-header {
+            background: var(--pt-surface);
+            border-bottom: 1px solid var(--pt-border);
+            padding: 96px 5% 24px;
+        }
+
+        .pt-header-inner {
+            max-width: 1180px;
+            margin: 0 auto;
+        }
+
+        .pt-header-top {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .pt-meta-line {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.84rem;
+            font-weight: 600;
+            color: var(--pt-accent);
+            margin-bottom: 8px;
+        }
+
+        .pt-header h1 {
+            font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+            font-size: clamp(1.65rem, 2.8vw, 2.3rem);
+            font-weight: 800;
+            color: var(--pt-text);
+            margin: 0 0 10px 0;
+            line-height: 1.22;
+            text-wrap: balance;
+        }
+
+        .pt-header-desc {
+            max-width: 740px;
+            color: var(--pt-text-muted);
+            font-size: 0.96rem;
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        /* Mode Tabs */
+        .pt-tabs {
+            display: inline-flex;
+            gap: 6px;
+            background: var(--pt-surface-muted);
+            border: 1px solid var(--pt-border);
+            padding: 5px;
+            border-radius: 12px;
+            margin-top: 22px;
+            flex-wrap: wrap;
+        }
+
+        .pt-tab-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            min-height: 44px;
+            border: none;
+            border-radius: 9px;
+            background: transparent;
+            color: var(--pt-text-muted);
+            font-family: inherit;
+            font-size: 0.93rem;
+            font-weight: 700;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: background-color 0.16s ease, color 0.16s ease;
+        }
+
+        .pt-tab-btn.active {
+            background: var(--pt-accent);
+            color: #ffffff;
+        }
+
+        /* Main */
+        .pt-main {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 28px 5% 64px;
+        }
+
+        .pt-panel {
+            display: none;
+        }
+
+        .pt-panel.active {
+            display: block;
+        }
+
+        .pt-workspace {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+            align-items: start;
+        }
+
+        .pt-card {
+            background: var(--pt-surface);
+            border: 1px solid var(--pt-border);
+            border-radius: 14px;
+            padding: 24px;
+        }
+
+        .pt-card-head {
+            margin-bottom: 18px;
+        }
+
+        .pt-card-head h2 {
+            font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+            font-size: 1.22rem;
+            font-weight: 800;
+            margin: 0 0 6px 0;
+            color: var(--pt-text);
+        }
+
+        .pt-card-head p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: var(--pt-text-muted);
+            line-height: 1.55;
+        }
+
+        /* Dropzone */
+        .pt-dropzone {
+            border: 2px dashed var(--pt-border-strong);
+            border-radius: 12px;
+            padding: 26px 18px;
+            text-align: center;
+            cursor: pointer;
+            background: var(--pt-surface-muted);
+            transition: border-color 0.16s ease, background-color 0.16s ease;
+        }
+
+        .pt-dropzone:hover,
+        .pt-dropzone.dragover {
+            border-color: var(--pt-accent);
+            background: var(--pt-accent-soft);
+        }
+
+        .pt-drop-icon {
+            font-size: 2rem;
+            color: var(--pt-danger);
+            margin-bottom: 8px;
+        }
+
+        .pt-drop-title {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--pt-text);
+            margin-bottom: 4px;
+        }
+
+        .pt-drop-sub {
+            font-size: 0.82rem;
+            color: var(--pt-text-muted);
+        }
+
+        /* File Queue List */
+        .pt-file-list {
+            list-style: none;
+            padding: 0;
+            margin: 16px 0 0 0;
+        }
+
+        .pt-file-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 12px 6px;
+            border-bottom: 1px solid var(--pt-border);
+        }
+
+        .pt-file-info {
+            min-width: 0;
+            flex: 1;
+        }
+
+        .pt-file-name {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--pt-text);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .pt-file-meta {
+            font-size: 0.78rem;
+            color: var(--pt-text-muted);
+            margin-top: 2px;
+        }
+
+        .pt-row-btns {
+            display: flex;
+            gap: 6px;
+            flex-shrink: 0;
+        }
+
+        .pt-icon-btn {
+            min-width: 34px;
+            min-height: 34px;
+            border-radius: 7px;
+            border: 1px solid var(--pt-border-strong);
+            background: var(--pt-surface);
+            color: var(--pt-text);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .pt-icon-btn:hover:not(:disabled) {
+            background: var(--pt-surface-muted);
+        }
+
+        .pt-icon-btn.danger:hover {
+            color: var(--pt-danger);
+            border-color: var(--pt-danger);
+        }
+
+        .pt-icon-btn:disabled {
+            opacity: 0.35;
+            cursor: not-allowed;
+        }
+
+        .pt-empty-note {
+            margin: 18px 0 4px;
+            text-align: center;
+            font-size: 0.88rem;
+            color: var(--pt-text-muted);
+        }
+
+        /* Presets & Fields */
+        .pt-label-head {
+            display: block;
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: var(--pt-text);
+            margin: 18px 0 10px;
+        }
+
+        .pt-presets {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 8px;
+        }
+
+        .pt-preset-btn {
+            text-align: left;
+            padding: 10px 12px;
+            min-height: 48px;
+            border-radius: 9px;
+            border: 1px solid var(--pt-border-strong);
+            background: var(--pt-surface);
+            color: var(--pt-text);
+            font-family: inherit;
+            cursor: pointer;
+            transition: border-color 0.16s ease, background-color 0.16s ease;
+        }
+
+        .pt-preset-btn.active {
+            border-color: var(--pt-accent);
+            background: var(--pt-accent-soft);
+        }
+
+        .pt-preset-btn strong {
+            display: block;
+            font-size: 0.88rem;
+            color: var(--pt-text);
+        }
+
+        .pt-preset-btn.active strong {
+            color: var(--pt-accent);
+        }
+
+        .pt-preset-btn span {
+            display: block;
+            font-size: 0.76rem;
+            color: var(--pt-text-muted);
+            margin-top: 2px;
+        }
+
+        .pt-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-top: 14px;
+        }
+
+        .pt-field {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .pt-field label {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--pt-text-muted);
+        }
+
+        .pt-input,
+        .pt-select {
+            width: 100%;
+            min-height: 42px;
+            padding: 8px 12px;
+            border-radius: 8px;
+            border: 1px solid var(--pt-border-strong);
+            background: var(--pt-surface-muted);
+            color: var(--pt-text);
+            font-family: inherit;
+            font-size: 0.9rem;
+            box-sizing: border-box;
+        }
+
+        .pt-check-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 14px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--pt-text);
+            cursor: pointer;
+        }
+
+        .pt-check-row input {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--pt-accent);
+        }
+
+        /* Stats Table */
+        .pt-stats-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: 0.9rem;
+        }
+
+        .pt-stats-table th,
+        .pt-stats-table td {
+            padding: 10px 8px;
+            border-bottom: 1px solid var(--pt-border);
+            text-align: left;
+        }
+
+        .pt-stats-table th {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--pt-text-muted);
+        }
+
+        .pt-stats-table td:last-child,
+        .pt-stats-table th:last-child {
+            text-align: right;
+        }
+
+        /* Progress Bar */
+        .pt-progress-wrap {
+            display: none;
+            margin: 14px 0;
+        }
+
+        .pt-progress-wrap.show {
+            display: block;
+        }
+
+        .pt-progress-track {
+            width: 100%;
+            height: 8px;
+            border-radius: 999px;
+            background: var(--pt-surface-muted);
+            overflow: hidden;
+            margin-bottom: 6px;
+        }
+
+        .pt-progress-fill {
+            height: 100%;
+            width: 0%;
+            background: var(--pt-accent);
+            border-radius: 999px;
+            transition: width 0.18s ease;
+        }
+
+        .pt-status {
+            font-size: 0.86rem;
+            font-weight: 600;
+            color: var(--pt-text-muted);
+            min-height: 1.3em;
+            margin: 10px 0;
+        }
+
+        .pt-status.ok {
+            color: var(--pt-success);
+        }
+
+        .pt-status.err {
+            color: var(--pt-danger);
+        }
+
+        /* Buttons */
+        .pt-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .pt-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 10px 18px;
+            min-height: 44px;
+            border-radius: 9px;
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            white-space: nowrap;
+            flex-shrink: 0;
+            border: 1px solid var(--pt-border-strong);
+            background: var(--pt-surface);
+            color: var(--pt-text);
+            transition: background-color 0.16s ease, border-color 0.16s ease;
+        }
+
+        .pt-btn:hover:not(:disabled) {
+            background: var(--pt-surface-muted);
+        }
+
+        .pt-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .pt-btn-primary {
+            background: var(--pt-accent);
+            border-color: var(--pt-accent);
+            color: #ffffff;
+        }
+
+        .pt-btn-primary:hover:not(:disabled) {
+            background: var(--pt-accent-hover);
+            border-color: var(--pt-accent-hover);
+            color: #ffffff;
+        }
+
+        .pt-btn-success {
+            background: #15803d;
+            border-color: #15803d;
+            color: #ffffff;
+        }
+
+        .pt-btn-success:hover:not(:disabled) {
+            background: #166534;
+            border-color: #166534;
+            color: #ffffff;
+        }
+
+        /* Cross-link & Guide */
+        .pt-cross-bar {
+            margin-top: 28px;
+            background: var(--pt-surface);
+            border: 1px solid var(--pt-border);
+            border-radius: 14px;
+            padding: 22px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .pt-cross-bar h3 {
+            margin: 0 0 4px 0;
+            font-size: 1.04rem;
+            font-weight: 700;
+            color: var(--pt-text);
+        }
+
+        .pt-cross-bar p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: var(--pt-text-muted);
+        }
+
+        .pt-guide-section {
+            margin-top: 28px;
+            background: var(--pt-surface);
+            border: 1px solid var(--pt-border);
+            border-radius: 14px;
+            padding: 28px;
+        }
+
+        .pt-guide-section h2 {
+            font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+            font-size: clamp(1.25rem, 2vw, 1.5rem);
+            font-weight: 800;
+            margin: 0 0 18px 0;
+            color: var(--pt-text);
+            text-wrap: balance;
+        }
+
+        .pt-guide-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 24px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--pt-border);
+        }
+
+        .pt-guide-col h3 {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--pt-text);
+            margin: 0 0 8px 0;
+        }
+
+        .pt-guide-col p {
+            font-size: 0.91rem;
+            line-height: 1.7;
+            color: var(--pt-text-muted);
+            margin: 0;
+        }
+
+        .pt-faq-grid {
+            margin-top: 24px;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px 28px;
+        }
+
+        .pt-faq-item h3 {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--pt-text);
+            margin: 0 0 6px 0;
+        }
+
+        .pt-faq-item p {
+            font-size: 0.9rem;
+            line-height: 1.65;
+            color: var(--pt-text-muted);
+            margin: 0;
+        }
+
+        @media (max-width: 960px) {
+            .pt-workspace,
+            .pt-guide-grid,
+            .pt-faq-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .pt-header {
+                padding: 86px 4% 20px;
+            }
+            .pt-main {
+                padding: 20px 4% 48px;
+            }
+            .pt-card {
+                padding: 18px;
+            }
+            .pt-tabs {
+                width: 100%;
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+            .pt-tab-btn {
+                justify-content: center;
+            }
+            .pt-presets,
+            .pt-grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <link rel="canonical" href="https://pavandigitalservice.github.io/pdf-tools.html">
+    <meta property="og:url" content="https://pavandigitalservice.github.io/pdf-tools.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PDF Merge &amp; Compress Tool (Under 200KB / 300KB Free) | Pavan Digital Service">
+    <meta name="twitter:description" content="ऑनलाइन फॉर्म के लिए कई PDF फाइलों को 1 क्लिक में जोड़ें (Merge PDF) और बड़ी मार्कशीट/डॉक्यूमेंट PDF को 150KB, 200KB या 300KB से कम साइज में कंप्रेस (Compress PDF) करें — 100% फ्री व प्राइवेट।">
+    <meta name="twitter:image" content="https://pavandigitalservice.github.io/pds-logo.png">
+</head>
+<body class="pt-body">
+    <div id="loader-wrapper"><div class="loader"></div></div>
+
+    <nav>
+        <div class="logo"><a href="index.html"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="nav-brand-logo" width="36" height="36"><span>Pavan Digital Service</span></a></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <div class="nav-dropdown">
+                <button type="button" class="nav-drop-btn" aria-expanded="false">Tools <i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+                <div class="nav-dropdown-menu">
+                    <a href="exam-tools.html"><i class="fas fa-image"></i> Exam Photo / Age / PDF</a>
+                    <a href="pdf-tools.html"><i class="fas fa-file-zipper"></i> PDF Merge &amp; Compress (200KB)</a>
+                    <a href="passport-sheet.html"><i class="fas fa-id-badge"></i> Passport Photo Sheet (A4 / 4&times;6)</a>
+                    <a href="application-maker.html"><i class="fas fa-file-signature"></i> Application &amp; Affidavit Maker</a>
+                    <a href="exam-calendar.html"><i class="fas fa-calendar-days"></i> Exam &amp; Scholarship Calendar</a>
+                    <a href="typing-calculator.html"><i class="fas fa-keyboard"></i> Typing Speed &amp; CGPA</a>
+                    <a href="document-checklist.html"><i class="fas fa-clipboard-check"></i> Form Document Checklist</a>
+                    <a href="resume-maker.html"><i class="fas fa-file-lines"></i> A4 Resume / CV Maker</a>
+                    <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Visitor Map</a>
+                </div>
+            </div>
+            <a href="blog.html">Blog</a>
+            <a href="game.html">Games</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+        </button>
+    </nav>
+
+    <header class="pt-header">
+        <div class="pt-header-inner">
+            <div class="pt-header-top">
+                <div>
+                    <div class="pt-meta-line">
+                        <span>100% Browser Private</span>
+                        <span aria-hidden="true">&middot;</span>
+                        <span>No Server Upload</span>
+                        <span aria-hidden="true">&middot;</span>
+                        <span>Under 200KB / 300KB Ready</span>
+                    </div>
+                    <h1>PDF Merge &amp; Compress Tool (Under 200KB)</h1>
+                    <p class="pt-header-desc">
+                        ऑनलाइन परीक्षा, छात्रवृत्ति (MPTAAS), MP Online और बैंकिंग फॉर्म के लिए बड़ी PDF फाइल को <strong>150KB / 200KB / 300KB से छोटा</strong> करें या कई अलग-अलग PDF डॉक्यूमेंट्स को क्रम से जोड़कर 1 फाइल बनाएं।
+                    </p>
+                </div>
+                <div>
+                    <a href="https://wa.me/?text=Free%20PDF%20Compress%20(Under%20200KB)%20%26%20Merge%20PDF%20Tool%20-%20https%3A%2F%2Fpavandigitalservice.github.io%2Fpdf-tools.html" target="_blank" rel="noopener noreferrer" class="pt-btn pt-btn-success">
+                        <i class="fab fa-whatsapp"></i> दोस्तों को शेयर करें
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-tabs" role="tablist" aria-label="PDF Tools Switcher">
+                <button type="button" class="pt-tab-btn active" role="tab" aria-selected="true" data-tab="compress">
+                    <i class="fas fa-compress-alt"></i> 1. Compress PDF (Under 200KB)
+                </button>
+                <button type="button" class="pt-tab-btn" role="tab" aria-selected="false" data-tab="merge">
+                    <i class="fas fa-layer-group"></i> 2. Merge PDF (PDF जोड़ें)
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-main">
+        <!-- ========================================================= -->
+        <!-- TOOL 1: COMPRESS PDF (TARGET KB OPTIMIZER)                -->
+        <!-- ========================================================= -->
+        <section id="panel-compress" class="pt-panel active" role="tabpanel">
+            <div class="pt-workspace">
+                <!-- Left Input & Target Settings -->
+                <div class="pt-card">
+                    <div class="pt-card-head">
+                        <h2>Compress PDF to Target KB</h2>
+                        <p>मार्कशीट, आधार, जाति/निवास या आवेदन PDF चुनें और 200KB / 300KB से कम साइज में तैयार करें।</p>
+                    </div>
+
+                    <div id="cp-dropzone" class="pt-dropzone" tabindex="0" role="button" aria-label="Upload PDF to compress">
+                        <div class="pt-drop-icon"><i class="fas fa-file-pdf"></i></div>
+                        <div class="pt-drop-title" id="cp-drop-title">कंप्रेस करने के लिए PDF फाइल चुनें (Click या Drop)</div>
+                        <div class="pt-drop-sub">अधिकतम 25MB PDF &middot; 100% आपके डिवाइस के अंदर प्रोसेस होगी</div>
+                        <input type="file" id="cp-file-input" accept="application/pdf,.pdf" hidden>
+                    </div>
+
+                    <span class="pt-label-head">1. लक्ष्य साइज चुनें (Quick Target KB Presets)</span>
+                    <div class="pt-presets" id="cp-presets">
+                        <button type="button" class="pt-preset-btn" data-kb="150">
+                            <strong>Under 150 KB</strong>
+                            <span>MP e-District / छोटा डॉक्यूमेंट</span>
+                        </button>
+                        <button type="button" class="pt-preset-btn active" data-kb="200">
+                            <strong>Under 200 KB</strong>
+                            <span>MPTAAS / SSC / MP Online मानक</span>
+                        </button>
+                        <button type="button" class="pt-preset-btn" data-kb="300">
+                            <strong>Under 300 KB</strong>
+                            <span>MPPSC / कॉलेज / बैंक फॉर्म</span>
+                        </button>
+                        <button type="button" class="pt-preset-btn" data-kb="500">
+                            <strong>Under 500 KB</strong>
+                            <span>मल्टी-पेज स्पष्ट क्वालिटी</span>
+                        </button>
+                    </div>
+
+                    <div class="pt-grid-2">
+                        <div class="pt-field">
+                            <label for="cp-target-kb">Custom Target Size (KB)</label>
+                            <input type="number" id="cp-target-kb" class="pt-input pt-mono" value="200" min="40" max="5000">
+                        </div>
+                        <div class="pt-field">
+                            <label for="cp-mode">Compression Priority</label>
+                            <select id="cp-mode" class="pt-select">
+                                <option value="target" selected>Smart Target KB (Recommended)</option>
+                                <option value="balanced">Balanced Clarity</option>
+                                <option value="extreme">Maximum Shrink (Small Text OK)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <label class="pt-check-row">
+                        <input type="checkbox" id="cp-grayscale">
+                        <span>Grayscale (Black &amp; White) मोड — टेक्स्ट डॉक्यूमेंट 35% और छोटा होगा</span>
+                    </label>
+
+                    <div class="pt-actions">
+                        <button type="button" id="cp-run-btn" class="pt-btn pt-btn-primary" style="flex: 1;" disabled>
+                            <i class="fas fa-compress-alt"></i> Compress PDF Now
+                        </button>
+                        <button type="button" id="cp-reset-btn" class="pt-btn">
+                            <i class="fas fa-rotate-left"></i> Reset
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Result & Comparison -->
+                <div class="pt-card">
+                    <div class="pt-card-head">
+                        <h2>Compression Result &amp; Size Report</h2>
+                        <p>डाउनलोड करने से पहले वास्तविक और कंप्रेस्ड PDF साइज की तुलना यहाँ देखें।</p>
+                    </div>
+
+                    <table class="pt-stats-table">
+                        <thead>
+                            <tr>
+                                <th>विवरण (Metric)</th>
+                                <th>मान (Value)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Selected File</td>
+                                <td class="pt-mono" id="cp-file-name">--</td>
+                            </tr>
+                            <tr>
+                                <td>Total Pages</td>
+                                <td class="pt-mono" id="cp-page-count">--</td>
+                            </tr>
+                            <tr>
+                                <td>Original Size</td>
+                                <td class="pt-mono" id="cp-orig-size">--</td>
+                            </tr>
+                            <tr>
+                                <td>Compressed Size</td>
+                                <td class="pt-mono" id="cp-out-size" style="font-weight: 700;">--</td>
+                            </tr>
+                            <tr>
+                                <td>Size Reduction</td>
+                                <td class="pt-mono" id="cp-saved-pct" style="font-weight: 700;">--</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div id="cp-progress-wrap" class="pt-progress-wrap">
+                        <div class="pt-progress-track">
+                            <div id="cp-progress-fill" class="pt-progress-fill"></div>
+                        </div>
+                    </div>
+
+                    <div id="cp-status" class="pt-status">बाईं ओर से कोई PDF चुनें और Compress बटन दबाएं।</div>
+
+                    <div class="pt-actions">
+                        <button type="button" id="cp-download-btn" class="pt-btn pt-btn-success" style="flex: 1;" disabled>
+                            <i class="fas fa-download"></i> Download Compressed PDF
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TOOL 2: MERGE PDF (MULTI-PDF COMBINER)                    -->
+        <!-- ========================================================= -->
+        <section id="panel-merge" class="pt-panel" role="tabpanel">
+            <div class="pt-workspace">
+                <!-- Left File Queue -->
+                <div class="pt-card">
+                    <div class="pt-card-head">
+                        <h2>Merge Multiple PDFs (PDF जोड़ें)</h2>
+                        <p>2 या अधिक PDF फाइलें चुनें, ऊपर-नीचे बटन से क्रम सेट करें और एक सिंगल PDF बनाएं।</p>
+                    </div>
+
+                    <div id="mg-dropzone" class="pt-dropzone" tabindex="0" role="button" aria-label="Upload multiple PDFs to merge">
+                        <div class="pt-drop-icon"><i class="fas fa-file-circle-plus"></i></div>
+                        <div class="pt-drop-title">2 या अधिक PDF फाइलें जोड़ें (Select Multiple PDFs)</div>
+                        <div class="pt-drop-sub">10वीं/12वीं मार्कशीट, जाति, निवास और आधार PDF एक साथ जोड़ें</div>
+                        <input type="file" id="mg-file-input" accept="application/pdf,.pdf" multiple hidden>
+                    </div>
+
+                    <ul id="mg-file-list" class="pt-file-list"></ul>
+                    <div id="mg-empty-msg" class="pt-empty-note">अभी कोई PDF नहीं जोड़ी गई है। ऊपर क्लिक करके अपनी PDF फाइलें चुनें।</div>
+                </div>
+
+                <!-- Right Merge Export -->
+                <div class="pt-card">
+                    <div class="pt-card-head">
+                        <h2>Merge Summary &amp; Download</h2>
+                        <p>लॉसलेस (Lossless) मर्जिंग — आपके सभी पेजों की ओरिजिनल क्वालिटी सुरक्षित रहती है।</p>
+                    </div>
+
+                    <div class="pt-field">
+                        <label for="mg-filename">Output PDF File Name</label>
+                        <input type="text" id="mg-filename" class="pt-input" value="merged-documents-pavan-digital">
+                    </div>
+
+                    <table class="pt-stats-table">
+                        <tbody>
+                            <tr>
+                                <td>Total PDF Files</td>
+                                <td class="pt-mono" id="mg-files-count" style="font-weight: 700;">0</td>
+                            </tr>
+                            <tr>
+                                <td>Total Combined Pages</td>
+                                <td class="pt-mono" id="mg-pages-count" style="font-weight: 700;">0</td>
+                            </tr>
+                            <tr>
+                                <td>Combined Input Size</td>
+                                <td class="pt-mono" id="mg-input-size">--</td>
+                            </tr>
+                            <tr>
+                                <td>Last Merged Output Size</td>
+                                <td class="pt-mono" id="mg-output-size" style="font-weight: 700;">--</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div id="mg-status" class="pt-status">कम से कम 2 PDF फाइलें जोड़ें, फिर Merge बटन दबाएं।</div>
+
+                    <div class="pt-actions">
+                        <button type="button" id="mg-run-btn" class="pt-btn pt-btn-success" style="flex: 1;" disabled>
+                            <i class="fas fa-layer-group"></i> Merge &amp; Download PDF
+                        </button>
+                        <button type="button" id="mg-clear-btn" class="pt-btn" disabled>
+                            <i class="fas fa-trash-alt"></i> Clear All
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cross-Link Bar -->
+        <div class="pt-cross-bar">
+            <div>
+                <h3>फोटो से PDF बनानी है या पासपोर्ट फोटो 20KB–50KB रिसाइज़ करनी है?</h3>
+                <p>Image to PDF Converter, Photo KB Resizer, Passport Photo Sheet और Document Checklist भी बिल्कुल फ्री उपलब्ध हैं।</p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                <a href="exam-tools.html#pdf" class="pt-btn pt-btn-primary">
+                    <i class="fas fa-images"></i> Image to PDF &rarr;
+                </a>
+                <a href="passport-sheet.html" class="pt-btn">
+                    <i class="fas fa-id-badge"></i> Photo Sheet
+                </a>
+                <a href="document-checklist.html" class="pt-btn">
+                    <i class="fas fa-clipboard-check"></i> Checklist
+                </a>
+            </div>
+        </div>
+
+        <!-- Rich Original Hindi Guide & FAQs -->
+        <section class="pt-guide-section" aria-label="PDF Merge and Compress Guide">
+            <h2>सरकारी फॉर्म के लिए PDF को 200KB से छोटा करने व जोड़ने की सही गाइड</h2>
+            <div class="pt-guide-grid">
+                <div class="pt-guide-col">
+                    <h3>1. प्रमुख पोर्टल की PDF साइज सीमा</h3>
+                    <p><strong>MP Online / e-District</strong> और <strong>MPTAAS छात्रवृत्ति</strong> में अधिकांश दस्तावेज़ PDF <strong>200KB</strong> के अंदर मांगे जाते हैं। वहीं <strong>SSC, MPPSC, College Admission</strong> में 200KB–300KB और <strong>UIDAI Aadhaar</strong> पता सुधार में अधिकतम 2MB की सीमा होती है।</p>
+                </div>
+                <div class="pt-guide-col">
+                    <h3>2. क्वालिटी खराब किए बिना 200KB कैसे लाएं?</h3>
+                    <p>यदि आपकी 2–4 पेजों की स्कैन की गई PDF 200KB से बड़ी है, तो <strong>Grayscale (Black &amp; White)</strong> विकल्प चालू करके कंप्रेस करें। इससे रंगीन बैकग्राउंड का भारी डेटा हट जाता है और अक्षर बिल्कुल स्पष्ट रहते हुए फाइल आसानी से 200KB के नीचे आ जाती है।</p>
+                </div>
+                <div class="pt-guide-col">
+                    <h3>3. 100% प्राइवेट — दस्तावेज़ आपके फोन में ही रहते हैं</h3>
+                    <p>आधार कार्ड, मार्कशीट, जाति प्रमाण पत्र या बैंक पासबुक जैसी संवेदनशील फाइलें अनजान सर्वरों पर अपलोड करना सुरक्षित नहीं होता। हमारा टूल पूरी प्रोसेसिंग सीधे आपके ब्राउज़र के भीतर करता है।</p>
+                </div>
+            </div>
+
+            <div class="pt-faq-grid">
+                <div class="pt-faq-item">
+                    <h3>क्या पहले Merge करके फिर उसी PDF को Compress कर सकते हैं?</h3>
+                    <p>जी हाँ! पहले <strong>Merge PDF</strong> टैब में अपनी सभी मार्कशीट/डॉक्यूमेंट PDF को जोड़कर डाउनलोड कर लें, और यदि मर्ज की गई फाइल 200KB से बड़ी हो तो उसे तुरंत <strong>Compress PDF</strong> टैब में डालकर 200KB के अंदर कर लें।</p>
+                </div>
+                <div class="pt-faq-item">
+                    <h3>क्या पासवर्ड-प्रोटेक्टेड (Locked) PDF कंप्रेस या मर्ज हो सकती है?</h3>
+                    <p>ब्राउज़र सुरक्षा के कारण पासवर्ड लगी हुई PDF (जैसे e-Aadhaar या बैंक स्टेटमेंट) पहले अनलॉक होनी चाहिए। अनलॉक (Print to PDF) करने के बाद आप उसे यहाँ आसानी से मर्ज या कंप्रेस कर सकते हैं।</p>
+                </div>
+                <div class="pt-faq-item">
+                    <h3>क्या मोबाइल फोन (Android / iPhone) पर यह टूल काम करता है?</h3>
+                    <p>हाँ, यह पूरी तरह मोबाइल-फ्रेंडली है और Android Chrome व iPhone Safari दोनों पर बिना किसी ऐप के सीधे चलता है।</p>
+                </div>
+                <div class="pt-faq-item">
+                    <h3>अगर मेरे पास फोटो (JPG) हैं और उनकी PDF बनानी है तो क्या करूँ?</h3>
+                    <p>कई फोटो (JPG/PNG) को जोड़कर कम साइज की A4 PDF बनाने के लिए आप हमारे <a href="exam-tools.html#pdf" style="color: var(--pt-accent); font-weight: 600;">Image to PDF Converter</a> का उपयोग कर सकते हैं।</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand-lockup"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="footer-brand-logo" width="44" height="44" loading="lazy" decoding="async"><h2 style="margin:0;">Our Service Your Future</h2></div>
+            <p>Pavan Digital Service - Free PDF Merge &amp; Compress, Exam Tools &amp; Resume Maker</p>
+        </div>
+        <div class="social-links">
+            <a href="https://play.google.com/store/apps/details?id=com.pavandigitalservice.game.arrow_puzzle&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" title="Arrow Maze on Google Play"><i class="fab fa-google-play"></i></a>
+            <a href="https://play.google.com/store/apps/details?id=com.pavan.quizmaster" target="_blank" rel="noopener noreferrer" title="Quiz Master App"><i class="fas fa-graduation-cap"></i></a>
+            <a href="mailto:psingh718371@gmail.com" title="Email Pavan Digital Service"><i class="fas fa-envelope"></i></a>
+        </div>
+        <hr>
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-of-service.html">Terms of Service</a>
+            <a href="disclaimer.html">Disclaimer</a>
+            <a href="exam-tools.html">Exam Tools</a>
+            <a href="pdf-tools.html">PDF Tools</a>
+            <a href="passport-sheet.html">Photo Sheet</a>
+            <a href="document-checklist.html">Document Checklist</a>
+            <a href="typing-calculator.html">Typing &amp; CGPA</a>
+            <a href="resume-maker.html">Resume Maker</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <p class="copyright">&copy; 2026 Pavan Digital Service. All rights reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="pdf-tools.js"></script>
+    <script src="whatsapp-widget.js"></script>
+</body>
+</html>

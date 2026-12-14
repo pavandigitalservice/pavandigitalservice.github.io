@@ -4,9 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blog & How-To Guides - Pavan Digital Service</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="icon" type="image/png" href="logo.png">
-    <link rel="apple-touch-icon" href="logo.png">
+    <link rel="icon" type="image/png" href="pds-logo.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <!-- PWA Support & Mobile Home Screen Meta Tags -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#1d4ed8">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Pavan Tools">
     <meta name="description" content="सरकारी फॉर्म फोटो 50KB रिसाइज़ गाइड, Fresher Resume टिप्स, MP Online / CSC सेवाओं की जानकारी और विकसित भारत पर उपयोगी हिंदी ब्लॉग पढ़ें।">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -15,6 +21,17 @@
     <!-- Google AdSense Safe Manager & Script -->
     <script src="ads-manager.js"></script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9947170873414654" crossorigin="anonymous"></script>
+    <link rel="canonical" href="https://pavandigitalservice.github.io/blog.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Pavan Digital Service">
+    <meta property="og:title" content="Blog & How-To Guides - Pavan Digital Service">
+    <meta property="og:description" content="सरकारी फॉर्म फोटो 50KB रिसाइज़ गाइड, Fresher Resume टिप्स, MP Online / CSC सेवाओं की जानकारी और विकसित भारत पर उपयोगी हिंदी ब्लॉग पढ़ें।">
+    <meta property="og:url" content="https://pavandigitalservice.github.io/blog.html">
+    <meta property="og:image" content="https://pavandigitalservice.github.io/pds-logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Blog & How-To Guides - Pavan Digital Service">
+    <meta name="twitter:description" content="सरकारी फॉर्म फोटो 50KB रिसाइज़ गाइड, Fresher Resume टिप्स, MP Online / CSC सेवाओं की जानकारी और विकसित भारत पर उपयोगी हिंदी ब्लॉग पढ़ें।">
+    <meta name="twitter:image" content="https://pavandigitalservice.github.io/pds-logo.png">
 </head>
 <body>
     <!-- Loading Spinner -->
@@ -25,16 +42,27 @@
     <!-- Particles.js container -->
     <div id="tsparticles"></div>
     <nav>
-        <div class="logo"><a href="index.html" style="text-decoration: none; color: #2563eb;">pavan digital service</a></div>
+        <div class="logo"><a href="index.html"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="nav-brand-logo" width="36" height="36"><span>Pavan Digital Service</span></a></div>
         <div class="nav-links">
-            <a href="index.html#my-apps">Apps</a>
-            <a href="index.html#about-me">About</a>
+            <a href="index.html">Home</a>
+            <div class="nav-dropdown">
+                <button type="button" class="nav-drop-btn" aria-expanded="false">Tools <i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+                <div class="nav-dropdown-menu">
+                    <a href="exam-tools.html"><i class="fas fa-image"></i> Exam Photo / Age / PDF</a>
+                    <a href="pdf-tools.html"><i class="fas fa-file-zipper"></i> PDF Merge &amp; Compress (200KB)</a>
+                    <a href="passport-sheet.html"><i class="fas fa-id-badge"></i> Passport Photo Sheet (A4 / 4&times;6)</a>
+                    <a href="application-maker.html"><i class="fas fa-file-signature"></i> Application &amp; Affidavit Maker</a>
+                    <a href="exam-calendar.html"><i class="fas fa-calendar-days"></i> Exam &amp; Scholarship Calendar</a>
+                    <a href="typing-calculator.html"><i class="fas fa-keyboard"></i> Typing Speed &amp; CGPA</a>
+                    <a href="document-checklist.html"><i class="fas fa-clipboard-check"></i> Form Document Checklist</a>
+                    <a href="resume-maker.html"><i class="fas fa-file-lines"></i> A4 Resume / CV Maker</a>
+                    <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Visitor Map</a>
+                </div>
+            </div>
             <a href="blog.html">Blog</a>
-            <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Map</a>
-            <a href="game.html">Game</a>
-            <a href="resume-maker.html">Resume Maker</a>
-            <a href="exam-tools.html">Exam Tools</a>
-            <a href="index.html#contact-me">Contact</a>
+            <a href="game.html">Games</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
         </div>
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
             <i class="fas fa-moon"></i>
@@ -66,11 +94,61 @@
                 </button>
             </div>
             <div class="blog-search-meta">
-                <span id="blog-search-stats" class="blog-search-stats">6 ब्लॉग उपलब्ध हैं (6 blogs available)</span>
+                <span id="blog-search-stats" class="blog-search-stats">11 ब्लॉग उपलब्ध हैं (11 blogs available)</span>
             </div>
         </div>
 
         <div class="blog-grid" id="blog-grid">
+            <!-- Blog Post 7 (CPCT Typing Guide) -->
+            <div class="blog-card" data-title="MP CPCT परीक्षा में 30 WPM English और 20 WPM Hindi Typing Speed कैसे पाएं?" data-keywords="cpct typing speed 30 wpm english 20 wpm hindi mangal remington gail inscript ssc typing practice टाइपिंग स्पीड सीपीसीटी">
+                <img src="src/assets/images/cpct_typing_guide_1797255827586.jpg" alt="MP CPCT 30 WPM English और 20 WPM Hindi Typing Speed गाइड" class="blog-card-img" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                <div class="blog-card-content">
+                    <span class="blog-card-date">Last updated: December 14, 2026</span>
+                    <h3 class="blog-card-title">MP CPCT परीक्षा में 30 WPM English और 20 WPM Hindi Typing Speed कैसे पाएं?</h3>
+                    <p class="blog-card-excerpt">30 दिनों का प्रैक्टिकल टाइपिंग प्लान, Gross व Net WPM का अंतर, Remington Gail बनाम Inscript और परीक्षा हॉल में Accuracy बढ़ाने के 5 गोल्डन टिप्स।</p>
+                    <a href="blog-7.html" class="blog-card-link">Read More →</a>
+                </div>
+            </div>
+            <!-- Blog Post 8 (Samagra e-KYC Guide) -->
+            <div class="blog-card" data-title="समग्र e-KYC (Samagra Aadhaar e-KYC) घर बैठे ऑनलाइन कैसे करें?" data-keywords="samagra ekyc online mp aadhaar link khasra bhumi link samagra gov in समग्र ई केवाईसी आधार लिंक खसरा">
+                <img src="src/assets/images/samagra_ekyc_guide_1797255828403.jpg" alt="समग्र आधार e-KYC ऑनलाइन प्रक्रिया की हिंदी गाइड" class="blog-card-img" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                <div class="blog-card-content">
+                    <span class="blog-card-date">Last updated: December 14, 2026</span>
+                    <h3 class="blog-card-title">समग्र e-KYC (Samagra Aadhaar e-KYC) घर बैठे ऑनलाइन कैसे करें?</h3>
+                    <p class="blog-card-excerpt">samagra.gov.in पर मोबाइल से 5 मिनट में आधार e-KYC और खसरा भूमि लिंक करने की आसान स्टेप-बाय-स्टेप विधि, OTP समाधान और स्टेटस जांचने का तरीका।</p>
+                    <a href="blog-8.html" class="blog-card-link">Read More →</a>
+                </div>
+            </div>
+            <!-- Blog Post 9 (MPTAAS Scholarship DBT Guide) -->
+            <div class="blog-card" data-title="MP छात्रवृत्ति (MPTAAS) में आधार NPCI / DBT बैंक खाता कैसे लिंक करें?" data-keywords="mptaas scholarship dbt link npci aadhaar seeding bank status post matric mp छात्रवृत्ति बैंक खाता एनपीसीआई डीबीटी">
+                <img src="src/assets/images/scholarship_dbt_guide_1797255829103.jpg" alt="MP छात्रवृत्ति MPTAAS में NPCI DBT बैंक खाता लिंक गाइड" class="blog-card-img" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                <div class="blog-card-content">
+                    <span class="blog-card-date">Last updated: December 14, 2026</span>
+                    <h3 class="blog-card-title">MP छात्रवृत्ति (MPTAAS) में आधार NPCI / DBT बैंक खाता कैसे लिंक करें?</h3>
+                    <p class="blog-card-excerpt">छात्रवृत्ति का पैसा अटकने से बचाएं — जानें सामान्य Aadhaar KYC और NPCI DBT सीडिंग में अंतर, ऑनलाइन स्टेटस चेक और बैंक खाता सक्रिय कराने की प्रक्रिया।</p>
+                    <a href="blog-9.html" class="blog-card-link">Read More →</a>
+                </div>
+            </div>
+            <!-- Blog Post 10 (SSC/ESB Form Rejection Reasons) -->
+            <div class="blog-card" data-title="SSC, MPPSC और MP ESB (Vyapam) फॉर्म रिजेक्ट होने के 7 बड़े कारण व बचाव" data-keywords="ssc form reject reasons mppsc esb vyapam photo signature rojgar panjiyan cutoff age फॉर्म रिजेक्ट सरकारी परीक्षा">
+                <img src="src/assets/images/exam_form_mistakes_1797255829444.jpg" alt="SSC MPPSC और MP ESB फॉर्म रिजेक्ट होने से बचाने की गाइड" class="blog-card-img" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                <div class="blog-card-content">
+                    <span class="blog-card-date">Last updated: December 14, 2026</span>
+                    <h3 class="blog-card-title">SSC, MPPSC और MP ESB (Vyapam) फॉर्म रिजेक्ट होने के 7 बड़े कारण व बचाव</h3>
+                    <p class="blog-card-excerpt">फोटो/सिग्नेचर की गलती, एक्सपायर रोजगार पंजीयन, कट-ऑफ आयु और अधूरी फीस जैसी 7 आम गलतियों से बचें और अपना एडमिट कार्ड सुरक्षित करें।</p>
+                    <a href="blog-10.html" class="blog-card-link">Read More →</a>
+                </div>
+            </div>
+            <!-- Blog Post 11 (CGPA to Percentage Guide) -->
+            <div class="blog-card" data-title="CGPA को Percentage में कैसे बदलें? CBSE, RGPV, AICTE और सभी यूनिवर्सिटी का सही फॉर्मूला" data-keywords="cgpa to percentage formula cbse 9.5 rgpv 10 aicte vtu sgpa conversion chart सीजीपीए प्रतिशत फॉर्मूला">
+                <img src="src/assets/images/cgpa_percentage_guide_1797255831377.jpg" alt="CBSE RGPV और AICTE CGPA से Percentage फॉर्मूला गाइड" class="blog-card-img" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                <div class="blog-card-content">
+                    <span class="blog-card-date">Last updated: December 14, 2026</span>
+                    <h3 class="blog-card-title">CGPA को Percentage में कैसे बदलें? CBSE, RGPV, AICTE व सभी यूनिवर्सिटी का फॉर्मूला</h3>
+                    <p class="blog-card-excerpt">CBSE (× 9.5), RGPV (× 10), AICTE और VTU के आधिकारिक फॉर्मूले, 6.0 से 10.0 CGPA का कन्वर्ज़न चार्ट और सरकारी फॉर्म में सटीक प्रतिशत भरने के नियम।</p>
+                    <a href="blog-11.html" class="blog-card-link">Read More →</a>
+                </div>
+            </div>
             <!-- Blog Post 4 (SEO How-To Guide) -->
             <div class="blog-card" data-title="सरकारी फॉर्म के लिए फोटो 50KB और सिग्नेचर 20KB में कैसे बनाएं?" data-keywords="photo 50kb signature 20kb resize ssc mppsc vyapam esb railway sarkari form dop फोटो रिसाइज़ सिग्नेचर सरकारी फॉर्म">
                 <img src="src/assets/images/photo_resizer_guide_1796709215751.jpg" alt="सरकारी फॉर्म के लिए फोटो 50KB और सिग्नेचर 20KB रिसाइज़ गाइड" class="blog-card-img" loading="lazy" decoding="async">
@@ -153,11 +231,12 @@
         </div>
         <hr>
         <div class="footer-links">
+            <a href="about.html">About Us</a>
             <a href="privacy-policy.html">Privacy Policy</a>
             <a href="terms-of-service.html">Terms of Service</a>
             <a href="disclaimer.html">Disclaimer</a>
             <a href="resume-maker.html">Resume Maker</a>
-            <a href="index.html#contact-me">Contact Us</a>
+            <a href="contact.html">Contact Us</a>
         </div>
         <p class="copyright">&copy; 2026 Pavan Digital Service. All rights reserved.</p>
     </footer>

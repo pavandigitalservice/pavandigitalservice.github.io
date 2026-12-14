@@ -4,9 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pavan Digital Service – Free Exam Tools, Resume Maker, Games &amp; Apps</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="icon" type="image/png" href="logo.png">
-    <link rel="apple-touch-icon" href="logo.png">
+    <link rel="icon" type="image/png" href="pds-logo.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <!-- PWA Support & Mobile Home Screen Meta Tags -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#1d4ed8">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Pavan Tools">
     
     <!-- SEO Meta Tags -->
     <meta name="description" content="Pavan Digital Service by Pavan Shilpi: Free Exam Photo/Signature Resizer (20KB/50KB), Age Calculator, Image to PDF, A4 Resume Maker, Online Games &amp; Android Apps.">
@@ -17,16 +23,16 @@
     <meta property="og:site_name" content="Pavan Digital Service">
     <meta property="og:title" content="Pavan Digital Service – Free Exam Tools, Resume Maker &amp; Android Apps">
     <meta property="og:description" content="Free online Photo/Signature KB Resizer, Exam Age Calculator, Image to PDF, A4 Resume Maker, Ludo &amp; Android Apps by Pavan Shilpi.">
-    <meta property="og:image" content="my%20photo.jpeg">
+    <meta property="og:image" content="https://pavandigitalservice.github.io/pds-logo.png">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Pavan Digital Service – Free Exam Tools, Resume Maker &amp; Android Apps">
     <meta name="twitter:description" content="Free online Photo/Signature KB Resizer, Exam Age Calculator, Image to PDF, A4 Resume Maker, Ludo &amp; Android Apps by Pavan Shilpi.">
-    <meta name="twitter:image" content="my%20photo.jpeg">
+    <meta name="twitter:image" content="https://pavandigitalservice.github.io/pds-logo.png">
 
     <!-- Security Meta Tags -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com https://pagead2.googlesyndication.com https://cdn.jsdelivr.net https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' https: data: blob: https://lh3.googleusercontent.com; connect-src 'self' https://api.web3forms.com https://script.google.com https://script.googleusercontent.com https://*.firebaseio.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com https://*.googleapis.com; frame-src 'self' https://pagead2.googlesyndication.com https://*.firebaseapp.com https://accounts.google.com;">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com https://pagead2.googlesyndication.com https://cdn.jsdelivr.net https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' https: data: blob: https://lh3.googleusercontent.com; connect-src 'self' https://api.web3forms.com https://script.google.com https://script.googleusercontent.com https://*.firebaseio.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com https://*.googleapis.com; manifest-src 'self'; worker-src 'self'; frame-src 'self' https://pagead2.googlesyndication.com https://*.firebaseapp.com https://accounts.google.com;">
     <meta name="referrer" content="no-referrer-when-downgrade">
 
     <!-- Google AdSense Safe Manager & Script -->
@@ -42,21 +48,23 @@
         .contact-container {
             display: flex;
             flex-wrap: wrap;
-            gap: 40px;
+            gap: clamp(20px, 4vw, 40px);
             justify-content: center;
             align-items: stretch;
             flex-direction: row-reverse;
             max-width: 1200px;
+            margin: 0 auto;
             background: transparent;
             box-shadow: none;
         }
         #contact-form, .shop-services {
-            flex: 1;
-            min-width: 320px;
-            max-width: 500px;
+            flex: 1 1 290px;
+            min-width: 0;
+            width: 100%;
+            max-width: 520px;
             background: white;
-            padding: 30px;
-            border-radius: 8px;
+            padding: clamp(18px, 4vw, 30px);
+            border-radius: 10px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.07);
         }
         .shop-services h3 {
@@ -116,6 +124,8 @@
             background: #2563eb;
         }
     </style>
+    <link rel="canonical" href="https://pavandigitalservice.github.io/">
+    <meta property="og:url" content="https://pavandigitalservice.github.io/">
 </head>
 <body>
     <!-- Loading Spinner -->
@@ -127,16 +137,27 @@
     <div id="tsparticles"></div>
 
     <nav>
-        <div class="logo"><a href="index.html">pavan digital service</a></div>
+        <div class="logo"><a href="index.html"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="nav-brand-logo" width="36" height="36"><span>Pavan Digital Service</span></a></div>
         <div class="nav-links">
-            <a href="#my-apps">Apps</a>
-            <a href="#about-me">About</a>
+            <a href="index.html">Home</a>
+            <div class="nav-dropdown">
+                <button type="button" class="nav-drop-btn" aria-expanded="false">Tools <i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+                <div class="nav-dropdown-menu">
+                    <a href="exam-tools.html"><i class="fas fa-image"></i> Exam Photo / Age / PDF</a>
+                    <a href="pdf-tools.html"><i class="fas fa-file-zipper"></i> PDF Merge &amp; Compress (200KB)</a>
+                    <a href="passport-sheet.html"><i class="fas fa-id-badge"></i> Passport Photo Sheet (A4 / 4&times;6)</a>
+                    <a href="application-maker.html"><i class="fas fa-file-signature"></i> Application &amp; Affidavit Maker</a>
+                    <a href="exam-calendar.html"><i class="fas fa-calendar-days"></i> Exam &amp; Scholarship Calendar</a>
+                    <a href="typing-calculator.html"><i class="fas fa-keyboard"></i> Typing Speed &amp; CGPA</a>
+                    <a href="document-checklist.html"><i class="fas fa-clipboard-check"></i> Form Document Checklist</a>
+                    <a href="resume-maker.html"><i class="fas fa-file-lines"></i> A4 Resume / CV Maker</a>
+                    <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Visitor Map</a>
+                </div>
+            </div>
             <a href="blog.html">Blog</a>
-            <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Map</a>
-            <a href="game.html">Game</a>
-            <a href="resume-maker.html">Resume Maker</a>
-            <a href="exam-tools.html">Exam Tools</a>
-            <a href="#contact-me">Contact</a>
+            <a href="game.html">Games</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
         </div>
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
             <i class="fas fa-moon"></i>
@@ -174,9 +195,9 @@
             <h3>Quiz Master App</h3>
             <p>चुनौतीपूर्ण क्विज़ खेलें और अपना सामान्य ज्ञान बढ़ाएं।</p>
             <div class="store-buttons">
-                <a href="https://play.google.com/store/apps/details?id=com.pavan.quizmaster" class="store-btn" target="_blank"><i class="fab fa-google-play"></i> Play Store</a>
-                <a href="https://www.amazon.com/gp/product/B0GHMVWGZF" class="store-btn" target="_blank"><i class="fab fa-amazon"></i> Amazon Store</a>
-                <a href="https://www.indusappstore.com/apps/educational/quiz-master/com.pavan.quizmaster?page=details&id=com.pavan.quizmaster" class="store-btn" target="_blank"><i class="fas fa-store"></i> Indus App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.pavan.quizmaster" class="store-btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-google-play"></i> Play Store</a>
+                <a href="https://www.amazon.com/gp/product/B0GHMVWGZF" class="store-btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-amazon"></i> Amazon Store</a>
+                <a href="https://www.indusappstore.com/apps/educational/quiz-master/com.pavan.quizmaster?page=details&id=com.pavan.quizmaster" class="store-btn" target="_blank" rel="noopener noreferrer"><i class="fas fa-store"></i> Indus App Store</a>
             </div>
         </div>
 
@@ -217,7 +238,7 @@
 
 <!-- Free Resume / CV Maker Tool Section -->
 <section id="resume-maker-tool" class="section" style="border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
-    <div style="max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 36px; align-items: center;">
+    <div style="max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: clamp(20px, 4vw, 36px); align-items: center;">
         <div>
             <p style="font-size: 0.85rem; font-weight: 700; color: #2563eb; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px;">Free Online Utility &middot; 100% Browser Based</p>
             <h2 style="font-size: clamp(1.75rem, 3vw, 2.3rem); color: var(--heading-color); line-height: 1.25; margin-bottom: 14px; text-wrap: balance;">Professional Resume / CV Maker</h2>
@@ -262,7 +283,7 @@
             <p style="font-size: 0.85rem; font-weight: 700; color: #2563eb; margin-bottom: 8px;">SSC &middot; MPPSC &middot; Vyapam / ESB &middot; MP Online &middot; 100% Free</p>
             <h2 class="section-title" style="margin-bottom: 12px;">Exam &amp; Online Form Tools</h2>
             <p style="color: var(--text-light); line-height: 1.7;">
-                सरकारी नौकरी और ऑनलाइन फॉर्म भरने में रोज़ काम आने वाले 3 तेज़ और सुरक्षित ब्राउज़र टूल्स — कोई फाइल सर्वर पर अपलोड नहीं होती।
+                सरकारी नौकरी, परीक्षा कैलेंडर, आवेदन पत्र / स्व-घोषणा, PDF Merge/Compress (200KB), पासपोर्ट फोटो प्रिंट शीट, CPCT/SSC टाइपिंग और ऑनलाइन फॉर्म भरने में रोज़ काम आने वाले 10 तेज़ और सुरक्षित ब्राउज़र टूल्स — कोई फाइल सर्वर पर अपलोड नहीं होती।
             </p>
         </div>
         <div class="grid-container">
@@ -294,6 +315,76 @@
                 </div>
                 <a href="exam-tools.html#pdf" class="store-btn" style="background: #b91c1c;">
                     <i class="fas fa-file-arrow-down"></i> फोटो से PDF बनाएं &rarr;
+                </a>
+            </div>
+            <div class="app-card animate-on-scroll" style="text-align: left; display: flex; flex-direction: column; justify-content: space-between; animation-delay: 0.4s;">
+                <div>
+                    <div style="font-size: 1.6rem; color: #7c3aed; margin-bottom: 12px;"><i class="fas fa-keyboard"></i></div>
+                    <h3 style="margin-bottom: 8px;">Typing Speed Test (Hindi &amp; English WPM)</h3>
+                    <p style="color: var(--text-light); margin-bottom: 18px;">CPCT, SSC CHSL और हाईकोर्ट टाइपिंग की प्रैक्टिस करें — लाइव Net WPM, Accuracy, 1/2/5/15 मिनट टाइमर और WhatsApp स्कोर शेयर के साथ।</p>
+                </div>
+                <a href="typing-calculator.html#typing" class="store-btn" style="background: #6d28d9;">
+                    <i class="fas fa-stopwatch"></i> Typing Test शुरू करें &rarr;
+                </a>
+            </div>
+            <div class="app-card animate-on-scroll" style="text-align: left; display: flex; flex-direction: column; justify-content: space-between; animation-delay: 0.5s;">
+                <div>
+                    <div style="font-size: 1.6rem; color: #0284c7; margin-bottom: 12px;"><i class="fas fa-percent"></i></div>
+                    <h3 style="margin-bottom: 8px;">CGPA &amp; Marks Percentage Calculator</h3>
+                    <p style="color: var(--text-light); margin-bottom: 18px;">CBSE, RGPV, AICTE और VTU फॉर्मूले से CGPA को Percentage में बदलें और विषयवार (Subject-wise) अंकों का कुल प्रतिशत व ग्रेड निकालें।</p>
+                </div>
+                <a href="typing-calculator.html#cgpa" class="store-btn" style="background: #0369a1;">
+                    <i class="fas fa-calculator"></i> CGPA / % निकालें &rarr;
+                </a>
+            </div>
+            <div class="app-card animate-on-scroll" style="text-align: left; display: flex; flex-direction: column; justify-content: space-between; animation-delay: 0.6s;">
+                <div>
+                    <div style="font-size: 1.6rem; color: #0f766e; margin-bottom: 12px;"><i class="fas fa-clipboard-check"></i></div>
+                    <h3 style="margin-bottom: 8px;">Interactive Form Document Checklist</h3>
+                    <p style="color: var(--text-light); margin-bottom: 18px;">आय, जाति, मूल निवासी, पैन कार्ड, समग्र e-KYC, आयुष्मान, पासपोर्ट और SSC/MPPSC फॉर्म के ज़रूरी दस्तावेज़ टिक करें, प्रिंट करें या WhatsApp पर भेजें।</p>
+                </div>
+                <a href="document-checklist.html" class="store-btn" style="background: #0f766e;">
+                    <i class="fas fa-list-check"></i> Document Checklist खोलें &rarr;
+                </a>
+            </div>
+            <div class="app-card animate-on-scroll" style="text-align: left; display: flex; flex-direction: column; justify-content: space-between; animation-delay: 0.65s;">
+                <div>
+                    <div style="font-size: 1.6rem; color: #c2410c; margin-bottom: 12px;"><i class="fas fa-id-badge"></i></div>
+                    <h3 style="margin-bottom: 8px;">Passport Photo Sheet Maker (A4 &amp; 4&times;6)</h3>
+                    <p style="color: var(--text-light); margin-bottom: 18px;">अपनी 1 फोटो से 1 क्लिक में 4&times;6 पेपर पर 8 फोटो या A4 पर 12/30 पासपोर्ट फोटो की 300 DPI प्रिंट-रेडी शीट बनाएं — बॉर्डर और Name/DOP पट्टी के साथ।</p>
+                </div>
+                <a href="passport-sheet.html" class="store-btn" style="background: #c2410c;">
+                    <i class="fas fa-print"></i> Photo Sheet बनाएं &rarr;
+                </a>
+            </div>
+            <div class="app-card animate-on-scroll" style="text-align: left; display: flex; flex-direction: column; justify-content: space-between; animation-delay: 0.7s;">
+                <div>
+                    <div style="font-size: 1.6rem; color: #b91c1c; margin-bottom: 12px;"><i class="fas fa-file-zipper"></i></div>
+                    <h3 style="margin-bottom: 8px;">PDF Merge &amp; Compress (Under 200KB)</h3>
+                    <p style="color: var(--text-light); margin-bottom: 18px;">बड़ी मार्कशीट या स्कैन PDF को 150KB / 200KB / 300KB से छोटा करें और कई PDF फाइलों को क्रम से जोड़कर 1 PDF बनाएं — 100% ब्राउज़र में।</p>
+                </div>
+                <a href="pdf-tools.html" class="store-btn" style="background: #b91c1c;">
+                    <i class="fas fa-file-pdf"></i> PDF Merge / Compress करें &rarr;
+                </a>
+            </div>
+            <div class="app-card animate-on-scroll" style="text-align: left; display: flex; flex-direction: column; justify-content: space-between; animation-delay: 0.75s;">
+                <div>
+                    <div style="font-size: 1.6rem; color: #4338ca; margin-bottom: 12px;"><i class="fas fa-file-signature"></i></div>
+                    <h3 style="margin-bottom: 8px;">Hindi / English Application &amp; Affidavit Maker</h3>
+                    <p style="color: var(--text-light); margin-bottom: 18px;">बैंक KYC, स्कूल TC, अवकाश, बिजली बिल सुधार और आय/मूल निवासी स्व-घोषणा पत्र (Self-Declaration) के लिए 1 क्लिक में प्रिंट-रेडी A4 आवेदन पत्र बनाएं।</p>
+                </div>
+                <a href="application-maker.html" class="store-btn" style="background: #4338ca;">
+                    <i class="fas fa-pen-nib"></i> आवेदन पत्र बनाएं &rarr;
+                </a>
+            </div>
+            <div class="app-card animate-on-scroll" style="text-align: left; display: flex; flex-direction: column; justify-content: space-between; animation-delay: 0.8s;">
+                <div>
+                    <div style="font-size: 1.6rem; color: #0f766e; margin-bottom: 12px;"><i class="fas fa-calendar-days"></i></div>
+                    <h3 style="margin-bottom: 8px;">Exam &amp; Scholarship Calendar (2026–27)</h3>
+                    <p style="color: var(--text-light); margin-bottom: 18px;">SSC, MPPSC, MP ESB, CPCT और MPTAAS/NSP छात्रवृत्ति की मासिक तारीखें, पात्रता, टारगेट बुकमार्क, .ics रिमाइंडर और सीधे पोर्टल लिंक देखें।</p>
+                </div>
+                <a href="exam-calendar.html" class="store-btn" style="background: #0f766e;">
+                    <i class="fas fa-calendar-check"></i> कैलेंडर देखें &rarr;
                 </a>
             </div>
         </div>
@@ -358,6 +449,36 @@
                 <a href="blog-6.html" class="blog-card-link">Read Guide →</a>
             </div>
         </div>
+        <!-- How-To Guide 4 -->
+        <div class="blog-card animate-on-scroll">
+            <img src="src/assets/images/cpct_typing_guide_1797255827586.jpg" alt="MP CPCT 30 WPM English और 20 WPM Hindi Typing Speed गाइड" class="blog-card-img" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="blog-card-content">
+                <span class="blog-card-date">Last updated: December 14, 2026</span>
+                <h3>MP CPCT में 30 WPM English और 20 WPM Hindi Typing Speed कैसे पाएं?</h3>
+                <p>30 दिन का प्रैक्टिकल टाइपिंग प्लान, Net WPM नियम, Remington Gail बनाम Inscript और परीक्षा हॉल में Accuracy बढ़ाने के टिप्स।</p>
+                <a href="blog-7.html" class="blog-card-link">Read Guide →</a>
+            </div>
+        </div>
+        <!-- How-To Guide 5 -->
+        <div class="blog-card animate-on-scroll" style="animation-delay: 0.2s;">
+            <img src="src/assets/images/samagra_ekyc_guide_1797255828403.jpg" alt="समग्र आधार e-KYC ऑनलाइन प्रक्रिया" class="blog-card-img" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="blog-card-content">
+                <span class="blog-card-date">Last updated: December 14, 2026</span>
+                <h3>समग्र e-KYC घर बैठे ऑनलाइन कैसे करें? (पूरी हिंदी गाइड)</h3>
+                <p>samagra.gov.in पर मोबाइल से 5 मिनट में आधार व खसरा लिंक करने की आसान विधि, OTP समाधान और स्टेटस जांचें।</p>
+                <a href="blog-8.html" class="blog-card-link">Read Guide →</a>
+            </div>
+        </div>
+        <!-- How-To Guide 6 -->
+        <div class="blog-card animate-on-scroll" style="animation-delay: 0.4s;">
+            <img src="src/assets/images/scholarship_dbt_guide_1797255829103.jpg" alt="MP छात्रवृत्ति MPTAAS NPCI DBT बैंक खाता लिंक गाइड" class="blog-card-img" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="blog-card-content">
+                <span class="blog-card-date">Last updated: December 14, 2026</span>
+                <h3>MP छात्रवृत्ति (MPTAAS) में आधार NPCI / DBT बैंक खाता कैसे लिंक करें?</h3>
+                <p>छात्रवृत्ति भुगतान अटकने से बचाएं — जानें NPCI Aadhaar Seeding स्टेटस चेक करने और बैंक खाता DBT सक्रिय कराने की पूरी प्रक्रिया।</p>
+                <a href="blog-9.html" class="blog-card-link">Read Guide →</a>
+            </div>
+        </div>
     </div>
 
     <h3 style="text-align: center; font-size: 1.55rem; margin-bottom: 26px;">Vision Latest Blog</h3>
@@ -394,7 +515,7 @@
         </div>
     </div>
     <div class="section-cta">
-        <a href="blog.html" class="btn-download">सभी 6 पोस्ट देखें</a>
+        <a href="blog.html" class="btn-download">सभी 11 पोस्ट देखें</a>
     </div>
 </section>
 <!-- Contact Section -->
@@ -490,7 +611,7 @@
 
 <footer>
     <div class="footer-content">
-        <h2>Our Service Your Future </h2>
+        <div class="footer-brand-lockup"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="footer-brand-logo" width="44" height="44" loading="lazy" decoding="async"><h2 style="margin:0;">Our Service Your Future </h2></div>
         <p></p>
     </div>
     
@@ -503,12 +624,19 @@
     <hr>
     
     <div class="footer-links">
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms-of-service.html">Terms of Service</a>
         <a href="disclaimer.html">Disclaimer</a>
         <a href="resume-maker.html">Resume Maker</a>
         <a href="exam-tools.html">Exam Tools</a>
-        <a href="#contact-me">Contact Us</a>
+        <a href="typing-calculator.html">Typing &amp; CGPA</a>
+        <a href="document-checklist.html">Document Checklist</a>
+        <a href="passport-sheet.html">Photo Sheet</a>
+        <a href="pdf-tools.html">PDF Tools</a>
+        <a href="application-maker.html">Application Maker</a>
+        <a href="exam-calendar.html">Exam Calendar</a>
     </div>
 
     <p class="copyright">&copy; 2026 Pavan Digital Service. All rights reserved.</p>

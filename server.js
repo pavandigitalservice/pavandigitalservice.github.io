@@ -17,6 +17,18 @@ app.get('/healthz', (req, res) => {
   res.status(200).send('OK');
 });
 
+// PWA headers for manifest and service worker
+app.get('/manifest.webmanifest', (req, res) => {
+  res.type('application/manifest+json');
+  res.sendFile(path.join(__dirname, 'manifest.webmanifest'));
+});
+
+app.get('/sw.js', (req, res) => {
+  res.setHeader('Cache-Control', 'no-cache');
+  res.type('application/javascript');
+  res.sendFile(path.join(__dirname, 'sw.js'));
+});
+
 // Serve static assets from project root
 app.use(express.static(__dirname));
 
@@ -27,6 +39,11 @@ app.get('/', (req, res) => {
 
 app.get('/index.htm', (req, res) => {
   res.sendFile(path.join(__dirname, 'index.html'));
+});
+
+// Branded 404 handler (matches GitHub Pages 404.html)
+app.use((req, res) => {
+  res.status(404).sendFile(path.join(__dirname, '404.html'));
 });
 
 // Fallback error handler

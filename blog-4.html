@@ -4,9 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>सरकारी फॉर्म के लिए फोटो 50KB और सिग्नेचर 20KB में कैसे बनाएं? | Pavan Digital Service</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="icon" type="image/png" href="logo.png">
-    <link rel="apple-touch-icon" href="logo.png">
+    <link rel="icon" type="image/png" href="pds-logo.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <!-- PWA Support & Mobile Home Screen Meta Tags -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#1d4ed8">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Pavan Tools">
 
     <!-- SEO Meta Tags -->
     <meta name="description" content="SSC, MPPSC, MP ESB (Vyapam) और Railway फॉर्म के लिए मोबाइल या लैपटॉप से पासपोर्ट फोटो 20KB-50KB और सिग्नेचर 10KB-20KB में कैसे रिसाइज़ करें — आसान हिंदी गाइड और फ्री टूल।">
@@ -17,7 +23,7 @@
     <meta property="og:site_name" content="Pavan Digital Service">
     <meta property="og:title" content="सरकारी फॉर्म के लिए फोटो 50KB और सिग्नेचर 20KB में कैसे बनाएं?">
     <meta property="og:description" content="SSC, MPPSC, Vyapam और MP Online फॉर्म के लिए सही साइज फोटो और सिग्नेचर तैयार करने की पूरी step-by-step हिंदी गाइड।">
-    <meta property="og:image" content="src/assets/images/photo_resizer_guide_1796709215751.jpg">
+    <meta property="og:image" content="https://pavandigitalservice.github.io/src/assets/images/photo_resizer_guide_1796709215751.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="सरकारी फॉर्म के लिए फोटो 50KB और सिग्नेचर 20KB में कैसे बनाएं?">
     <meta name="twitter:description" content="मोबाइल से बिना किसी ऐप के 20KB-50KB फोटो और सिग्नेचर रिसाइज़ करने की आसान गाइड।">
@@ -99,6 +105,8 @@
             margin-bottom: 8px;
         }
     </style>
+    <link rel="canonical" href="https://pavandigitalservice.github.io/blog-4.html">
+    <meta property="og:url" content="https://pavandigitalservice.github.io/blog-4.html">
 </head>
 <body>
     <!-- Loading Spinner -->
@@ -110,16 +118,27 @@
     <div id="tsparticles"></div>
 
     <nav>
-        <div class="logo"><a href="index.html" style="text-decoration: none; color: #2563eb;">pavan digital service</a></div>
+        <div class="logo"><a href="index.html"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="nav-brand-logo" width="36" height="36"><span>Pavan Digital Service</span></a></div>
         <div class="nav-links">
-            <a href="index.html#my-apps">Apps</a>
-            <a href="index.html#about-me">About</a>
-            <a href="blog.html" style="color: #2563eb; font-weight: 600;">Blog</a>
-            <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Map</a>
-            <a href="game.html">Game</a>
-            <a href="resume-maker.html">Resume Maker</a>
-            <a href="exam-tools.html">Exam Tools</a>
-            <a href="index.html#contact-me">Contact</a>
+            <a href="index.html">Home</a>
+            <div class="nav-dropdown">
+                <button type="button" class="nav-drop-btn" aria-expanded="false">Tools <i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+                <div class="nav-dropdown-menu">
+                    <a href="exam-tools.html"><i class="fas fa-image"></i> Exam Photo / Age / PDF</a>
+                    <a href="pdf-tools.html"><i class="fas fa-file-zipper"></i> PDF Merge &amp; Compress (200KB)</a>
+                    <a href="passport-sheet.html"><i class="fas fa-id-badge"></i> Passport Photo Sheet (A4 / 4&times;6)</a>
+                    <a href="application-maker.html"><i class="fas fa-file-signature"></i> Application &amp; Affidavit Maker</a>
+                    <a href="exam-calendar.html"><i class="fas fa-calendar-days"></i> Exam &amp; Scholarship Calendar</a>
+                    <a href="typing-calculator.html"><i class="fas fa-keyboard"></i> Typing Speed &amp; CGPA</a>
+                    <a href="document-checklist.html"><i class="fas fa-clipboard-check"></i> Form Document Checklist</a>
+                    <a href="resume-maker.html"><i class="fas fa-file-lines"></i> A4 Resume / CV Maker</a>
+                    <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Visitor Map</a>
+                </div>
+            </div>
+            <a href="blog.html">Blog</a>
+            <a href="game.html">Games</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
         </div>
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
             <i class="fas fa-moon"></i>
@@ -228,12 +247,13 @@
         </div>
         <hr>
         <div class="footer-links">
+            <a href="about.html">About Us</a>
             <a href="privacy-policy.html">Privacy Policy</a>
             <a href="terms-of-service.html">Terms of Service</a>
             <a href="disclaimer.html">Disclaimer</a>
             <a href="resume-maker.html">Resume Maker</a>
             <a href="exam-tools.html">Exam Tools</a>
-            <a href="index.html#contact-me">Contact Us</a>
+            <a href="contact.html">Contact Us</a>
         </div>
         <p class="copyright">&copy; 2026 Pavan Digital Service. All rights reserved.</p>
     </footer>

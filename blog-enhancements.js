@@ -68,6 +68,51 @@ const BLOG_POSTS_DATA = [
         image: 'src/assets/images/mponline_csc_guide_1796709217018.jpg',
         date: 'Last updated: December 07, 2026',
         category: 'guide'
+    },
+    {
+        id: 'blog-post-7',
+        url: 'blog-7.html',
+        title: 'MP CPCT परीक्षा में 30 WPM English और 20 WPM Hindi Typing Speed कैसे पाएं?',
+        excerpt: '30 दिन का प्रैक्टिकल टाइपिंग प्लान, Gross व Net WPM का अंतर और CPCT/SSC में 95% Accuracy पाने के टिप्स।',
+        image: 'src/assets/images/cpct_typing_guide_1797255827586.jpg',
+        date: 'Last updated: December 14, 2026',
+        category: 'guide'
+    },
+    {
+        id: 'blog-post-8',
+        url: 'blog-8.html',
+        title: 'समग्र e-KYC (Samagra Aadhaar e-KYC) घर बैठे ऑनलाइन कैसे करें?',
+        excerpt: 'MP समग्र पोर्टल पर मोबाइल से आधार e-KYC, भूमि खसरा लिंक और स्टेटस जांचने की पूरी स्टेप-बाय-स्टेप गाइड।',
+        image: 'src/assets/images/samagra_ekyc_guide_1797255828403.jpg',
+        date: 'Last updated: December 14, 2026',
+        category: 'guide'
+    },
+    {
+        id: 'blog-post-9',
+        url: 'blog-9.html',
+        title: 'MP छात्रवृत्ति (MPTAAS) में आधार NPCI / DBT बैंक खाता कैसे लिंक करें?',
+        excerpt: 'MPTAAS व Post-Matric छात्रवृत्ति भुगतान अटकने से बचाएं — जानें NPCI Aadhaar Seeding स्टेटस चेक और बैंक प्रक्रिया।',
+        image: 'src/assets/images/scholarship_dbt_guide_1797255829103.jpg',
+        date: 'Last updated: December 14, 2026',
+        category: 'guide'
+    },
+    {
+        id: 'blog-post-10',
+        url: 'blog-10.html',
+        title: 'SSC, MPPSC और MP ESB (Vyapam) फॉर्म रिजेक्ट होने के 7 बड़े कारण व बचाव',
+        excerpt: 'फोटो/सिग्नेचर की गलती, एक्सपायर रोजगार पंजीयन और कट-ऑफ आयु की 7 आम गलतियों से अपना फॉर्म बचाएं।',
+        image: 'src/assets/images/exam_form_mistakes_1797255829444.jpg',
+        date: 'Last updated: December 14, 2026',
+        category: 'guide'
+    },
+    {
+        id: 'blog-post-11',
+        url: 'blog-11.html',
+        title: 'CGPA को Percentage में कैसे बदलें? CBSE, RGPV, AICTE और सभी यूनिवर्सिटी का फॉर्मूला',
+        excerpt: 'CBSE, RGPV, AICTE व VTU के आधिकारिक CGPA से Percentage फॉर्मूले, कन्वर्ज़न चार्ट और फ्री ऑनलाइन कैलकुलेटर।',
+        image: 'src/assets/images/cgpa_percentage_guide_1797255831377.jpg',
+        date: 'Last updated: December 14, 2026',
+        category: 'guide'
     }
 ];
 
@@ -86,6 +131,11 @@ function initBlogEnhancements() {
         else if (path.includes('blog-4')) currentPostId = 'blog-post-4';
         else if (path.includes('blog-5')) currentPostId = 'blog-post-5';
         else if (path.includes('blog-6')) currentPostId = 'blog-post-6';
+        else if (path.includes('blog-7')) currentPostId = 'blog-post-7';
+        else if (path.includes('blog-8')) currentPostId = 'blog-post-8';
+        else if (path.includes('blog-9')) currentPostId = 'blog-post-9';
+        else if (path.includes('blog-10')) currentPostId = 'blog-post-10';
+        else if (path.includes('blog-11')) currentPostId = 'blog-post-11';
         else currentPostId = 'blog-post-1';
     }
 

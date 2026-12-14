@@ -4,9 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Disclaimer - Pavan Digital Service</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="icon" type="image/png" href="logo.png">
-    <link rel="apple-touch-icon" href="logo.png">
+    <link rel="icon" type="image/png" href="pds-logo.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <!-- PWA Support & Mobile Home Screen Meta Tags -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#1d4ed8">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Pavan Tools">
     <meta name="description" content="Pavan Digital Service वेबसाइट, ब्लॉग, गेम्स और ऑनलाइन Resume Maker टूल के लिए आधिकारिक अस्वीकरण (Disclaimer)।">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -69,6 +75,19 @@
             }
         }
     </style>
+    <link rel="canonical" href="https://pavandigitalservice.github.io/disclaimer.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Pavan Digital Service">
+    <meta property="og:title" content="Disclaimer - Pavan Digital Service">
+    <meta property="og:description" content="Pavan Digital Service वेबसाइट, ब्लॉग, गेम्स और ऑनलाइन Resume Maker टूल के लिए आधिकारिक अस्वीकरण (Disclaimer)।">
+    <meta property="og:url" content="https://pavandigitalservice.github.io/disclaimer.html">
+    <meta property="og:image" content="https://pavandigitalservice.github.io/pds-logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Disclaimer - Pavan Digital Service">
+    <meta name="twitter:description" content="Pavan Digital Service वेबसाइट, ब्लॉग, गेम्स और ऑनलाइन Resume Maker टूल के लिए आधिकारिक अस्वीकरण (Disclaimer)।">
+    <meta name="twitter:image" content="https://pavandigitalservice.github.io/pds-logo.png">
+    <script src="ads-manager.js"></script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9947170873414654" crossorigin="anonymous"></script>
 </head>
 <body>
     <!-- Loading Spinner -->
@@ -80,16 +99,27 @@
     <div id="tsparticles"></div>
 
     <nav>
-        <div class="logo"><a href="index.html" style="text-decoration: none; color: #2563eb;">pavan digital service</a></div>
+        <div class="logo"><a href="index.html"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="nav-brand-logo" width="36" height="36"><span>Pavan Digital Service</span></a></div>
         <div class="nav-links">
-            <a href="index.html#my-apps">Apps</a>
-            <a href="index.html#about-me">About</a>
+            <a href="index.html">Home</a>
+            <div class="nav-dropdown">
+                <button type="button" class="nav-drop-btn" aria-expanded="false">Tools <i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+                <div class="nav-dropdown-menu">
+                    <a href="exam-tools.html"><i class="fas fa-image"></i> Exam Photo / Age / PDF</a>
+                    <a href="pdf-tools.html"><i class="fas fa-file-zipper"></i> PDF Merge &amp; Compress (200KB)</a>
+                    <a href="passport-sheet.html"><i class="fas fa-id-badge"></i> Passport Photo Sheet (A4 / 4&times;6)</a>
+                    <a href="application-maker.html"><i class="fas fa-file-signature"></i> Application &amp; Affidavit Maker</a>
+                    <a href="exam-calendar.html"><i class="fas fa-calendar-days"></i> Exam &amp; Scholarship Calendar</a>
+                    <a href="typing-calculator.html"><i class="fas fa-keyboard"></i> Typing Speed &amp; CGPA</a>
+                    <a href="document-checklist.html"><i class="fas fa-clipboard-check"></i> Form Document Checklist</a>
+                    <a href="resume-maker.html"><i class="fas fa-file-lines"></i> A4 Resume / CV Maker</a>
+                    <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Visitor Map</a>
+                </div>
+            </div>
             <a href="blog.html">Blog</a>
-            <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Map</a>
-            <a href="game.html">Game</a>
-            <a href="resume-maker.html">Resume Maker</a>
-            <a href="exam-tools.html">Exam Tools</a>
-            <a href="index.html#contact-me">Contact</a>
+            <a href="game.html">Games</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
         </div>
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
             <i class="fas fa-moon"></i>
@@ -137,11 +167,12 @@
         </div>
         <hr>
         <div class="footer-links">
+            <a href="about.html">About Us</a>
             <a href="privacy-policy.html">Privacy Policy</a>
             <a href="terms-of-service.html">Terms of Service</a>
             <a href="disclaimer.html">Disclaimer</a>
             <a href="resume-maker.html">Resume Maker</a>
-            <a href="index.html#contact-me">Contact Us</a>
+            <a href="contact.html">Contact Us</a>
         </div>
         <p class="copyright">&copy; 2026 Pavan Digital Service. All rights reserved.</p>
     </footer>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline Mode | Pavan Digital Service</title>
+    <meta name="description" content="आप अभी ऑफ़लाइन हैं। Pavan Digital Service के कैश्ड Exam Tools, Typing Test, Document Checklist और Resume Maker ऑफ़लाइन भी उपयोग करें।">
+    <meta name="theme-color" content="#1d4ed8">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Pavan Tools">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" href="pds-logo.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .offline-shell {
+            max-width: 720px;
+            margin: 110px auto 64px;
+            padding: 32px 24px;
+            background: var(--bg-section-light, #ffffff);
+            border: 1px solid var(--border-color, #e2e8f0);
+            border-radius: 16px;
+            text-align: center;
+        }
+        .offline-shell h1 {
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            margin: 0 0 12px 0;
+            color: var(--heading-color, #0f172a);
+        }
+        .offline-shell p {
+            color: var(--text-light, #475569);
+            line-height: 1.7;
+            margin: 0 0 24px 0;
+        }
+        .offline-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+        .offline-link {
+            display: block;
+            padding: 13px 16px;
+            border-radius: 10px;
+            border: 1px solid var(--border-color, #cbd5e1);
+            text-decoration: none;
+            color: var(--heading-color, #0f172a);
+            font-weight: 600;
+            background: var(--bg-body, #f8fafc);
+        }
+        .offline-retry {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 10px;
+            background: #1d4ed8;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 0.95rem;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo"><a href="index.html"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="nav-brand-logo" width="36" height="36"><span>Pavan Digital Service</span></a></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="exam-tools.html">Exam Tools</a>
+            <a href="typing-calculator.html">Typing &amp; CGPA</a>
+            <a href="document-checklist.html">Checklist</a>
+            <a href="resume-maker.html">Resume Maker</a>
+        </div>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+        </button>
+    </nav>
+
+    <main class="offline-shell">
+        <h1>इंटरनेट कनेक्शन उपलब्ध नहीं है (Offline Mode)</h1>
+        <p>आप अभी ऑफ़लाइन हैं, लेकिन नीचे दिए गए Pavan Digital Service के प्रमुख टूल्स बिना इंटरनेट के भी सीधे आपके फोन में खुल सकते हैं:</p>
+        <div class="offline-links">
+            <a href="exam-tools.html" class="offline-link">Exam Photo / Age / PDF Tools</a>
+            <a href="typing-calculator.html" class="offline-link">Typing Speed &amp; CGPA Calculator</a>
+            <a href="document-checklist.html" class="offline-link">Form Document Checklist</a>
+            <a href="passport-sheet.html" class="offline-link">Passport Photo Sheet (A4 / 4&times;6)</a>
+            <a href="pdf-tools.html" class="offline-link">PDF Merge &amp; Compress (200KB)</a>
+            <a href="application-maker.html" class="offline-link">Hindi / English Application Maker</a>
+            <a href="exam-calendar.html" class="offline-link">Exam &amp; Scholarship Calendar</a>
+            <a href="resume-maker.html" class="offline-link">A4 Resume / CV Maker</a>
+        </div>
+        <button type="button" class="offline-retry" onclick="window.location.reload()">पुनः प्रयास करें (Retry)</button>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>

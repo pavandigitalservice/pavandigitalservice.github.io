@@ -4,9 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Games Arcade - Play Ludo Online, Trivia &amp; Runner | Pavan Digital Service</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="icon" type="image/png" href="logo.png">
-    <link rel="apple-touch-icon" href="logo.png">
+    <link rel="icon" type="image/png" href="pds-logo.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <!-- PWA Support & Mobile Home Screen Meta Tags -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#1d4ed8">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Pavan Tools">
     
     <!-- SEO Meta Tags -->
     <meta name="description" content="Play exciting online HTML5 mini-games: Ludo Online (लूडो), Quiz Rush Trivia, and Neon Cyber Runner. Developed by Pavan Shilpi - Pavan Digital Service.">
@@ -16,7 +22,41 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Games Arcade - Ludo Online &amp; Mini Games">
     <meta property="og:description" content="Play free online browser games: Ludo Online, Quiz Rush, and Cyber Runner!">
-    <meta property="og:image" content="arrow-maze-icon.jpeg">
+    <meta property="og:image" content="https://pavandigitalservice.github.io/arrow-maze-icon.jpeg">
+
+    <!-- FAQPage Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "क्या Ludo Online और बाकी गेम्स खेलने के लिए कोई ऐप डाउनलोड करना पड़ेगा?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "नहीं, Pavan Digital Games Arcade के तीनों HTML5 गेम्स (Ludo Online, Quiz Rush और Neon Dash) सीधे आपके मोबाइल या कंप्यूटर के ब्राउज़र में बिना डाउनलोड और बिना लॉगिन के चलते हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या Ludo Online में 2 दोस्त एक ही मोबाइल पर खेल सकते हैं?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ, Ludo Online में '1 Player (vs Computer)' और '2 Players (Pass & Play)' दोनों मोड उपलब्ध हैं, साथ ही आप Quick (2 Tokens) या Classic (4 Tokens) चुन सकते हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quiz Rush में किस तरह के सवाल पूछे जाते हैं?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quiz Rush में भारतीय संविधान, विज्ञान, इतिहास, भूगोल, कंप्यूटर, UPI/अर्थव्यवस्था, खेलकूद और ISRO से जुड़े सामान्य ज्ञान के 10 तेज़ सवाल होते हैं।"
+          }
+        }
+      ]
+    }
+    </script>
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -604,7 +644,75 @@
             margin: 0 auto 15px;
             display: block;
         }
+
+        /* Editorial Game Rules & FAQ Section */
+        .arcade-guide-section {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 56px 20px 64px;
+        }
+        .arcade-guide-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 18px;
+            padding: 30px;
+            margin-bottom: 24px;
+        }
+        .arcade-guide-card h2 {
+            font-size: 1.45rem;
+            color: var(--heading-color);
+            margin: 0 0 12px 0;
+        }
+        .arcade-guide-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.8;
+            margin: 0 0 14px 0;
+        }
+        .arcade-rules-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+            margin-top: 18px;
+        }
+        .arcade-rule-box {
+            background: var(--bg-body);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 18px;
+        }
+        .arcade-rule-box h3 {
+            font-size: 1.02rem;
+            color: var(--heading-color);
+            margin: 0 0 8px 0;
+        }
+        .arcade-rule-box p {
+            font-size: 0.89rem;
+            line-height: 1.68;
+            margin: 0;
+        }
+        .arcade-faq-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+            margin-top: 14px;
+        }
+        @media (max-width: 820px) {
+            .arcade-rules-grid,
+            .arcade-faq-grid {
+                grid-template-columns: 1fr;
+            }
+            .arcade-guide-card {
+                padding: 22px 18px;
+            }
+        }
     </style>
+    <link rel="canonical" href="https://pavandigitalservice.github.io/game.html">
+    <meta property="og:url" content="https://pavandigitalservice.github.io/game.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Games Arcade - Play Ludo Online, Trivia &amp; Runner | Pavan Digital Service">
+    <meta name="twitter:description" content="Play exciting online HTML5 mini-games: Ludo Online (लूडो), Quiz Rush Trivia, and Neon Cyber Runner. Developed by Pavan Shilpi - Pavan Digital Service.">
+    <meta name="twitter:image" content="https://pavandigitalservice.github.io/arrow-maze-icon.jpeg">
 </head>
 <body>
     <!-- Loading Spinner -->
@@ -613,16 +721,27 @@
     </div>
 
     <nav>
-        <div class="logo"><a href="index.html">pavan digital service</a></div>
+        <div class="logo"><a href="index.html"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="nav-brand-logo" width="36" height="36"><span>Pavan Digital Service</span></a></div>
         <div class="nav-links">
-            <a href="index.html#my-apps">Apps</a>
-            <a href="index.html#about-me">About</a>
+            <a href="index.html">Home</a>
+            <div class="nav-dropdown">
+                <button type="button" class="nav-drop-btn" aria-expanded="false">Tools <i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+                <div class="nav-dropdown-menu">
+                    <a href="exam-tools.html"><i class="fas fa-image"></i> Exam Photo / Age / PDF</a>
+                    <a href="pdf-tools.html"><i class="fas fa-file-zipper"></i> PDF Merge &amp; Compress (200KB)</a>
+                    <a href="passport-sheet.html"><i class="fas fa-id-badge"></i> Passport Photo Sheet (A4 / 4&times;6)</a>
+                    <a href="application-maker.html"><i class="fas fa-file-signature"></i> Application &amp; Affidavit Maker</a>
+                    <a href="exam-calendar.html"><i class="fas fa-calendar-days"></i> Exam &amp; Scholarship Calendar</a>
+                    <a href="typing-calculator.html"><i class="fas fa-keyboard"></i> Typing Speed &amp; CGPA</a>
+                    <a href="document-checklist.html"><i class="fas fa-clipboard-check"></i> Form Document Checklist</a>
+                    <a href="resume-maker.html"><i class="fas fa-file-lines"></i> A4 Resume / CV Maker</a>
+                    <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Visitor Map</a>
+                </div>
+            </div>
             <a href="blog.html">Blog</a>
-            <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Map</a>
-            <a href="game.html" style="color: #2563eb; font-weight: 700;"><i class="fas fa-gamepad"></i> Games Arcade</a>
-            <a href="resume-maker.html">Resume Maker</a>
-            <a href="exam-tools.html">Exam Tools</a>
-            <a href="index.html#contact-me">Contact</a>
+            <a href="game.html">Games</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
         </div>
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
             <i class="fas fa-moon"></i>
@@ -918,10 +1037,56 @@
         </div>
     </section>
 
+    <!-- Comprehensive Game Rules, Controls & FAQ Guide -->
+    <section class="arcade-guide-section" aria-label="How to Play Games Guide and FAQ">
+        <article class="arcade-guide-card">
+            <h2>तीनों ऑनलाइन ब्राउज़र गेम्स खेलने के नियम और जीतने की रणनीति</h2>
+            <p>
+                <strong>Pavan Digital Games Arcade</strong> को विशेष रूप से इस तरह डिज़ाइन किया गया है कि आप बिना भारी ऐप डाउनलोड किए या फोन की स्टोरेज भरे सीधे वेब ब्राउज़र में तुरंत मनोरंजन और दिमागी कसरत का आनंद ले सकें। यहाँ उपलब्ध तीनों HTML5 गेम्स मोबाइल टच-स्क्रीन और कंप्यूटर कीबोर्ड/माउस दोनों पर स्मूथ चलते हैं और आपका बेस्ट स्कोर आपके ब्राउज़र में सुरक्षित रहता है।
+            </p>
+            <div class="arcade-rules-grid">
+                <div class="arcade-rule-box">
+                    <h3>1. Ludo Online (लूडो नियम)</h3>
+                    <p>गोटी को घर से बाहर निकालने के लिए पासे पर <strong>6</strong> आना ज़रूरी है। 6 आने पर, विरोधी की गोटी काटने पर या गोटी होम पहुँचने पर आपको बोनस रोल मिलता है। स्टार (★) वाले खाने सुरक्षित (Safe Zone) होते हैं जहाँ कोई आपकी गोटी नहीं काट सकता। तेज़ मैच के लिए Quick (2 Tokens) या पूरे मैच के लिए Classic (4 Tokens) चुनें।</p>
+                </div>
+                <div class="arcade-rule-box">
+                    <h3>2. Quiz Rush (GK चैलेंज)</h3>
+                    <p>प्रत्येक प्रश्न का उत्तर देने के लिए <strong>15 सेकंड</strong> का टाइमर चलता है। सही उत्तर पर 10 अंक मिलते हैं और लगातार सही उत्तर (Streak) देने पर बोनस अंक जुड़ते जाते हैं। इसमें संविधान, विज्ञान, कंप्यूटर, ISRO और सामान्य ज्ञान के प्रश्न शामिल हैं जो SSC, MPPSC व स्कूली छात्रों के अभ्यास के लिए उपयोगी हैं।</p>
+                </div>
+                <div class="arcade-rule-box">
+                    <h3>3. Neon Dash (Cyber Runner)</h3>
+                    <p>नीचे आने वाली लाल बाधाओं (Ground Obstacles) से बचने के लिए <strong>Space / Up Arrow</strong> दबाएं या स्क्रीन के ऊपरी हिस्से पर टैप करें। हवा में उड़ने वाली गुलाबी बाधाओं के नीचे से निकलने के लिए <strong>Down Arrow</strong> दबाएं या स्क्रीन के निचले हिस्से पर टैप करके स्लाइड करें। पीले सिक्के इकट्ठा करें और अपनी अधिकतम दूरी का नया रिकॉर्ड बनाएं।</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="arcade-guide-card">
+            <h2>Games Arcade से जुड़े सामान्य प्रश्न (FAQs)</h2>
+            <div class="arcade-faq-grid">
+                <div class="arcade-rule-box">
+                    <h3>क्या ये सभी गेम्स 100% फ्री हैं?</h3>
+                    <p>जी हाँ, Ludo Online, Quiz Rush और Neon Dash पूरी तरह मुफ्त हैं। इन्हें खेलने के लिए किसी रजिस्ट्रेशन, कॉइन खरीदने या साइन-अप की आवश्यकता नहीं होती।</p>
+                </div>
+                <div class="arcade-rule-box">
+                    <h3>क्या Ludo में आवाज़ (Sound) बंद की जा सकती है?</h3>
+                    <p>हाँ, लूडो बोर्ड के ऊपरी दाएँ कोने में स्पीकर आइकन दिया गया है। उस पर एक क्लिक करके आप पासे और गोटी चलने की आवाज़ को कभी भी Mute या Unmute कर सकते हैं।</p>
+                </div>
+                <div class="arcade-rule-box">
+                    <h3>दोस्तों को अपने स्कोर का चैलेंज कैसे भेजें?</h3>
+                    <p>मैच जीतने या गेम पूरा होने के बाद स्क्रीन पर दिखने वाले हरे <strong>WhatsApp शेयर</strong> बटन पर टैप करें। आपका असली स्कोर और सीधे उसी गेम का लिंक व्हाट्सऐप पर तैयार हो जाएगा।</p>
+                </div>
+                <div class="arcade-rule-box">
+                    <h3>क्या ये गेम्स कम इंटरनेट स्पीड पर भी चलते हैं?</h3>
+                    <p>हाँ, ये हल्के HTML5 Canvas गेम्स हैं। एक बार पेज लोड होने के बाद ये बिना किसी रुकावट के सामान्य 4G या धीमे मोबाइल नेटवर्क पर भी आसानी से चलते हैं।</p>
+                </div>
+            </div>
+        </article>
+    </section>
+
     <footer>
         <div class="footer-content">
-            <h2>Our Service Your Future</h2>
-            <p>Pavan Digital Service - Android App Development & Web Solutions</p>
+            <div class="footer-brand-lockup"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="footer-brand-logo" width="44" height="44" loading="lazy" decoding="async"><h2 style="margin:0;">Our Service Your Future</h2></div>
+            <p>Pavan Digital Service - Android App Development &amp; Web Solutions</p>
         </div>
         
         <div class="social-links">
@@ -932,12 +1097,13 @@
         <hr>
         
         <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
             <a href="privacy-policy.html">Privacy Policy</a>
             <a href="terms-of-service.html">Terms of Service</a>
             <a href="disclaimer.html">Disclaimer</a>
             <a href="resume-maker.html">Resume Maker</a>
-            <a href="index.html#my-apps">Apps</a>
-            <a href="index.html#contact-me">Contact</a>
+            <a href="exam-tools.html">Exam Tools</a>
         </div>
 
         <p class="copyright">&copy; 2026 Pavan Digital Service. All rights reserved.</p>

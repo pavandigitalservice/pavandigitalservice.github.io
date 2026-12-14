@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#1d4ed8"/>
-  <path d="M20 48V16h14.5c7.8 0 13 4.3 13 10.9 0 6.7-5.2 11-13 11H27.5V48H20zm7.5-16.4h6.4c3.8 0 6-1.8 6-4.7 0-2.9-2.2-4.6-6-4.6h-6.4v9.3z" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="pdsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#pdsGrad)"/>
+  <path d="M13 48V16h15l7 7v8l-7 7h-7v-7h5.2l2.3-2.3v-3.4L26.2 23H20v25h-7z" fill="#ffffff"/>
+  <path d="M32 16h12l8 8v16l-8 8H30v-10l7-7v10h4.5l3.5-3.5v-11L41.5 23H35l-3-7z" fill="#ffffff"/>
+  <polygon points="52,11 53.8,15.2 58,17 53.8,18.8 52,23 50.2,18.8 46,17 50.2,15.2" fill="#f59e0b"/>
 </svg>

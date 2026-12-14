@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passport Photo Sheet Maker (A4 &amp; 4x6 Print Sheet – 8, 12, 30 Photos) | Pavan Digital Service</title>
+    <link rel="icon" type="image/png" href="pds-logo.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <!-- PWA Support & Mobile Home Screen Meta Tags -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#1d4ed8">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Pavan Tools">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="1 क्लिक में अपनी 1 फोटो से A4 या 4x6 पेपर पर 6, 8, 12, 24 या 30 पासपोर्ट साइज फोटो (35x45mm) की 300 DPI प्रिंट-रेडी शीट बनाएं — कटिंग बॉर्डर, नाम व Date of Photo पट्टी के साथ (100% फ्री व प्राइवेट)।">
+    <meta name="keywords" content="Passport Photo Sheet Maker, A4 Passport Photo Maker Online, 4x6 8 Passport Photo Sheet, 35x45mm Photo Print Sheet India, MP Online CSC Photo Sheet Tool, Free Passport Size Photo Maker, Pavan Digital Service">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Pavan Digital Service">
+    <meta property="og:title" content="Passport Photo Sheet Maker – A4 &amp; 4x6 Print Sheet (8 / 12 / 30 Photos)">
+    <meta property="og:description" content="बिना Photoshop के सीधे मोबाइल या कंप्यूटर से 300 DPI प्रिंट-रेडी पासपोर्ट फोटो शीट बनाएं और तुरंत डाउनलोड या प्रिंट करें।">
+    <meta property="og:image" content="https://pavandigitalservice.github.io/pds-logo.png">
+
+    <!-- Structured Data (WebApplication + FAQPage) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Passport Photo Sheet Maker (A4 & 4x6)",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any (Web Browser)",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "Pavan Digital Service"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "भारत में स्टैंडर्ड पासपोर्ट साइज फोटो का सही माप क्या होता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "भारत में अधिकांश सरकारी फॉर्म, पैन कार्ड, बैंक और कॉलेज के लिए 35 × 45 mm (3.5 × 4.5 cm) मानक पासपोर्ट साइज होता है। वहीं भारतीय पासपोर्ट/वीज़ा के लिए 51 × 51 mm (2 × 2 इंच) का उपयोग किया जाता है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "4x6 फोटो पेपर और A4 शीट पर अधिकतम कितनी पासपोर्ट फोटो बन सकती हैं?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "4×6 इंच (102×152 mm) पेपर पर 35×45 mm की अधिकतम 8 पासपोर्ट फोटो (4×2 ग्रिड) और A4 (210×297 mm) पेपर पर सुरक्षित प्रिंट मार्जिन के साथ 6, 8, 12, 24 या अधिकतम 30 पासपोर्ट फोटो तक एक साथ प्रिंट कर सकते हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या इस टूल में अपलोड की गई मेरी फोटो किसी सर्वर पर सेव होती है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "बिल्कुल नहीं। आपकी फोटो 100% आपके मोबाइल या कंप्यूटर के ब्राउज़र (HTML5 Canvas) में ही प्रोसेस होती है और कहीं भी अपलोड नहीं होती।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "प्रिंटर से बिल्कुल सटीक 35x45mm साइज में शीट कैसे प्रिंट करें?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "प्रिंट करते समय प्रिंटर सेटिंग में पेपर साइज (A4 या 4x6) सही चुनें, Scale को '100% / Actual Size' रखें (Fit to Page से बचें) और Glossy Photo Paper (180–240 GSM) मोड चुनें।"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google AdSense Safe Manager & Script -->
+    <script src="ads-manager.js"></script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9947170873414654" crossorigin="anonymous"></script>
+
+    <style>
+        :root {
+            --ps-bg: #f8fafc;
+            --ps-surface: #ffffff;
+            --ps-surface-muted: #f1f5f9;
+            --ps-border: #e2e8f0;
+            --ps-border-strong: #cbd5e1;
+            --ps-text: #0f172a;
+            --ps-text-muted: #475569;
+            --ps-accent: #1d4ed8;
+            --ps-accent-hover: #1e40af;
+            --ps-accent-soft: #eff6ff;
+            --ps-success: #15803d;
+            --ps-stage-bg: #e2e8f0;
+        }
+
+        body.dark-mode {
+            --ps-bg: #0b1120;
+            --ps-surface: #131c31;
+            --ps-surface-muted: #0f172a;
+            --ps-border: #1e293b;
+            --ps-border-strong: #334155;
+            --ps-text: #f1f5f9;
+            --ps-text-muted: #94a3b8;
+            --ps-accent: #3b82f6;
+            --ps-accent-hover: #2563eb;
+            --ps-accent-soft: rgba(59, 130, 246, 0.14);
+            --ps-success: #22c55e;
+            --ps-stage-bg: #070b14;
+        }
+
+        .ps-body {
+            font-family: 'DM Sans', 'Poppins', sans-serif;
+            background: var(--ps-bg);
+            color: var(--ps-text);
+        }
+
+        nav .nav-links a {
+            white-space: nowrap;
+        }
+
+        .ps-mono {
+            font-family: 'JetBrains Mono', monospace;
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Header */
+        .ps-header {
+            background: var(--ps-surface);
+            border-bottom: 1px solid var(--ps-border);
+            padding: 96px 5% 24px;
+        }
+
+        .ps-header-inner {
+            max-width: 1240px;
+            margin: 0 auto;
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .ps-meta-line {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.84rem;
+            font-weight: 600;
+            color: var(--ps-accent);
+            margin-bottom: 8px;
+        }
+
+        .ps-header h1 {
+            font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+            font-size: clamp(1.65rem, 2.8vw, 2.3rem);
+            font-weight: 800;
+            color: var(--ps-text);
+            margin: 0 0 10px 0;
+            line-height: 1.22;
+            text-wrap: balance;
+        }
+
+        .ps-header-desc {
+            max-width: 740px;
+            color: var(--ps-text-muted);
+            font-size: 0.96rem;
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        /* Main Studio */
+        .ps-main {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 28px 5% 64px;
+        }
+
+        .ps-workspace {
+            display: grid;
+            grid-template-columns: 400px minmax(0, 1fr);
+            gap: 24px;
+            align-items: start;
+        }
+
+        .ps-panel {
+            background: var(--ps-surface);
+            border: 1px solid var(--ps-border);
+            border-radius: 14px;
+            padding: 22px;
+        }
+
+        /* Upload Dropzone */
+        .ps-dropzone {
+            border: 2px dashed var(--ps-border-strong);
+            border-radius: 12px;
+            padding: 22px 16px;
+            text-align: center;
+            cursor: pointer;
+            background: var(--ps-surface-muted);
+            transition: border-color 0.18s ease, background-color 0.18s ease;
+            margin-bottom: 18px;
+        }
+
+        .ps-dropzone:hover,
+        .ps-dropzone.dragover {
+            border-color: var(--ps-accent);
+            background: var(--ps-accent-soft);
+        }
+
+        .ps-dropzone-icon {
+            font-size: 1.75rem;
+            color: var(--ps-accent);
+            margin-bottom: 8px;
+        }
+
+        .ps-dropzone-title {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--ps-text);
+            margin-bottom: 4px;
+        }
+
+        .ps-dropzone-sub {
+            font-size: 0.8rem;
+            color: var(--ps-text-muted);
+        }
+
+        .ps-section-title {
+            font-size: 0.86rem;
+            font-weight: 700;
+            color: var(--ps-text);
+            margin: 18px 0 10px;
+            padding-top: 14px;
+            border-top: 1px solid var(--ps-border);
+        }
+
+        .ps-section-title.first {
+            margin-top: 0;
+            padding-top: 0;
+            border-top: none;
+        }
+
+        /* Segmented Quick Sheet Buttons */
+        .ps-quick-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+
+        .ps-preset-btn {
+            text-align: left;
+            padding: 10px 12px;
+            min-height: 48px;
+            border-radius: 9px;
+            border: 1px solid var(--ps-border-strong);
+            background: var(--ps-surface);
+            color: var(--ps-text);
+            font-family: inherit;
+            cursor: pointer;
+            transition: border-color 0.16s ease, background-color 0.16s ease;
+        }
+
+        .ps-preset-btn:hover {
+            background: var(--ps-surface-muted);
+        }
+
+        .ps-preset-btn.active {
+            border-color: var(--ps-accent);
+            background: var(--ps-accent-soft);
+        }
+
+        .ps-preset-btn strong {
+            display: block;
+            font-size: 0.86rem;
+            color: var(--ps-text);
+        }
+
+        .ps-preset-btn.active strong {
+            color: var(--ps-accent);
+        }
+
+        .ps-preset-btn span {
+            display: block;
+            font-size: 0.76rem;
+            color: var(--ps-text-muted);
+            margin-top: 2px;
+        }
+
+        /* Form Fields */
+        .ps-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .ps-field {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            margin-bottom: 10px;
+        }
+
+        .ps-field label {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--ps-text-muted);
+        }
+
+        .ps-select,
+        .ps-input {
+            width: 100%;
+            min-height: 40px;
+            padding: 8px 11px;
+            border-radius: 8px;
+            border: 1px solid var(--ps-border-strong);
+            background: var(--ps-surface-muted);
+            color: var(--ps-text);
+            font-family: inherit;
+            font-size: 0.88rem;
+            box-sizing: border-box;
+        }
+
+        .ps-select:focus,
+        .ps-input:focus {
+            outline: 2px solid var(--ps-accent);
+            outline-offset: 1px;
+            background: var(--ps-surface);
+        }
+
+        .ps-range {
+            width: 100%;
+            accent-color: var(--ps-accent);
+            cursor: pointer;
+            margin: 2px 0;
+        }
+
+        .ps-check-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.86rem;
+            font-weight: 600;
+            color: var(--ps-text);
+            cursor: pointer;
+            margin: 10px 0;
+            min-height: 32px;
+        }
+
+        .ps-check-row input {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--ps-accent);
+            cursor: pointer;
+        }
+
+        .ps-dop-fields {
+            display: none;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 6px;
+            margin-bottom: 8px;
+        }
+
+        .ps-dop-fields.show {
+            display: grid;
+        }
+
+        /* Buttons */
+        .ps-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 10px 16px;
+            min-height: 42px;
+            border-radius: 9px;
+            font-family: inherit;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            white-space: nowrap;
+            flex-shrink: 0;
+            border: 1px solid var(--ps-border-strong);
+            background: var(--ps-surface);
+            color: var(--ps-text);
+            transition: background-color 0.16s ease, border-color 0.16s ease;
+        }
+
+        .ps-btn:hover:not(:disabled) {
+            background: var(--ps-surface-muted);
+        }
+
+        .ps-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .ps-btn-primary {
+            background: var(--ps-accent);
+            border-color: var(--ps-accent);
+            color: #ffffff;
+        }
+
+        .ps-btn-primary:hover:not(:disabled) {
+            background: var(--ps-accent-hover);
+            border-color: var(--ps-accent-hover);
+            color: #ffffff;
+        }
+
+        .ps-btn-success {
+            background: #15803d;
+            border-color: #15803d;
+            color: #ffffff;
+        }
+
+        .ps-btn-success:hover:not(:disabled) {
+            background: #166534;
+            border-color: #166534;
+            color: #ffffff;
+        }
+
+        /* Preview Column */
+        .ps-preview-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--ps-border);
+            margin-bottom: 16px;
+        }
+
+        .ps-preview-head h2 {
+            font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+            font-size: 1.18rem;
+            font-weight: 800;
+            margin: 0;
+            color: var(--ps-text);
+        }
+
+        .ps-specs-strip {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+            margin-bottom: 16px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--ps-border);
+        }
+
+        .ps-spec-label {
+            font-size: 0.76rem;
+            color: var(--ps-text-muted);
+            margin-bottom: 2px;
+        }
+
+        .ps-spec-val {
+            font-family: 'JetBrains Mono', monospace;
+            font-variant-numeric: tabular-nums;
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: var(--ps-text);
+        }
+
+        .ps-stage {
+            background: var(--ps-stage-bg);
+            border: 1px solid var(--ps-border);
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 440px;
+            overflow: auto;
+        }
+
+        #ps-preview-canvas {
+            max-width: 100%;
+            max-height: 600px;
+            width: auto;
+            height: auto;
+            background: #ffffff;
+            box-shadow: 0 12px 32px rgba(15, 23, 42, 0.22);
+            display: block;
+        }
+
+        .ps-export-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 18px;
+        }
+
+        .ps-status-note {
+            margin-top: 12px;
+            font-size: 0.86rem;
+            font-weight: 600;
+            color: var(--ps-text-muted);
+            min-height: 1.3em;
+        }
+
+        .ps-status-note.ready {
+            color: var(--ps-success);
+        }
+
+        /* Cross Link & Guide */
+        .ps-cross-bar {
+            margin-top: 28px;
+            background: var(--ps-surface);
+            border: 1px solid var(--ps-border);
+            border-radius: 14px;
+            padding: 22px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .ps-cross-bar h3 {
+            margin: 0 0 4px 0;
+            font-size: 1.04rem;
+            font-weight: 700;
+            color: var(--ps-text);
+        }
+
+        .ps-cross-bar p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: var(--ps-text-muted);
+        }
+
+        .ps-guide-section {
+            margin-top: 28px;
+            background: var(--ps-surface);
+            border: 1px solid var(--ps-border);
+            border-radius: 14px;
+            padding: 28px;
+        }
+
+        .ps-guide-section h2 {
+            font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+            font-size: clamp(1.25rem, 2vw, 1.5rem);
+            font-weight: 800;
+            margin: 0 0 18px 0;
+            color: var(--ps-text);
+            text-wrap: balance;
+        }
+
+        .ps-guide-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 24px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--ps-border);
+        }
+
+        .ps-guide-col h3 {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--ps-text);
+            margin: 0 0 8px 0;
+        }
+
+        .ps-guide-col p {
+            font-size: 0.91rem;
+            line-height: 1.7;
+            color: var(--ps-text-muted);
+            margin: 0;
+        }
+
+        .ps-faq-grid {
+            margin-top: 24px;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px 28px;
+        }
+
+        .ps-faq-item h3 {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--ps-text);
+            margin: 0 0 6px 0;
+        }
+
+        .ps-faq-item p {
+            font-size: 0.9rem;
+            line-height: 1.65;
+            color: var(--ps-text-muted);
+            margin: 0;
+        }
+
+        /* Hidden print container (populated right before print) */
+        #ps-print-img {
+            display: none;
+        }
+
+        @media (max-width: 1020px) {
+            .ps-workspace {
+                grid-template-columns: 1fr;
+            }
+            .ps-specs-strip {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .ps-guide-grid,
+            .ps-faq-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .ps-header {
+                padding: 86px 4% 20px;
+            }
+            .ps-main {
+                padding: 20px 4% 48px;
+            }
+            .ps-panel {
+                padding: 16px;
+            }
+            .ps-quick-grid,
+            .ps-grid-2,
+            .ps-dop-fields.show {
+                grid-template-columns: 1fr;
+            }
+            .ps-export-bar .ps-btn {
+                flex: 1;
+            }
+        }
+
+        /* Exact Print-Only Sheet Styling */
+        @media print {
+            @page {
+                margin: 0;
+            }
+            body * {
+                visibility: hidden !important;
+            }
+            #ps-print-img,
+            #ps-print-img * {
+                visibility: visible !important;
+            }
+            #ps-print-img {
+                display: block !important;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100% !important;
+                height: auto !important;
+                max-height: 100% !important;
+                object-fit: contain !important;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+        }
+    </style>
+    <link rel="canonical" href="https://pavandigitalservice.github.io/passport-sheet.html">
+    <meta property="og:url" content="https://pavandigitalservice.github.io/passport-sheet.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Passport Photo Sheet Maker (A4 &amp; 4x6 Print Sheet – 8, 12, 30 Photos) | Pavan Digital Service">
+    <meta name="twitter:description" content="1 क्लिक में अपनी 1 फोटो से A4 या 4x6 पेपर पर 6, 8, 12, 24 या 30 पासपोर्ट साइज फोटो (35x45mm) की 300 DPI प्रिंट-रेडी शीट बनाएं — कटिंग बॉर्डर, नाम व Date of Photo पट्टी के साथ (100% फ्री व प्राइवेट)।">
+    <meta name="twitter:image" content="https://pavandigitalservice.github.io/pds-logo.png">
+</head>
+<body class="ps-body">
+    <div id="loader-wrapper"><div class="loader"></div></div>
+
+    <nav>
+        <div class="logo"><a href="index.html"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="nav-brand-logo" width="36" height="36"><span>Pavan Digital Service</span></a></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <div class="nav-dropdown">
+                <button type="button" class="nav-drop-btn" aria-expanded="false">Tools <i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+                <div class="nav-dropdown-menu">
+                    <a href="exam-tools.html"><i class="fas fa-image"></i> Exam Photo / Age / PDF</a>
+                    <a href="pdf-tools.html"><i class="fas fa-file-zipper"></i> PDF Merge &amp; Compress (200KB)</a>
+                    <a href="passport-sheet.html"><i class="fas fa-id-badge"></i> Passport Photo Sheet (A4 / 4&times;6)</a>
+                    <a href="application-maker.html"><i class="fas fa-file-signature"></i> Application &amp; Affidavit Maker</a>
+                    <a href="exam-calendar.html"><i class="fas fa-calendar-days"></i> Exam &amp; Scholarship Calendar</a>
+                    <a href="typing-calculator.html"><i class="fas fa-keyboard"></i> Typing Speed &amp; CGPA</a>
+                    <a href="document-checklist.html"><i class="fas fa-clipboard-check"></i> Form Document Checklist</a>
+                    <a href="resume-maker.html"><i class="fas fa-file-lines"></i> A4 Resume / CV Maker</a>
+                    <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Visitor Map</a>
+                </div>
+            </div>
+            <a href="blog.html">Blog</a>
+            <a href="game.html">Games</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+        </button>
+    </nav>
+
+    <header class="ps-header">
+        <div class="ps-header-inner">
+            <div>
+                <div class="ps-meta-line">
+                    <span>300 DPI Print Studio</span>
+                    <span aria-hidden="true">&middot;</span>
+                    <span>A4 &amp; 4&times;6 Photo Paper</span>
+                    <span aria-hidden="true">&middot;</span>
+                    <span>100% Browser Private</span>
+                </div>
+                <h1>Passport Photo Sheet Maker (A4 &amp; 4&times;6)</h1>
+                <p class="ps-header-desc">
+                    अपनी 1 फोटो अपलोड करें और बिना Photoshop के 1 क्लिक में <strong>4&times;6 पेपर पर 8 फोटो</strong> या <strong>A4 पेपर पर 8, 12, 24 या 30 पासपोर्ट फोटो</strong> की 300 DPI प्रिंट-रेडी शीट बनाएं — कटिंग बॉर्डर और Name / Date of Photo पट्टी के साथ।
+                </p>
+            </div>
+            <div>
+                <a id="ps-share-wa" href="https://wa.me/?text=Free%20Passport%20Photo%20Sheet%20Maker%20(A4%20%26%204x6)%20-%20https%3A%2F%2Fpavandigitalservice.github.io%2Fpassport-sheet.html" target="_blank" rel="noopener noreferrer" class="ps-btn ps-btn-success">
+                    <i class="fab fa-whatsapp"></i> दोस्तों को शेयर करें
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="ps-main">
+        <div class="ps-workspace">
+            <!-- Left Controls Column -->
+            <section class="ps-panel" aria-label="Photo Sheet Controls">
+                <div id="ps-dropzone" class="ps-dropzone" tabindex="0" role="button" aria-label="Upload passport photo">
+                    <div class="ps-dropzone-icon"><i class="fas fa-camera-retro"></i></div>
+                    <div class="ps-dropzone-title" id="ps-drop-title">1 पासपोर्ट फोटो अपलोड करें (Click या Drop)</div>
+                    <div class="ps-dropzone-sub">JPG, PNG या WebP &middot; फोटो आपके डिवाइस पर ही प्रोसेस होती है</div>
+                    <input type="file" id="ps-file-input" accept="image/*" hidden>
+                </div>
+
+                <div class="ps-section-title first">1. त्वरित प्रिंट प्रीसेट (Quick Sheet Presets)</div>
+                <div class="ps-quick-grid" id="ps-presets">
+                    <button type="button" class="ps-preset-btn active" data-preset="4x6-8">
+                        <strong>4&times;6 पेपर &middot; 8 फोटो</strong>
+                        <span>35&times;45 mm &middot; फोटो लैब मानक</span>
+                    </button>
+                    <button type="button" class="ps-preset-btn" data-preset="a4-12">
+                        <strong>A4 पेपर &middot; 12 फोटो</strong>
+                        <span>35&times;45 mm &middot; 2 पंक्तियाँ</span>
+                    </button>
+                    <button type="button" class="ps-preset-btn" data-preset="a4-8">
+                        <strong>A4 पेपर &middot; 8 फोटो</strong>
+                        <span>35&times;45 mm &middot; कम कागज़ खपत</span>
+                    </button>
+                    <button type="button" class="ps-preset-btn" data-preset="a4-30">
+                        <strong>A4 फुल शीट &middot; 30 फोटो</strong>
+                        <span>35&times;45 mm &middot; CSC / दुकान पैक</span>
+                    </button>
+                </div>
+
+                <div class="ps-section-title">2. पेपर व फोटो साइज (Paper &amp; Photo Size)</div>
+                <div class="ps-grid-2">
+                    <div class="ps-field">
+                        <label for="ps-paper">पेपर साइज (Paper)</label>
+                        <select id="ps-paper" class="ps-select">
+                            <option value="4x6-landscape" selected>4&times;6 inch (Landscape)</option>
+                            <option value="4x6-portrait">4&times;6 inch (Portrait)</option>
+                            <option value="a4-portrait">A4 Paper (Portrait)</option>
+                            <option value="a4-landscape">A4 Paper (Landscape)</option>
+                        </select>
+                    </div>
+                    <div class="ps-field">
+                        <label for="ps-photo-size">फोटो माप (Photo Size)</label>
+                        <select id="ps-photo-size" class="ps-select">
+                            <option value="35x45" selected>Indian Passport (35&times;45 mm)</option>
+                            <option value="51x51">Visa / Square (51&times;51 mm)</option>
+                            <option value="30x40">ID / License (30&times;40 mm)</option>
+                            <option value="25x30">Stamp Size (25&times;30 mm)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="ps-grid-2">
+                    <div class="ps-field">
+                        <label for="ps-copies">फोटो संख्या (Copies) <span class="ps-mono" id="ps-copies-val">8</span></label>
+                        <input type="range" id="ps-copies" class="ps-range" min="1" max="8" value="8">
+                    </div>
+                    <div class="ps-field">
+                        <label for="ps-gap">फोटो अंतराल (Gap) <span class="ps-mono" id="ps-gap-val">3 mm</span></label>
+                        <input type="range" id="ps-gap" class="ps-range" min="1" max="8" step="0.5" value="3">
+                    </div>
+                </div>
+
+                <div class="ps-section-title">3. फेस फ्रेमिंग व ब्राइटनेस (Framing &amp; Lighting)</div>
+                <div class="ps-field">
+                    <label for="ps-zoom">ज़ूम (Zoom) <span class="ps-mono" id="ps-zoom-val">100%</span></label>
+                    <input type="range" id="ps-zoom" class="ps-range" min="100" max="220" value="100">
+                </div>
+                <div class="ps-grid-2">
+                    <div class="ps-field">
+                        <label for="ps-pan-x">बाएँ / दाएँ (X) <span class="ps-mono" id="ps-pan-x-val">0%</span></label>
+                        <input type="range" id="ps-pan-x" class="ps-range" min="-50" max="50" value="0">
+                    </div>
+                    <div class="ps-field">
+                        <label for="ps-pan-y">ऊपर / नीचे (Y) <span class="ps-mono" id="ps-pan-y-val">0%</span></label>
+                        <input type="range" id="ps-pan-y" class="ps-range" min="-50" max="50" value="0">
+                    </div>
+                </div>
+                <div class="ps-grid-2">
+                    <div class="ps-field">
+                        <label for="ps-brightness">ब्राइटनेस <span class="ps-mono" id="ps-brightness-val">100%</span></label>
+                        <input type="range" id="ps-brightness" class="ps-range" min="75" max="135" value="100">
+                    </div>
+                    <div class="ps-field">
+                        <label for="ps-contrast">कॉन्ट्रास्ट <span class="ps-mono" id="ps-contrast-val">100%</span></label>
+                        <input type="range" id="ps-contrast" class="ps-range" min="75" max="135" value="100">
+                    </div>
+                </div>
+
+                <div class="ps-section-title">4. कटिंग बॉर्डर व नाम पट्टी (Border &amp; Name/DOP)</div>
+                <div class="ps-grid-2">
+                    <div class="ps-field">
+                        <label for="ps-border">बॉर्डर मोटाई (Border)</label>
+                        <select id="ps-border" class="ps-select">
+                            <option value="0">No Border (बिना बॉर्डर)</option>
+                            <option value="1" selected>Thin Black (1 px)</option>
+                            <option value="2">Medium Black (2 px)</option>
+                            <option value="3">Bold Black (3 px)</option>
+                        </select>
+                    </div>
+                    <div class="ps-field">
+                        <label for="ps-border-color">बॉर्डर रंग (Color)</label>
+                        <select id="ps-border-color" class="ps-select">
+                            <option value="#111827" selected>Dark Black</option>
+                            <option value="#64748b">Cutting Gray</option>
+                            <option value="#1d4ed8">Classic Blue</option>
+                        </select>
+                    </div>
+                </div>
+
+                <label class="ps-check-row">
+                    <input type="checkbox" id="ps-crop-marks" checked>
+                    <span>कैंची से काटने के लिए हल्के कट मार्क्स (Cut Guides) दिखाएं</span>
+                </label>
+
+                <label class="ps-check-row">
+                    <input type="checkbox" id="ps-dop-toggle">
+                    <span>हर फोटो के नीचे नाम व तारीख (Name &amp; Date of Photo) जोड़ें</span>
+                </label>
+
+                <div id="ps-dop-fields" class="ps-dop-fields">
+                    <div class="ps-field" style="margin-bottom: 0;">
+                        <label for="ps-dop-name">नाम (Name)</label>
+                        <input type="text" id="ps-dop-name" class="ps-input" placeholder="e.g. RAHUL SHARMA" maxlength="26">
+                    </div>
+                    <div class="ps-field" style="margin-bottom: 0;">
+                        <label for="ps-dop-date">तारीख (DOP)</label>
+                        <input type="text" id="ps-dop-date" class="ps-input ps-mono" placeholder="DD-MM-YYYY" maxlength="14">
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 10px; margin-top: 14px;">
+                    <button type="button" id="ps-reset-btn" class="ps-btn" style="flex: 1;">
+                        <i class="fas fa-rotate-left"></i> सेटिंग्स रीसेट करें
+                    </button>
+                </div>
+            </section>
+
+            <!-- Right Live Sheet Preview Column -->
+            <section class="ps-panel" aria-label="Live Print Sheet Preview">
+                <div class="ps-preview-head">
+                    <h2>Live 300 DPI Print Sheet Preview</h2>
+                    <button type="button" id="ps-change-photo-btn" class="ps-btn" style="min-height: 36px; padding: 6px 12px; font-size: 0.82rem;">
+                        <i class="fas fa-upload"></i> फोटो बदलें
+                    </button>
+                </div>
+
+                <div class="ps-specs-strip">
+                    <div>
+                        <div class="ps-spec-label">Paper Sheet</div>
+                        <div class="ps-spec-val" id="ps-spec-paper">4&times;6 in</div>
+                    </div>
+                    <div>
+                        <div class="ps-spec-label">Photo Size</div>
+                        <div class="ps-spec-val" id="ps-spec-photo">35&times;45 mm</div>
+                    </div>
+                    <div>
+                        <div class="ps-spec-label">Copies on Sheet</div>
+                        <div class="ps-spec-val" id="ps-spec-copies">8 Photos</div>
+                    </div>
+                    <div>
+                        <div class="ps-spec-label">Output (300 DPI)</div>
+                        <div class="ps-spec-val" id="ps-spec-res">1800&times;1200</div>
+                    </div>
+                </div>
+
+                <div class="ps-stage">
+                    <canvas id="ps-preview-canvas" width="1800" height="1200" aria-label="Passport photo sheet preview canvas"></canvas>
+                </div>
+
+                <div id="ps-status-note" class="ps-status-note">
+                    ऊपर बाईं ओर से अपनी 1 फोटो चुनें — आपकी प्रिंट-रेडी शीट यहाँ तुरंत तैयार हो जाएगी।
+                </div>
+
+                <div class="ps-export-bar">
+                    <button type="button" id="ps-dl-jpg" class="ps-btn ps-btn-primary" style="flex: 1;" disabled>
+                        <i class="fas fa-download"></i> Download 300 DPI JPG
+                    </button>
+                    <button type="button" id="ps-dl-png" class="ps-btn" disabled>
+                        <i class="fas fa-file-image"></i> Download PNG
+                    </button>
+                    <button type="button" id="ps-print-btn" class="ps-btn ps-btn-success" disabled>
+                        <i class="fas fa-print"></i> Direct Print
+                    </button>
+                </div>
+            </section>
+        </div>
+
+        <!-- Cross-Link Bar -->
+        <div class="ps-cross-bar">
+            <div>
+                <h3>ऑनलाइन फॉर्म अपलोड के लिए 20KB–50KB फोटो या डॉक्यूमेंट चेकलिस्ट चाहिए?</h3>
+                <p>SSC/MPPSC ऑनलाइन फॉर्म के लिए सिंगल फोटो KB रिसाइज़ करें या ज़रूरी दस्तावेज़ चेक करें।</p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                <a href="exam-tools.html#resizer" class="ps-btn ps-btn-primary">
+                    <i class="fas fa-compress-arrows-alt"></i> 50KB Photo Resizer &rarr;
+                </a>
+                <a href="document-checklist.html" class="ps-btn">
+                    <i class="fas fa-clipboard-check"></i> Document Checklist
+                </a>
+                <a href="resume-maker.html" class="ps-btn">
+                    <i class="fas fa-file-lines"></i> Resume Maker
+                </a>
+            </div>
+        </div>
+
+        <!-- Rich Original Hindi Guide & FAQs -->
+        <section class="ps-guide-section" aria-label="Passport Photo Sheet Printing Guide">
+            <h2>घर या MP Online / CSC दुकान पर सटीक पासपोर्ट फोटो शीट प्रिंट करने की गाइड</h2>
+            <div class="ps-guide-grid">
+                <div class="ps-guide-col">
+                    <h3>1. 4&times;6 पेपर बनाम A4 शीट — कौन-सा चुनें?</h3>
+                    <p>यदि आपको केवल 6 या 8 पासपोर्ट फोटो चाहिए, तो <strong>4&times;6 इंच (102&times;152 mm)</strong> Glossy Photo Paper सबसे सस्ता और तेज़ विकल्प है। वहीं स्कूल, कॉलेज या MP Online/CSC केंद्र पर ज़्यादा फोटो (12, 24 या 30 कॉपी) एक साथ निकालने के लिए <strong>A4 शीट</strong> चुनें ताकि कागज़ बर्बाद न हो।</p>
+                </div>
+                <div class="ps-guide-col">
+                    <h3>2. 300 DPI प्रिंट क्वालिटी क्यों ज़रूरी है?</h3>
+                    <p>कम रिज़ॉल्यूशन की फोटो प्रिंट करने पर चेहरा धुंधला (Pixelated) आता है। हमारा टूल हर शीट को वास्तविक <strong>300 DPI</strong> (4&times;6 के लिए 1800&times;1200 px और A4 के लिए 2480&times;3508 px) पर तैयार करता है, जिससे Epson, Canon या HP इंकजेट प्रिंटर से स्टूडियो जैसी शार्प फोटो निकलती है।</p>
+                </div>
+                <div class="ps-guide-col">
+                    <h3>3. प्रिंटर सेटिंग्स (सही 35&times;45 mm माप के लिए)</h3>
+                    <p>डाउनलोड की गई JPG शीट को प्रिंट करते समय प्रिंटर डायलॉग में Paper Size वही चुनें जो आपने यहाँ चुना है (A4 या 4&times;6), Paper Type को <strong>Photo Paper Glossy</strong> और Quality को <strong>High</strong> पर रखें, तथा Scale को <strong>100% (Actual Size)</strong> सेट करें।</p>
+                </div>
+            </div>
+
+            <div class="ps-faq-grid">
+                <div class="ps-faq-item">
+                    <h3>क्या मोबाइल से खींची सेल्फी या फोटो से पासपोर्ट शीट बन जाएगी?</h3>
+                    <p>हाँ, बस दिन की रोशनी में किसी सफेद या हल्के रंग की दीवार के सामने सीधी फोटो खींचें और यहाँ अपलोड करें। आप Zoom, X/Y पोजीशन और Brightness स्लाइडर से चेहरा बिल्कुल बीच में सेट कर सकते हैं।</p>
+                </div>
+                <div class="ps-faq-item">
+                    <h3>MP ESB (Vyapam) के लिए फोटो पर नाम और तारीख कैसे लिखें?</h3>
+                    <p>बाईं ओर दिए गए <strong>"हर फोटो के नीचे नाम व तारीख जोड़ें"</strong> विकल्प पर टिक करें, अपना नाम (CAPITAL LETTERS में) और फोटो खींचने की तारीख दर्ज करें — हर पासपोर्ट फोटो पर साफ सफेद पट्टी अपने-आप लग जाएगी।</p>
+                </div>
+                <div class="ps-faq-item">
+                    <h3>क्या कटिंग बॉर्डर और कट मार्क्स से फोटो काटना आसान होता है?</h3>
+                    <p>बिल्कुल! 1px या 2px का पतला काला बॉर्डर और हल्के कटिंग गाइड्स (Cut Marks) लगाने से कैंची या पेपर कटर से सभी फोटो बिल्कुल सीधी और एक समान आकार में कटती हैं।</p>
+                </div>
+                <div class="ps-faq-item">
+                    <h3>क्या यह टूल बिना इंटरनेट (ऑफ़लाइन) भी काम करता है?</h3>
+                    <p>हाँ! Pavan Digital Service अब एक PWA ऐप है — अपने फोन पर <strong>Install App</strong> दबाकर इसे होम स्क्रीन पर जोड़ लें, फिर आप बिना इंटरनेट के भी पासपोर्ट फोटो शीट बना सकेंगे।</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Hidden Image Used Exclusively During window.print() -->
+    <img id="ps-print-img" src="" alt="Printable Passport Photo Sheet">
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand-lockup"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="footer-brand-logo" width="44" height="44" loading="lazy" decoding="async"><h2 style="margin:0;">Our Service Your Future</h2></div>
+            <p>Pavan Digital Service - Free Passport Photo Sheet Maker, Exam Tools &amp; Resume Maker</p>
+        </div>
+        <div class="social-links">
+            <a href="https://play.google.com/store/apps/details?id=com.pavandigitalservice.game.arrow_puzzle&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" title="Arrow Maze on Google Play"><i class="fab fa-google-play"></i></a>
+            <a href="https://play.google.com/store/apps/details?id=com.pavan.quizmaster" target="_blank" rel="noopener noreferrer" title="Quiz Master App"><i class="fas fa-graduation-cap"></i></a>
+            <a href="mailto:psingh718371@gmail.com" title="Email Pavan Digital Service"><i class="fas fa-envelope"></i></a>
+        </div>
+        <hr>
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-of-service.html">Terms of Service</a>
+            <a href="disclaimer.html">Disclaimer</a>
+            <a href="exam-tools.html">Exam Tools</a>
+            <a href="typing-calculator.html">Typing &amp; CGPA</a>
+            <a href="document-checklist.html">Document Checklist</a>
+            <a href="passport-sheet.html">Photo Sheet</a>
+            <a href="resume-maker.html">Resume Maker</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <p class="copyright">&copy; 2026 Pavan Digital Service. All rights reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="passport-sheet.js"></script>
+    <script src="whatsapp-widget.js"></script>
+</body>
+</html>

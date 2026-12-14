@@ -1,0 +1,65 @@
+{
+  "id": "/",
+  "name": "Pavan Digital Service",
+  "short_name": "Pavan Tools",
+  "description": "Free Exam Photo/Signature KB Resizer, Hindi/English Typing Speed Test, CGPA Calculator, Form Document Checklist, A4 Resume Maker & Online Games.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#1d4ed8",
+  "background_color": "#f8fafc",
+  "lang": "hi-IN",
+  "dir": "ltr",
+  "categories": ["utilities", "education", "productivity"],
+  "icons": [
+    {
+      "src": "pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Exam Photo & PDF Tools",
+      "short_name": "Exam Tools",
+      "description": "20KB/50KB Photo Resizer, Age Calculator & Image to PDF",
+      "url": "/exam-tools.html",
+      "icons": [{ "src": "pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Typing Test & CGPA",
+      "short_name": "Typing/CGPA",
+      "description": "Hindi/English WPM Typing Test & CGPA Percentage Calculator",
+      "url": "/typing-calculator.html",
+      "icons": [{ "src": "pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Form Document Checklist",
+      "short_name": "Checklist",
+      "description": "MP Online, CSC, PAN & Govt Exam Document Checklist",
+      "url": "/document-checklist.html",
+      "icons": [{ "src": "pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Free A4 Resume Maker",
+      "short_name": "Resume",
+      "description": "Create and Print Professional A4 Resume PDF",
+      "url": "/resume-maker.html",
+      "icons": [{ "src": "pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

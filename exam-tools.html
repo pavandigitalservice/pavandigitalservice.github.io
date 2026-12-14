@@ -4,9 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Free Exam &amp; Form Tools - Photo Resizer (20KB/50KB), Age Calculator &amp; Image to PDF | Pavan Digital Service</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="icon" type="image/png" href="logo.png">
-    <link rel="apple-touch-icon" href="logo.png">
+    <link rel="icon" type="image/png" href="pds-logo.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <!-- PWA Support & Mobile Home Screen Meta Tags -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#1d4ed8">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Pavan Tools">
 
     <!-- SEO Meta Tags -->
     <meta name="description" content="SSC, MPPSC, Vyapam/ESB aur MP Online forms ke liye free online tools: Photo &amp; Signature KB Resizer (20KB/50KB), Exam Age Calculator aur Image to PDF Converter — 100% browser-based aur safe.">
@@ -17,7 +23,7 @@
     <meta property="og:site_name" content="Pavan Digital Service">
     <meta property="og:title" content="Free Exam &amp; Form Tools - Photo Resizer, Age Calculator &amp; Image to PDF">
     <meta property="og:description" content="Resize exam photo &amp; signature to 20KB/50KB, calculate exact age on cutoff date, and convert marksheet photos to PDF directly in your browser.">
-    <meta property="og:image" content="logo.png">
+    <meta property="og:image" content="https://pavandigitalservice.github.io/pds-logo.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Free Exam &amp; Form Tools - Photo Resizer, Age Calculator &amp; Image to PDF">
     <meta name="twitter:description" content="Resize exam photo &amp; signature to 20KB/50KB, calculate exact age on cutoff date, and convert marksheet photos to PDF directly in your browser.">
@@ -811,6 +817,8 @@
             }
         }
     </style>
+    <link rel="canonical" href="https://pavandigitalservice.github.io/exam-tools.html">
+    <meta property="og:url" content="https://pavandigitalservice.github.io/exam-tools.html">
 </head>
 <body class="et-body">
     <!-- Loading Spinner -->
@@ -819,14 +827,27 @@
     </div>
 
     <nav>
-        <div class="logo"><a href="index.html">pavan digital service</a></div>
+        <div class="logo"><a href="index.html"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="nav-brand-logo" width="36" height="36"><span>Pavan Digital Service</span></a></div>
         <div class="nav-links">
-            <a href="index.html#my-apps">Apps</a>
+            <a href="index.html">Home</a>
+            <div class="nav-dropdown">
+                <button type="button" class="nav-drop-btn" aria-expanded="false">Tools <i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+                <div class="nav-dropdown-menu">
+                    <a href="exam-tools.html"><i class="fas fa-image"></i> Exam Photo / Age / PDF</a>
+                    <a href="pdf-tools.html"><i class="fas fa-file-zipper"></i> PDF Merge &amp; Compress (200KB)</a>
+                    <a href="passport-sheet.html"><i class="fas fa-id-badge"></i> Passport Photo Sheet (A4 / 4&times;6)</a>
+                    <a href="application-maker.html"><i class="fas fa-file-signature"></i> Application &amp; Affidavit Maker</a>
+                    <a href="exam-calendar.html"><i class="fas fa-calendar-days"></i> Exam &amp; Scholarship Calendar</a>
+                    <a href="typing-calculator.html"><i class="fas fa-keyboard"></i> Typing Speed &amp; CGPA</a>
+                    <a href="document-checklist.html"><i class="fas fa-clipboard-check"></i> Form Document Checklist</a>
+                    <a href="resume-maker.html"><i class="fas fa-file-lines"></i> A4 Resume / CV Maker</a>
+                    <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Visitor Map</a>
+                </div>
+            </div>
             <a href="blog.html">Blog</a>
-            <a href="game.html">Game</a>
-            <a href="resume-maker.html">Resume Maker</a>
-            <a href="exam-tools.html" style="color: #2563eb; font-weight: 600;">Exam Tools</a>
-            <a href="index.html#contact-me">Contact</a>
+            <a href="game.html">Games</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
         </div>
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
             <i class="fas fa-moon"></i>
@@ -1220,15 +1241,35 @@
             </div>
         </section>
 
-        <!-- Cross Link to Resume Maker -->
+        <!-- Cross Link to PDF Merge/Compress, Photo Sheet, Typing Speed Test & Resume Maker -->
         <div class="et-cross-bar">
             <div>
-                <h3>क्या आपको जॉब के लिए प्रोफेशनल Resume / CV भी बनाना है?</h3>
-                <p>हमारे फ्री A4 Resume Maker से फोटो के साथ 2 मिनट में बायोडाटा/रिज़्यूमे बनाकर PDF डाउनलोड करें।</p>
+                <h3>PDF Merge / Compress (Under 200KB), Passport Sheet या Typing Test चाहिए?</h3>
+                <p>कई PDF जोड़ें या बड़ी PDF को 200KB से कम करें, A4/4&times;6 पासपोर्ट फोटो शीट बनाएं या Hindi/English टाइपिंग टेस्ट दें।</p>
             </div>
-            <a href="resume-maker.html" class="et-btn et-btn-primary">
-                <i class="fas fa-file-lines"></i> Open Resume / CV Maker &rarr;
-            </a>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                <a href="pdf-tools.html" class="et-btn et-btn-primary">
+                    <i class="fas fa-file-zipper"></i> PDF Merge &amp; Compress (200KB) &rarr;
+                </a>
+                <a href="passport-sheet.html" class="et-btn et-btn-secondary">
+                    <i class="fas fa-id-badge"></i> Passport Photo Sheet
+                </a>
+                <a href="typing-calculator.html#typing" class="et-btn et-btn-secondary">
+                    <i class="fas fa-keyboard"></i> Typing Speed Test
+                </a>
+                <a href="document-checklist.html" class="et-btn et-btn-secondary">
+                    <i class="fas fa-clipboard-check"></i> Document Checklist
+                </a>
+                <a href="application-maker.html" class="et-btn et-btn-secondary">
+                    <i class="fas fa-file-signature"></i> Application Maker
+                </a>
+                <a href="exam-calendar.html" class="et-btn et-btn-secondary">
+                    <i class="fas fa-calendar-days"></i> Exam Calendar
+                </a>
+                <a href="resume-maker.html" class="et-btn et-btn-secondary">
+                    <i class="fas fa-file-lines"></i> Resume Maker
+                </a>
+            </div>
         </div>
 
         <!-- Helpful Hindi/English SEO Guide -->
@@ -1252,7 +1293,7 @@
     <!-- Footer -->
     <footer>
         <div class="footer-content">
-            <h2>Our Service Your Future</h2>
+            <div class="footer-brand-lockup"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="footer-brand-logo" width="44" height="44" loading="lazy" decoding="async"><h2 style="margin:0;">Our Service Your Future</h2></div>
             <p>Pavan Digital Service - Free Exam Tools, Resume Maker &amp; Android Apps</p>
         </div>
         <div class="social-links">
@@ -1262,13 +1303,20 @@
         </div>
         <hr>
         <div class="footer-links">
+            <a href="about.html">About Us</a>
             <a href="privacy-policy.html">Privacy Policy</a>
             <a href="terms-of-service.html">Terms of Service</a>
             <a href="disclaimer.html">Disclaimer</a>
             <a href="resume-maker.html">Resume Maker</a>
             <a href="exam-tools.html">Exam Tools</a>
+            <a href="typing-calculator.html">Typing &amp; CGPA</a>
+            <a href="document-checklist.html">Document Checklist</a>
+            <a href="passport-sheet.html">Photo Sheet</a>
+            <a href="pdf-tools.html">PDF Tools</a>
+            <a href="application-maker.html">Application Maker</a>
+            <a href="exam-calendar.html">Exam Calendar</a>
             <a href="game.html">Games Arcade</a>
-            <a href="index.html#contact-me">Contact Us</a>
+            <a href="contact.html">Contact Us</a>
         </div>
         <p class="copyright">&copy; 2026 Pavan Digital Service. All rights reserved.</p>
     </footer>

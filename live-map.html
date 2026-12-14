@@ -4,9 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Live Earth &amp; Global Users Map - Pavan Digital Service</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="icon" type="image/png" href="logo.png">
-    <link rel="apple-touch-icon" href="logo.png">
+    <link rel="icon" type="image/png" href="pds-logo.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <!-- PWA Support & Mobile Home Screen Meta Tags -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#1d4ed8">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Pavan Tools">
     
     <!-- SEO Meta Tags -->
     <meta name="description" content="Explore real-time active users and visitors connected to Pavan Digital Service on an interactive 3D Earth Globe and World Map.">
@@ -16,7 +22,7 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Live Earth & Connected Users Map - Pavan Digital Service">
     <meta property="og:description" content="See live users connected to Pavan Digital Service across India and the globe in real-time.">
-    <meta property="og:image" content="my%20photo.jpeg">
+    <meta property="og:image" content="https://pavandigitalservice.github.io/my%20photo.jpeg">
 
     <!-- Security Meta Tags -->
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' https: data: blob: https://lh3.googleusercontent.com; connect-src 'self' https://api.web3forms.com https://get.geojs.io https://ipapi.co https://cdn.jsdelivr.net https://*.firebaseio.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com https://*.googleapis.com; frame-src 'self' https://*.firebaseapp.com https://accounts.google.com;">
@@ -25,6 +31,31 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="style.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Live 3D Earth Map कैसे काम करता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "यह इंटरैक्टिव 3D ग्लोब दुनिया भर और भारत के विभिन्न शहरों से Pavan Digital Service वेबसाइट पर आने वाले विज़िटर्स की अनुमानित शहर-स्तरीय उपस्थिति और कम्युनिटी ग्रीटिंग्स दिखाता है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या Live Map पर मेरा सटीक घर का पता या GPS लोकेशन दिखाई जाती है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "बिल्कुल नहीं। यूज़र प्राइवेसी की रक्षा के लिए केवल अनुमानित शहर या देश स्तर की जानकारी ही दिखाई जाती है, कभी भी आपका सटीक घर का पता या व्यक्तिगत पहचान साझा नहीं की जाती।"
+          }
+        }
+      ]
+    }
+    </script>
 
     <style>
         .map-hero {
@@ -548,19 +579,38 @@
             padding: 20px;
         }
     </style>
+    <link rel="canonical" href="https://pavandigitalservice.github.io/live-map.html">
+    <meta property="og:url" content="https://pavandigitalservice.github.io/live-map.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Live Earth &amp; Global Users Map - Pavan Digital Service">
+    <meta name="twitter:description" content="Explore real-time active users and visitors connected to Pavan Digital Service on an interactive 3D Earth Globe and World Map.">
+    <meta name="twitter:image" content="https://pavandigitalservice.github.io/my%20photo.jpeg">
+    <script src="ads-manager.js"></script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9947170873414654" crossorigin="anonymous"></script>
 </head>
 <body>
     <nav>
-        <div class="logo"><a href="index.html">pavan digital service</a></div>
+        <div class="logo"><a href="index.html"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="nav-brand-logo" width="36" height="36"><span>Pavan Digital Service</span></a></div>
         <div class="nav-links">
-            <a href="index.html#my-apps">Apps</a>
-            <a href="index.html#about-me">About</a>
+            <a href="index.html">Home</a>
+            <div class="nav-dropdown">
+                <button type="button" class="nav-drop-btn" aria-expanded="false">Tools <i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+                <div class="nav-dropdown-menu">
+                    <a href="exam-tools.html"><i class="fas fa-image"></i> Exam Photo / Age / PDF</a>
+                    <a href="pdf-tools.html"><i class="fas fa-file-zipper"></i> PDF Merge &amp; Compress (200KB)</a>
+                    <a href="passport-sheet.html"><i class="fas fa-id-badge"></i> Passport Photo Sheet (A4 / 4&times;6)</a>
+                    <a href="application-maker.html"><i class="fas fa-file-signature"></i> Application &amp; Affidavit Maker</a>
+                    <a href="exam-calendar.html"><i class="fas fa-calendar-days"></i> Exam &amp; Scholarship Calendar</a>
+                    <a href="typing-calculator.html"><i class="fas fa-keyboard"></i> Typing Speed &amp; CGPA</a>
+                    <a href="document-checklist.html"><i class="fas fa-clipboard-check"></i> Form Document Checklist</a>
+                    <a href="resume-maker.html"><i class="fas fa-file-lines"></i> A4 Resume / CV Maker</a>
+                    <a href="live-map.html"><i class="fas fa-globe-americas"></i> Live Visitor Map</a>
+                </div>
+            </div>
             <a href="blog.html">Blog</a>
-            <a href="live-map.html" style="color: #2563eb; font-weight: 600;"><i class="fas fa-globe-americas"></i> Live Map</a>
-            <a href="game.html">Game</a>
-            <a href="resume-maker.html">Resume Maker</a>
-            <a href="exam-tools.html">Exam Tools</a>
-            <a href="index.html#contact-me">Contact</a>
+            <a href="game.html">Games</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
         </div>
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
             <i class="fas fa-moon"></i>
@@ -720,7 +770,7 @@
                     <button type="button" class="btn-download btn-trigger-quote" style="background: #10b981; border: none; font-size: 0.82rem; padding: 8px 12px; flex: 1;">
                         <i class="fas fa-calculator"></i> मुफ़्त कोटेशन
                     </button>
-                    <a href="index.html#contact-me" class="btn-download" style="background: #2563eb; font-size: 0.82rem; padding: 8px 12px; flex: 1; text-align: center; text-decoration: none;">
+                    <a href="contact.html" class="btn-download" style="background: #2563eb; font-size: 0.82rem; padding: 8px 12px; flex: 1; text-align: center; text-decoration: none;">
                         <i class="fas fa-envelope"></i> संपर्क करें
                     </a>
                 </div>
@@ -728,10 +778,38 @@
         </aside>
     </main>
 
+    <!-- Live Map Information, Privacy & FAQ Section -->
+    <section aria-label="About Live Earth Map and Privacy" style="max-width: 1240px; margin: 12px auto 56px; padding: 0 5%;">
+        <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 18px; padding: 30px; margin-bottom: 22px;">
+            <h2 style="font-size: 1.45rem; color: var(--heading-color); margin-bottom: 12px;">Live 3D Earth &amp; Global Visitor Map क्या है और कैसे उपयोग करें?</h2>
+            <p style="color: var(--text-light); font-size: 0.96rem; line-height: 1.8; margin-bottom: 14px;">
+                <strong>Pavan Digital Service Live Earth Map</strong> एक इंटरैक्टिव 3D ग्लोब और कम्युनिटी डैशबोर्ड है, जहाँ आप रियल-टाइम में देख सकते हैं कि भारत और दुनिया के किन-किन शहरों से छात्र, डेवलपर और विज़िटर हमारे फ्री Exam Tools, A4 Resume Maker, ब्लॉग्स और गेम्स का उपयोग कर रहे हैं। आप माउस या उंगली से ग्लोब को चारों ओर घुमा (Rotate) सकते हैं, ज़ूम-इन करके अलग-अलग शहरों के सक्रिय मार्कर देख सकते हैं और "ऑटो रोटेट" या "दिन/रात (Day/Night)" व्यू बदल सकते हैं।
+            </p>
+            <p style="color: var(--text-light); font-size: 0.96rem; line-height: 1.8; margin-bottom: 18px;">
+                दाईं ओर मौजूद <strong>लाइव ग्रीटिंग्स वॉल (Community Wall)</strong> के माध्यम से कोई भी विज़िटर अपना शहर चुनकर एक सकारात्मक संदेश या शुभकामनाएं साझा कर सकता है। यह फीचर हमारे डिजिटल कम्युनिटी नेटवर्क को जोड़ने और विभिन्न राज्यों के उपयोगकर्ताओं के बीच संवाद बढ़ाने के लिए बनाया गया है।
+            </p>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; margin-top: 18px;">
+                <div style="background: var(--bg-body); border: 1px solid var(--border-color); border-radius: 12px; padding: 18px;">
+                    <h3 style="font-size: 1rem; color: var(--heading-color); margin-bottom: 8px;">1. प्राइवेसी और सुरक्षा नीति</h3>
+                    <p style="font-size: 0.89rem; color: var(--text-light); line-height: 1.7; margin: 0;">इस मैप पर कभी भी किसी व्यक्ति का सटीक घर का पता, फोन नंबर या लाइव GPS ट्रैक नहीं किया जाता। केवल सामान्य शहर/क्षेत्र का अनुमानित बिंदु दिखाया जाता है ताकि आपकी गोपनीयता 100% सुरक्षित रहे।</p>
+                </div>
+                <div style="background: var(--bg-body); border: 1px solid var(--border-color); border-radius: 12px; padding: 18px;">
+                    <h3 style="font-size: 1rem; color: var(--heading-color); margin-bottom: 8px;">2. अपना पिन व ग्रीटिंग कैसे जोड़ें?</h3>
+                    <p style="font-size: 0.89rem; color: var(--text-light); line-height: 1.7; margin: 0;">ऊपर दिए गए "+ संदेश जोड़ें" या "Drop Pin" बटन पर क्लिक करें, अपना नाम, शहर और एक छोटा संदेश लिखें। कुछ ही सेकंड में आपका संदेश ग्लोब और ग्रीटिंग्स वॉल पर लाइव दिखाई देने लगेगा।</p>
+                </div>
+                <div style="background: var(--bg-body); border: 1px solid var(--border-color); border-radius: 12px; padding: 18px;">
+                    <h3 style="font-size: 1rem; color: var(--heading-color); margin-bottom: 8px;">3. हमारे अन्य उपयोगी फ्री टूल्स</h3>
+                    <p style="font-size: 0.89rem; color: var(--text-light); line-height: 1.7; margin: 0;">यदि आप सरकारी परीक्षा या नौकरी की तैयारी कर रहे हैं, तो हमारे <a href="exam-tools.html" style="color: #2563eb; font-weight: 600;">Exam Photo/Sign Resizer</a>, <a href="resume-maker.html" style="color: #2563eb; font-weight: 600;">Free Resume Maker</a> और <a href="blog.html" style="color: #2563eb; font-weight: 600;">हिंदी गाइड्स</a> का लाभ ज़रूर उठाएं।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <footer>
         <div class="footer-content">
-            <h2>Our Service Your Future</h2>
-            <p>Connecting clients & users worldwide with modern Android apps & digital solutions</p>
+            <div class="footer-brand-lockup"><img src="pds-logo.png" alt="Pavan Digital Service Logo" class="footer-brand-logo" width="44" height="44" loading="lazy" decoding="async"><h2 style="margin:0;">Our Service Your Future</h2></div>
+            <p>Connecting clients &amp; users worldwide with modern Android apps &amp; digital solutions</p>
         </div>
         
         <div class="social-links">
@@ -744,13 +822,13 @@
         
         <div class="footer-links">
             <a href="index.html">Home</a>
-            <a href="index.html#my-apps">Apps</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
             <a href="blog.html">Blog</a>
-            <a href="live-map.html">Live Map</a>
+            <a href="exam-tools.html">Exam Tools</a>
             <a href="privacy-policy.html">Privacy Policy</a>
             <a href="terms-of-service.html">Terms of Service</a>
             <a href="disclaimer.html">Disclaimer</a>
-            <a href="index.html#contact-me">Contact Us</a>
         </div>
 
         <p class="copyright">&copy; 2026 Pavan Digital Service. All rights reserved.</p>

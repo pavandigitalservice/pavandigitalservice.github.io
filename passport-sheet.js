@@ -9,24 +9,25 @@
     const MM_TO_PX = DPI / 25.4;
 
     const PAPERS = {
-        '4x6-landscape': { label: '4×6 in', wMm: 152.4, hMm: 101.6, marginMm: 4 },
-        '4x6-portrait':  { label: '4×6 in (V)', wMm: 101.6, hMm: 152.4, marginMm: 4 },
-        'a4-portrait':   { label: 'A4 (210×297)', wMm: 210, hMm: 297, marginMm: 8 },
-        'a4-landscape':  { label: 'A4 (297×210)', wMm: 297, hMm: 210, marginMm: 8 }
+        '4x6-portrait':  { label: '4×6 in (3×3)', wMm: 101.6, hMm: 152.4, marginMm: 2.5 },
+        '4x6-landscape': { label: '4×6 in (L)',   wMm: 152.4, hMm: 101.6, marginMm: 2.5 },
+        'a4-portrait':   { label: 'A4 (210×297)', wMm: 210,   hMm: 297,   marginMm: 3 },
+        'a4-landscape':  { label: 'A4 (297×210)', wMm: 297,   hMm: 210,   marginMm: 3 }
     };
 
     const PHOTO_SIZES = {
         '35x45': { label: '35×45 mm', wMm: 35, hMm: 45 },
+        '32x42': { label: '32×42 mm (6×6)', wMm: 32, hMm: 42 },
         '51x51': { label: '51×51 mm', wMm: 51, hMm: 51 },
         '30x40': { label: '30×40 mm', wMm: 30, hMm: 40 },
         '25x30': { label: '25×30 mm', wMm: 25, hMm: 30 }
     };
 
     const QUICK_PRESETS = {
-        '4x6-8':  { paper: '4x6-landscape', photo: '35x45', copies: 8,  gap: 2.5 },
-        'a4-12':  { paper: 'a4-portrait',   photo: '35x45', copies: 12, gap: 4 },
-        'a4-8':   { paper: 'a4-portrait',   photo: '35x45', copies: 8,  gap: 4 },
-        'a4-30':  { paper: 'a4-portrait',   photo: '35x45', copies: 30, gap: 2 }
+        '4x6-9': { paper: '4x6-portrait', photo: '35x45', copies: 9,  gap: 2 },
+        '4x6-6': { paper: '4x6-portrait', photo: '35x45', copies: 6,  gap: 2 },
+        'a4-12': { paper: 'a4-portrait',  photo: '32x42', copies: 12, gap: 2 },
+        'a4-36': { paper: 'a4-portrait',  photo: '32x42', copies: 36, gap: 2 }
     };
 
     /* ---- State ---- */
@@ -90,18 +91,43 @@
 
     /* ---- Grid Math ---- */
     function computeGrid() {
-        const paper = PAPERS[paperSelect.value] || PAPERS['4x6-landscape'];
-        const photo = PHOTO_SIZES[photoSizeSelect.value] || PHOTO_SIZES['35x45'];
-        const gapMm = parseFloat(gapInput.value) || 3;
+        const paperKey = paperSelect.value;
+        const photoKey = photoSizeSelect.value;
+        const paper = PAPERS[paperKey] || PAPERS['4x6-portrait'];
+        const basePhoto = PHOTO_SIZES[photoKey] || PHOTO_SIZES['35x45'];
+        const rawGap = parseFloat(gapInput.value);
+        const gapMm = Number.isFinite(rawGap) ? rawGap : 2;
 
         const usableW = paper.wMm - paper.marginMm * 2;
         const usableH = paper.hMm - paper.marginMm * 2;
 
-        const cols = Math.max(1, Math.floor((usableW + gapMm) / (photo.wMm + gapMm)));
-        const rows = Math.max(1, Math.floor((usableH + gapMm) / (photo.hMm + gapMm)));
-        const maxCopies = cols * rows;
+        const isA4 = paperKey.startsWith('a4');
+        const cols = isA4 ? 6 : 3;
+        const rows = isA4 ? 6 : 3;
+        const maxCopies = cols * rows; // 36 for A4, 9 for 4x6
 
-        return { paper, photo, gapMm, cols, rows, maxCopies };
+        const maxTileW = (usableW - (cols - 1) * gapMm) / cols;
+        const maxTileH = (usableH - (rows - 1) * gapMm) / rows;
+
+        let photoW = basePhoto.wMm;
+        let photoH = basePhoto.hMm;
+        let photoLabel = basePhoto.label;
+
+        if (photoW > maxTileW || photoH > maxTileH) {
+            const scale = Math.min(maxTileW / photoW, maxTileH / photoH);
+            photoW = Math.floor(photoW * scale * 10) / 10;
+            photoH = Math.floor(photoH * scale * 10) / 10;
+            photoLabel = photoW + '×' + photoH + ' mm (' + cols + '/row)';
+        }
+
+        return {
+            paper,
+            photo: { label: photoLabel, wMm: photoW, hMm: photoH },
+            gapMm,
+            cols,
+            rows,
+            maxCopies
+        };
     }
 
     function syncCopiesBounds(preferredCopies) {
@@ -315,10 +341,10 @@
 
         if (ready) {
             statusNote.className = 'ps-status-note ready';
-            statusNote.textContent = '300 DPI प्रिंट शीट तैयार है (' + copies + ' फोटो · ' + paper.label + ') — अब JPG/PNG डाउनलोड करें या सीधे Print दबाएं।';
+            statusNote.textContent = '300 DPI प्रिंट शीट तैयार है (' + copies + ' फोटो · ' + usedCols + '×' + usedRows + ' ग्रिड · ' + paper.label + ') — अब JPG/PNG डाउनलोड करें या सीधे Print दबाएं।';
         } else {
             statusNote.className = 'ps-status-note';
-            statusNote.textContent = 'ऊपर बाईं ओर से अपनी 1 फोटो चुनें — आपकी प्रिंट-रेडी शीट यहाँ तुरंत तैयार हो जाएगी।';
+            statusNote.textContent = 'ऊपर बाईं ओर से अपनी 1 फोटो चुनें — आपकी ' + copies + ' फोटो (' + usedCols + ' प्रति पंक्ति × ' + usedRows + ' पंक्तियाँ) वाली प्रिंट-रेडी शीट यहाँ तुरंत तैयार हो जाएगी।';
         }
     }
 
@@ -402,15 +428,7 @@
             paperSelect.value = p.paper;
             photoSizeSelect.value = p.photo;
             gapInput.value = String(p.gap);
-
-            // For A4 full sheet, use maximum fit automatically (30 photos on A4 with safe margins)
-            if (key === 'a4-30') {
-                gapInput.value = '2';
-                const maxFit = computeGrid().maxCopies;
-                renderSheet(maxFit);
-            } else {
-                renderSheet(p.copies);
-            }
+            renderSheet(p.copies);
         });
     });
 
@@ -420,14 +438,25 @@
 
     paperSelect.addEventListener('change', () => {
         clearPresetHighlight();
-        const maxFit = computeGrid().maxCopies;
-        renderSheet(Math.min(maxFit, paperSelect.value.startsWith('a4') ? 12 : maxFit));
+        gapInput.value = '2';
+        if (paperSelect.value.startsWith('a4')) {
+            photoSizeSelect.value = '32x42';
+            if (paperSelect.value === 'a4-portrait') {
+                presetBtns.forEach((b) => b.classList.toggle('active', b.dataset.preset === 'a4-36'));
+            }
+            renderSheet(36);
+            return;
+        }
+        if (paperSelect.value === '4x6-portrait') {
+            presetBtns.forEach((b) => b.classList.toggle('active', b.dataset.preset === '4x6-9'));
+        }
+        renderSheet(9);
     });
 
     photoSizeSelect.addEventListener('change', () => {
         clearPresetHighlight();
         const maxFit = computeGrid().maxCopies;
-        renderSheet(Math.min(maxFit, parseInt(copiesInput.value, 10) || 8));
+        renderSheet(Math.min(maxFit, parseInt(copiesInput.value, 10) || maxFit));
     });
 
     [copiesInput, gapInput, zoomInput, panXInput, panYInput, brightInput, contrastInput].forEach((el) => {
@@ -445,9 +474,9 @@
     });
 
     resetBtn.addEventListener('click', () => {
-        paperSelect.value = '4x6-landscape';
+        paperSelect.value = '4x6-portrait';
         photoSizeSelect.value = '35x45';
-        gapInput.value = '2.5';
+        gapInput.value = '2';
         zoomInput.value = '100';
         panXInput.value = '0';
         panYInput.value = '0';
@@ -459,8 +488,8 @@
         dopToggle.checked = false;
         dopFields.classList.remove('show');
         dopNameInput.value = '';
-        presetBtns.forEach((b) => b.classList.toggle('active', b.dataset.preset === '4x6-8'));
-        renderSheet(8);
+        presetBtns.forEach((b) => b.classList.toggle('active', b.dataset.preset === '4x6-9'));
+        renderSheet(9);
     });
 
     dlJpgBtn.addEventListener('click', () => downloadSheet('image/jpeg', 'jpg'));
@@ -474,6 +503,6 @@
         };
     });
 
-    // Initial Blueprint Preview Render
-    renderSheet(8);
+    // Initial Blueprint Preview Render (4x6 Portrait: 3×3 = 9 photos)
+    renderSheet(9);
 })();

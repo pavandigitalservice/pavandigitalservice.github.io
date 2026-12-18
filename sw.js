@@ -3,8 +3,8 @@
    Supports GitHub Pages & Local Express | Offline Tools + Font Caching
    ============================================================================ */
 
-const CACHE_VERSION = 'pds-pwa-v12';
-const RUNTIME_CACHE = 'pds-runtime-v12';
+const CACHE_VERSION = 'pds-pwa-v15';
+const RUNTIME_CACHE = 'pds-runtime-v15';
 const FONT_CACHE = 'pds-fonts-v1';
 
 const PRECACHE_URLS = [
@@ -29,7 +29,7 @@ const PRECACHE_URLS = [
     './document-checklist.html',
     './document-checklist.js',
     './passport-sheet.html',
-    './passport-sheet.js',
+    './passport-sheet.js?v=15',
     './pdf-tools.html',
     './pdf-tools.js',
     './application-maker.html',
